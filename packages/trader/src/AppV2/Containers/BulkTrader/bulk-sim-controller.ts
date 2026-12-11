@@ -325,11 +325,11 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
             const barrier = req.barrier !== undefined ? Number(req.barrier) : undefined;
             const duration_ticks = Math.max(1, Number(req.duration) || 1);
             
-            // Capture the entry spot here
             const rawEntry = getLiveMarketSpot();
             const parsedEntry = rawEntry ? parseFloat(rawEntry) : NaN;
             const entryInt = Number.isFinite(parsedEntry) ? Math.floor(parsedEntry) : 5400;
-            const entryDec = Number.isFinite(parsedEntry) ? parsedEntry.toString().split('.')[1] || '00' : '00';
+            const entryDecimals = Number.isFinite(parsedEntry) ? parsedEntry.toFixed(2) : '00.00';
+            const entryDecStr = entryDecimals.split('.')[1] || '00';
 
             // 3-second delay before executing
             after(3000, () => {
@@ -345,7 +345,7 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                 bulkSim.adjustBalance(-stake);
                 const contract_id = Math.floor(Date.now() + Math.random() * 10000);
                 const payout = computeSimPayout(contract_type, stake, barrier);
-                const entry_spot = `${entryInt}.${entryDec}`;
+                const entry_spot = `${entryInt}.${entryDecStr}`;
 
                 options.onBought({ contract_id, buy_price: stake, payout });
                 options.onProgress?.({ profit: 0, bid_price: stake * 0.95, entry_spot });
@@ -357,31 +357,70 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                     const win_ratio = bulkSim.getConfig().win_ratio;
                     const isWin = Math.random() * 100 < win_ratio;
 
-                    // Generate a realistic 2-decimal digit based on win/loss
-                    let outcomeDec = 0;
-                    const isEvenContract = contract_type.includes('EVEN') || !contract_type.includes('ODD');
-                    
-                    if (isEvenContract) {
-                        // Even wins: Last digit MUST be even. Odd losses: Last digit MUST be odd.
-                        const winningDecimals = [0, 2, 4, 6, 8];
-                        const losingDecimals = [1, 3, 5, 7, 9];
-                        const pool = isWin ? winningDecimals : losingDecimals;
-                        outcomeDec = pool[Math.floor(Math.random() * pool.length)];
-                    } else {
-                        // Odd wins: Last digit MUST be odd. Even losses: Last digit MUST be even.
-                        const winningDecimals = [1, 3, 5, 7, 9];
-                        const losingDecimals = [0, 2, 4, 6, 8];
-                        const pool = isWin ? winningDecimals : losingDecimals;
-                        outcomeDec = pool[Math.floor(Math.random() * pool.length)];
+                    // ---------------------------------------------------------
+                    // RULE-BASED OUTCOME DIGIT GENERATION
+                    // ---------------------------------------------------------
+                    let outcomeDigit = 0;
+                    const isEven = contract_type.toUpperCase().includes('EVEN');
+                    const isOdd = contract_type.toUpperCase().includes('ODD');
+                    const isOver = contract_type.toUpperCase().includes('OVER');
+                    const isUnder = contract_type.toUpperCase().includes('UNDER');
+                    const isMatch = contract_type.toUpperCase().includes('MATCH');
+                    const isDiff = contract_type.toUpperCase().includes('DIFF');
+
+                    if (isEven) {
+                        const pool = isWin ? [0, 2, 4, 6, 8] : [1, 3, 5, 7, 9];
+                        outcomeDigit = pool[Math.floor(Math.random() * pool.length)];
+                    } 
+                    else if (isOdd) {
+                        const pool = isWin ? [1, 3, 5, 7, 9] : [0, 2, 4, 6, 8];
+                        outcomeDigit = pool[Math.floor(Math.random() * pool.length)];
+                    } 
+                    else if (isOver && barrier !== undefined) {
+                        const winningPool = Array.from({length: 9 - barrier}, (_, i) => barrier + 1 + i);
+                        const losingPool = Array.from({length: barrier + 1}, (_, i) => i);
+                        const pool = isWin ? winningPool : losingPool;
+                        outcomeDigit = pool[Math.floor(Math.random() * pool.length)];
+                    } 
+                    else if (isUnder && barrier !== undefined) {
+                        const winningPool = Array.from({length: barrier}, (_, i) => i);
+                        const losingPool = Array.from({length: 10 - barrier}, (_, i) => barrier + i);
+                        const pool = isWin ? winningPool : losingPool;
+                        outcomeDigit = pool[Math.floor(Math.random() * pool.length)];
+                    } 
+                    else if (isMatch && barrier !== undefined) {
+                        if (isWin) {
+                            outcomeDigit = barrier;
+                        } else {
+                            const losingPool = [0,1,2,3,4,5,6,7,8,9].filter(d => d !== barrier);
+                            outcomeDigit = losingPool[Math.floor(Math.random() * losingPool.length)];
+                        }
+                    } 
+                    else if (isDiff && barrier !== undefined) {
+                        if (!isWin) {
+                            outcomeDigit = barrier;
+                        } else {
+                            const winningPool = [0,1,2,3,4,5,6,7,8,9].filter(d => d !== barrier);
+                            outcomeDigit = winningPool[Math.floor(Math.random() * winningPool.length)];
+                        }
+                    } 
+                    else {
+                        // Fallback for anything else
+                        outcomeDigit = Math.floor(Math.random() * 10);
                     }
 
-                    // Shift the integer by -15 to +15 to simulate a 1000-tick market move
+                    // ---------------------------------------------------------
+                    // EXIT SPOT FORMATTING
+                    // ---------------------------------------------------------
+                    // Simulate a realistic integer shift for 1000 ticks
                     const shift = Math.floor(Math.random() * 31) - 15;
                     const exitInt = entryInt + shift;
+
+                    // Generate a random first decimal to ensure we don't get forced `.00` for Matches
+                    const middleDigit = isMatch && isWin ? 0 : Math.floor(Math.random() * 10);
                     
-                    // The last digit is the outcomeDec, the second to last is random
-                    const randomTens = Math.floor(Math.random() * 10);
-                    const exit_spot = `${exitInt}.${randomTens}${outcomeDec}`;
+                    // Build the final string: e.g. 5405.74 (where 4 is outcomeDigit)
+                    const exit_spot = `${exitInt}.${middleDigit}${outcomeDigit}`;
                     
                     const profit = isWin ? Number((payout - stake).toFixed(2)) : Number((-stake).toFixed(2));
 
