@@ -229,3 +229,4 @@ const LiveBulkView = observer(() => {
                             testid='dt_live_window'
                             label={localize('Number of ticks')}
                             value={tick_window}
+                            options={TICK_WINDOWS.map(item => [item, item])}
