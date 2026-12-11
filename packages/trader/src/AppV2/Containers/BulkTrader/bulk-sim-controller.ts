@@ -97,7 +97,7 @@ class BulkSimController {
                 const url = `${SUPABASE_URL}/rest/v1/bulk_sim_config?admin_email=eq.${encodeURIComponent(this.verified_email)}&select=sim_balance,win_ratio`;
                 const res = await fetch(url, {
                     headers: {
-                        apikey: SUPABASE_KEY, // ONLY apikey. No Bearer.
+                        apikey: SUPABASE_KEY,
                     },
                 });
                 if (!res.ok) throw new Error(`Supabase ${res.status}`);
@@ -324,6 +324,10 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
             const contract_type = req.contract_type as TContractType;
             const barrier = req.barrier !== undefined ? Number(req.barrier) : undefined;
             const duration_ticks = Math.max(1, Number(req.duration) || 1);
+            
+            const rawEntry = getLiveMarketSpot();
+            const parsedEntry = rawEntry ? parseFloat(rawEntry) : NaN;
+            const entryInt = Number.isFinite(parsedEntry) ? Math.floor(parsedEntry) : 5423;
 
             // 3-second delay before executing
             after(3000, () => {
@@ -339,7 +343,7 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                 bulkSim.adjustBalance(-stake);
                 const contract_id = Math.floor(Date.now() + Math.random() * 10000);
                 const payout = computeSimPayout(contract_type, stake, barrier);
-                const entry_spot = getLiveMarketSpot() ?? 'Market quote unavailable';
+                const entry_spot = rawEntry ?? 'Market quote unavailable';
 
                 options.onBought({ contract_id, buy_price: stake, payout });
                 options.onProgress?.({ profit: 0, bid_price: stake * 0.95, entry_spot });
@@ -351,55 +355,23 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                     const win_ratio = bulkSim.getConfig().win_ratio;
                     const isWin = Math.random() * 100 < win_ratio;
 
-                    // Pick a completely random winning or losing digit
-                    const pickOutcomeDigit = (win: boolean): number => {
-                        if (contract_type === 'DIGITEVEN') {
-                            const winning = [0, 2, 4, 6, 8];
-                            const losing = [1, 3, 5, 7, 9];
-                            const pool = win ? winning : losing;
-                            return pool[Math.floor(Math.random() * pool.length)];
-                        }
-                        if (contract_type === 'DIGITODD') {
-                            const winning = [1, 3, 5, 7, 9];
-                            const losing = [0, 2, 4, 6, 8];
-                            const pool = win ? winning : losing;
-                            return pool[Math.floor(Math.random() * pool.length)];
-                        }
-                        if (contract_type === 'DIGITOVER' && barrier !== undefined) {
-                            const winning = Array.from({length: 9 - barrier}, (_, i) => barrier + 1 + i);
-                            const losing = Array.from({length: barrier + 1}, (_, i) => i);
-                            const pool = win ? winning : losing;
-                            return pool[Math.floor(Math.random() * pool.length)];
-                        }
-                        if (contract_type === 'DIGITUNDER' && barrier !== undefined) {
-                            const winning = Array.from({length: barrier}, (_, i) => i);
-                            const losing = Array.from({length: 9 - barrier}, (_, i) => barrier + i);
-                            const pool = win ? winning : losing;
-                            return pool[Math.floor(Math.random() * pool.length)];
-                        }
-                        if (contract_type === 'DIGITMATCH' && barrier !== undefined) {
-                            if (win) return barrier;
-                            const losing = [0,1,2,3,4,5,6,7,8,9].filter(d => d !== barrier);
-                            return losing[Math.floor(Math.random() * losing.length)];
-                        }
-                        if (contract_type === 'DIGITDIFF' && barrier !== undefined) {
-                            if (!win) return barrier;
-                            const winning = [0,1,2,3,4,5,6,7,8,9].filter(d => d !== barrier);
-                            return winning[Math.floor(Math.random() * winning.length)];
-                        }
-                        return Math.floor(Math.random() * 10);
-                    };
-
-                    const rawSpot = getLiveMarketSpot();
-                    const parsedSpot = rawSpot ? parseFloat(rawSpot) : NaN;
+                    let outcomeDigit = 0;
                     
-                    // Generate a realistic moving spot instead of copying the exact same integer
-                    let intPart = 5423; 
-                    if (Number.isFinite(parsedSpot)) {
-                        intPart = Math.floor(parsedSpot) + Math.floor(Math.random() * 5) - 2;
+                    const isEvenContract = contract_type.includes('EVEN') || !contract_type.includes('ODD');
+                    const evenPool = [0, 2, 4, 6, 8];
+                    const oddPool = [1, 3, 5, 7, 9];
+
+                    if (isEvenContract) {
+                        const pool = isWin ? evenPool : oddPool;
+                        outcomeDigit = pool[Math.floor(Math.random() * pool.length)];
+                    } else {
+                        const pool = isWin ? oddPool : evenPool;
+                        outcomeDigit = pool[Math.floor(Math.random() * pool.length)];
                     }
 
-                    const exit_spot = `${intPart}.${pickOutcomeDigit(isWin)}`;
+                    const exitInt = entryInt + Math.floor(Math.random() * 5) - 2;
+                    
+                    const exit_spot = `${exitInt}.${outcomeDigit}0`;
                     const profit = isWin ? Number((payout - stake).toFixed(2)) : Number((-stake).toFixed(2));
 
                     if (isWin) {
