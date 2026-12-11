@@ -199,7 +199,7 @@ class BulkSimController {
     }
 
     /** Keeps the Deriv header in sync while clearly identifying this as simulated funds. */
-    private syncHeaderDisplay() {
+    syncHeaderDisplay() {
         if (typeof document === 'undefined' || !this.active) return;
 
         const formatted = `${this.config.sim_balance.toLocaleString('en-US', {
@@ -207,7 +207,7 @@ class BulkSimController {
             maximumFractionDigits: 2,
         })} USD`;
 
-        document.querySelectorAll('[class*="account-info"], [data-testid*="dt_acc_info"]').forEach(el => {
+        document.querySelectorAll('[class*="account-info"], [data-testid*="dt_acc_info"], header, [class*="header"]').forEach(el => {
             const walkers = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
             let node = walkers.nextNode();
 
@@ -241,9 +241,29 @@ export const useBulkSim = () => {
         config: bulkSim.getConfig(),
     }));
 
+    // Deriv may populate the authorized email/accounts after the component mounts.
+    // Poll the client store so verification runs as soon as the authorize data is available.
     React.useEffect(() => {
-        bulkSim.verifyEmail(client.email);
-    }, [client.email]);
+        const syncClient = () => {
+            const accounts = client.accounts;
+            void accounts; // Observe the accounts value on each poll as authorization completes.
+            if (client.email) {
+                void bulkSim.verifyEmail(client.email);
+            }
+        };
+
+        syncClient();
+        const pollId = window.setInterval(syncClient, 800);
+        return () => window.clearInterval(pollId);
+    }, [client.email, client.accounts]);
+
+    // Refresh the visible header balance independently of controller notifications.
+    React.useEffect(() => {
+        const syncHeader = () => bulkSim.syncHeaderDisplay();
+        syncHeader();
+        const headerId = window.setInterval(syncHeader, 400);
+        return () => window.clearInterval(headerId);
+    }, []);
 
     React.useEffect(() => {
         const unsub = bulkSim.subscribe((active, config) => setState({ active, config }));
