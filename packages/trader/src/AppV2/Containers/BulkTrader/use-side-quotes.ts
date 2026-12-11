@@ -1,6 +1,7 @@
 import React from 'react';
 
 import { fetchQuote, TQuote } from './bulk-api';
+import { computeSimPayout, useBulkSim } from './bulk-sim-controller';
 import type { TContractType } from './bulk-utils';
 
 const QUOTE_DELAY_MS = 400;
@@ -20,13 +21,24 @@ type TSettings = { symbol: string; duration: number; stake: number; currency: st
  * gave no price. It is information only: every purchase gets its own fresh quote.
  */
 export const useSideQuotes = (sides: TSideQuoteRequest[], { symbol, duration, stake, currency }: TSettings) => {
-    const key = JSON.stringify([sides, symbol, duration, stake, currency]);
+    const sim = useBulkSim();
+    const key = JSON.stringify([sides, symbol, duration, stake, currency, sim.active]);
     const [result, setResult] = React.useState<{ key: string; quotes: (TQuote | null | undefined)[] }>({
         key: '',
-        quotes: [],
+        quotes: new Array<TQuote | null | undefined>(),
     });
 
     React.useEffect(() => {
+        if (sim.active) {
+            const quotes = sides.map(side =>
+                side.is_valid
+                    ? { ask_price: stake, payout: computeSimPayout(side.contract_type, stake, side.barrier) }
+                    : null
+            );
+            setResult({ key, quotes });
+            return undefined;
+        }
+
         let is_current = true;
         const timer = setTimeout(() => {
             sides.forEach((side, index) => {
@@ -34,7 +46,7 @@ export const useSideQuotes = (sides: TSideQuoteRequest[], { symbol, duration, st
                 const settle = (quote: TQuote | null) => {
                     if (!is_current) return;
                     setResult(previous => {
-                        const quotes = previous.key === key ? [...previous.quotes] : [];
+                        const quotes = previous.key === key ? [...previous.quotes] : new Array<TQuote | null | undefined>();
                         quotes[index] = quote;
                         return { key, quotes };
                     });
@@ -57,5 +69,6 @@ export const useSideQuotes = (sides: TSideQuoteRequest[], { symbol, duration, st
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [key]);
 
-    return result.key === key ? result.quotes : [];
+    return result.key === key ? result.quotes : new Array<TQuote | null | undefined>();
 };
+
