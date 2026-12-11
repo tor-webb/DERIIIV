@@ -30,11 +30,12 @@ export const useSideQuotes = (sides: TSideQuoteRequest[], { symbol, duration, st
 
     React.useEffect(() => {
         if (sim.active) {
-            const quotes = sides.map(side =>
-                side.is_valid
-                    ? { ask_price: stake, payout: computeSimPayout(side.contract_type, stake, side.barrier) }
-                    : null
-            );
+            const quotes = sides.map(side => {
+                if (!side.is_valid) return null;
+                const payout = computeSimPayout(side.contract_type, stake, side.barrier);
+                const payout_percent = stake > 0 ? Number((((payout - stake) / stake) * 100).toFixed(2)) : 0;
+                return { ask_price: stake, payout, payout_percent };
+            });
             setResult({ key, quotes });
             return undefined;
         }
@@ -71,4 +72,3 @@ export const useSideQuotes = (sides: TSideQuoteRequest[], { symbol, duration, st
 
     return result.key === key ? result.quotes : new Array<TQuote | null | undefined>();
 };
-
