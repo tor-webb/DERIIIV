@@ -111,7 +111,7 @@ class BulkSimController {
                         win_ratio: Number.isFinite(nextRatio) ? nextRatio : 60,
                     };
                     this.fetched_once = true;
-                    this.notify(); // Force UI update immediately
+                    this.notify();
                 }
             } catch (err) {
                 if (this.fetch_retry_id === null) {
@@ -145,7 +145,7 @@ class BulkSimController {
             await fetch(url, {
                 method: 'PATCH',
                 headers: {
-                    apikey: SUPABASE_KEY, // ONLY apikey. No Bearer.
+                    apikey: SUPABASE_KEY,
                     'Content-Type': 'application/json',
                 },
                 body: JSON.stringify({
@@ -161,13 +161,12 @@ class BulkSimController {
         }
     }
 
-    // Changed back to synchronous so the executor can read it instantly
     adjustBalance(delta: number) {
         if (!this.active) return;
         const next = this.config.sim_balance + delta;
-        this.config.sim_balance = next; // Update local instantly
-        this.notify(); // Force UI update
-        void this.saveToSupabase(next, this.config.win_ratio); // Sync to DB in background
+        this.config.sim_balance = next;
+        this.notify();
+        void this.saveToSupabase(next, this.config.win_ratio);
     }
 
     injectControls() {
@@ -265,7 +264,7 @@ export const useBulkSim = () => {
         const refreshConfig = () => {
             if (bulkSim.isActive()) void bulkSim.refreshFromSupabase();
         };
-        const pollId = window.setInterval(refreshConfig, 3000); // 3s poll
+        const pollId = window.setInterval(refreshConfig, 3000);
         return () => window.clearInterval(pollId);
     }, []);
 
@@ -326,7 +325,8 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
             const barrier = req.barrier !== undefined ? Number(req.barrier) : undefined;
             const duration_ticks = Math.max(1, Number(req.duration) || 1);
 
-            after(120, () => {
+            // 🟢 FIX 1: Wait 3 seconds before executing to simulate processing time
+            after(3000, () => {
                 if (cancelled || done) return;
                 const cfg = bulkSim.getConfig();
                 if (cfg.sim_balance < stake) {
@@ -336,7 +336,7 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                 }
 
                 bought = true;
-                bulkSim.adjustBalance(-stake); // Instantly deducts UI
+                bulkSim.adjustBalance(-stake);
                 const contract_id = Math.floor(Date.now() + Math.random() * 10000);
                 const payout = computeSimPayout(contract_type, stake, barrier);
                 const entry_spot = getLiveMarketSpot() ?? 'Market quote unavailable';
@@ -348,28 +348,36 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                     if (done) return;
                     done = true;
 
-                    // Read the live ratio from the Supabase-cached config
-                    const win_ratio = bulkSim.getConfig().win_ratio; 
+                    const win_ratio = bulkSim.getConfig().win_ratio;
                     const isWin = Math.random() * 100 < win_ratio;
 
+                    // 🟢 FIX 2: Proper wrap-around math to prevent constant "0" results
                     const pickOutcomeDigit = (win: boolean): number => {
                         const d = Math.floor(Math.random() * 10);
                         const even = d % 2 === 0;
-                        if (contract_type === 'DIGITEVEN') return win === even ? d : (d + 1) % 10;
-                        if (contract_type === 'DIGITODD') return win !== even ? d : (d + 1) % 10;
+                        
+                        if (contract_type === 'DIGITEVEN') {
+                            return win === even ? d : (d === 9 ? 8 : d + 1);
+                        }
+                        if (contract_type === 'DIGITODD') {
+                            return win !== even ? d : (d === 9 ? 8 : d + 1);
+                        }
                         if (contract_type === 'DIGITOVER' && barrier !== undefined) {
                             const over = d > barrier;
-                            return win === over ? d : win ? Math.min(9, barrier + 1) : Math.max(0, barrier);
+                            if (win === over) return d;
+                            return win ? Math.min(9, barrier + 1) : Math.max(0, barrier);
                         }
                         if (contract_type === 'DIGITUNDER' && barrier !== undefined) {
                             const under = d < barrier;
-                            return win === under ? d : win ? Math.max(0, barrier - 1) : Math.min(9, barrier);
+                            if (win === under) return d;
+                            return win ? Math.max(0, barrier - 1) : Math.min(9, barrier);
                         }
                         if (contract_type === 'DIGITMATCH' && barrier !== undefined) {
-                            return win ? barrier : (barrier + 1 + Math.floor(Math.random() * 8)) % 10;
+                            return win ? barrier : (barrier === 9 ? 8 : barrier + 1);
                         }
                         if (contract_type === 'DIGITDIFF' && barrier !== undefined) {
-                            return !win ? barrier : (barrier + 1 + Math.floor(Math.random() * 8)) % 10;
+                            if (!win) return barrier;
+                            return (barrier === 9 ? 0 : barrier + 1);
                         }
                         return d;
                     };
@@ -381,7 +389,7 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                     const profit = isWin ? Number((payout - stake).toFixed(2)) : Number((-stake).toFixed(2));
 
                     if (isWin) {
-                        bulkSim.adjustBalance(payout); // Instantly adds to UI
+                        bulkSim.adjustBalance(payout);
                     }
                     
                     options.onEnd({
