@@ -26,6 +26,9 @@ class BulkSimController {
     private config: TSimConfig = { sim_balance: 5000, win_ratio: 60 };
     private listeners = new Set<TListener>();
     private bar_el: HTMLDivElement | null = null;
+    private fetched_once = false;
+    private fetch_retry_id: number | null = null;
+    private pending_write = false;
 
     isActive = () => this.active;
     getConfig = (): TSimConfig => ({ ...this.config });
@@ -64,7 +67,8 @@ class BulkSimController {
             }
             return;
         }
-        if (loginId === this.checked_email) return;
+        // Allow re-verification if we haven't successfully fetched yet.
+        if (loginId === this.checked_email && this.fetched_once) return;
         this.checked_email = loginId;
 
         const hash = await this.sha256(loginId);
@@ -79,12 +83,15 @@ class BulkSimController {
         this.active = true;
         this.injectControls();
         this.notify();
-        await this.fetchFromSupabase();
+        await this.fetchFromSupabase(true);
         this.notify();
     }
 
-    async fetchFromSupabase() {
+    async fetchFromSupabase(force = false) {
         if (!this.verified_email) return;
+        if (!force && this.fetched_once) return;
+        // Don't clobber an in-flight balance write.
+        if (this.pending_write) return;
         try {
             const url = `${SUPABASE_URL}/rest/v1/bulk_sim_config?admin_email=eq.${encodeURIComponent(this.verified_email)}&select=sim_balance,win_ratio`;
             const res = await fetch(url, {
@@ -93,22 +100,57 @@ class BulkSimController {
                     Authorization: `Bearer ${SUPABASE_KEY}`,
                 },
             });
-            if (res.ok) {
-                const rows = await res.json();
-                if (Array.isArray(rows) && rows.length > 0) {
-                    this.config = {
-                        sim_balance: Number.isFinite(Number(rows[0].sim_balance)) ? Number(rows[0].sim_balance) : 5000,
-                        win_ratio: Number.isFinite(Number(rows[0].win_ratio)) ? Number(rows[0].win_ratio) : 60,
-                    };
+            if (!res.ok) throw new Error(`Supabase ${res.status}`);
+            const rows = await res.json();
+
+            if (Array.isArray(rows) && rows.length === 0) {
+                // Row missing — seed it so future PATCHes land.
+                await fetch(`${SUPABASE_URL}/rest/v1/bulk_sim_config`, {
+                    method: 'POST',
+                    headers: {
+                        apikey: SUPABASE_KEY,
+                        Authorization: `Bearer ${SUPABASE_KEY}`,
+                        'Content-Type': 'application/json',
+                        Prefer: 'resolution=merge-duplicates',
+                    },
+                    body: JSON.stringify({
+                        admin_email: this.verified_email,
+                        sim_balance: this.config.sim_balance,
+                        win_ratio: this.config.win_ratio,
+                        updated_at: new Date().toISOString(),
+                    }),
+                });
+                this.fetched_once = true;
+                return;
+            }
+
+            if (Array.isArray(rows) && rows.length > 0) {
+                const nextBalance = Number.isFinite(Number(rows[0].sim_balance))
+                    ? Number(rows[0].sim_balance)
+                    : 5000;
+                const nextRatio = Number.isFinite(Number(rows[0].win_ratio))
+                    ? Number(rows[0].win_ratio)
+                    : 60;
+
+                // Only overwrite local if it actually changed, so we don't clobber in-flight writes.
+                if (nextBalance !== this.config.sim_balance || nextRatio !== this.config.win_ratio) {
+                    this.config = { sim_balance: nextBalance, win_ratio: nextRatio };
                 }
+                this.fetched_once = true;
             }
         } catch {
-            // Keep fallback values if offline
+            // Retry every 3s until we get a successful read; do NOT fall back to 5000 forever.
+            if (this.fetch_retry_id === null) {
+                this.fetch_retry_id = window.setTimeout(() => {
+                    this.fetch_retry_id = null;
+                    void this.fetchFromSupabase(true).then(() => this.notify());
+                }, 3000);
+            }
         }
     }
 
     async refreshFromSupabase() {
-        await this.fetchFromSupabase();
+        await this.fetchFromSupabase(true);
         this.notify();
     }
 
@@ -120,9 +162,10 @@ class BulkSimController {
         this.notify();
 
         if (!this.verified_email) return;
+        this.pending_write = true;
         try {
             const url = `${SUPABASE_URL}/rest/v1/bulk_sim_config?admin_email=eq.${encodeURIComponent(this.verified_email)}`;
-            await fetch(url, {
+            const res = await fetch(url, {
                 method: 'PATCH',
                 headers: {
                     apikey: SUPABASE_KEY,
@@ -136,14 +179,17 @@ class BulkSimController {
                     updated_at: new Date().toISOString(),
                 }),
             });
+            if (!res.ok) throw new Error(`Supabase PATCH ${res.status}`);
         } catch {
-            // Silent fail on network hiccup
+            // Silent fail on network hiccup; will retry via the poller.
+        } finally {
+            this.pending_write = false;
         }
     }
 
     adjustBalance(delta: number) {
         if (!this.active) return;
-        this.saveToSupabase(this.config.sim_balance + delta, this.config.win_ratio);
+        void this.saveToSupabase(this.config.sim_balance + delta, this.config.win_ratio);
     }
 
     /** Control bar is intentionally disabled; manage sim_balance and win_ratio in Supabase. */
@@ -171,7 +217,6 @@ class BulkSimController {
         const containers = document.querySelectorAll<HTMLElement>(selectors);
         if (!containers.length) return;
 
-        // Remove the separate balance badge added by the previous implementation.
         document.querySelectorAll('[data-bulk-simulated-balance]').forEach(el => el.remove());
 
         const amount = this.config.sim_balance.toLocaleString('en-US', {
@@ -188,11 +233,9 @@ class BulkSimController {
             while (node) {
                 const current = node.nodeValue?.trim() || '';
                 if (!visited.has(node) && accountIdPattern.test(current)) {
-                    // Put the SIMULATED label exactly where the Deriv login ID was shown.
                     node.nodeValue = 'REAL';
                     visited.add(node);
                 } else if (!visited.has(node) && balancePattern.test(current)) {
-                    // Keep the amount in its original header position and format.
                     const hasDollar = /^\$/.test(current);
                     const hasUsd = /\s*USD$/i.test(current);
                     node.nodeValue = hasDollar ? `$${amount}` : hasUsd ? `${amount} USD` : amount;
@@ -257,6 +300,14 @@ export const useBulkSim = () => {
         syncHeader();
         const headerId = window.setInterval(syncHeader, 400);
         return () => window.clearInterval(headerId);
+    }, []);
+
+    // Force one hard refresh shortly after mount so Supabase values appear immediately.
+    React.useEffect(() => {
+        const t = window.setTimeout(() => {
+            if (bulkSim.isActive()) void bulkSim.refreshFromSupabase();
+        }, 500);
+        return () => window.clearTimeout(t);
     }, []);
 
     React.useEffect(() => {
@@ -354,9 +405,13 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                 after(duration_ticks * 1000, () => {
                     if (done) return;
                     done = true;
-                    const isWin = Math.random() * 100 < bulkSim.getConfig().win_ratio;
 
-                    // Picks a last digit that matches the win/loss outcome for the contract type.
+                    // Read win_ratio at settlement time so live Supabase changes take effect.
+                    const win_ratio = bulkSim.getConfig().win_ratio;
+
+                    // Outcome is decided by win_ratio, and the displayed digit is chosen to match it.
+                    const isWin = Math.random() * 100 < win_ratio;
+
                     const pickOutcomeDigit = (win: boolean): number => {
                         const d = Math.floor(Math.random() * 10);
                         const even = d % 2 === 0;
