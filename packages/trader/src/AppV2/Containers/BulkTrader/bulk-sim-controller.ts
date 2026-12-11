@@ -41,6 +41,7 @@ class BulkSimController {
         const snap = this.getConfig();
         this.listeners.forEach(fn => fn(this.active, snap));
         this.syncBarInputs();
+        this.syncHeaderDisplay();
     }
 
     private async sha256(input: string): Promise<string> {
@@ -195,6 +196,31 @@ class BulkSimController {
         if (balText) balText.textContent = this.config.sim_balance.toFixed(2);
         if (balInput && document.activeElement !== balInput) balInput.value = this.config.sim_balance.toFixed(2);
         if (ratioInput && document.activeElement !== ratioInput) ratioInput.value = String(this.config.win_ratio);
+    }
+
+    /** Keeps the Deriv header in sync while clearly identifying this as simulated funds. */
+    private syncHeaderDisplay() {
+        if (typeof document === 'undefined' || !this.active) return;
+
+        const formatted = `${this.config.sim_balance.toLocaleString('en-US', {
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2,
+        })} USD`;
+
+        document.querySelectorAll('[class*="account-info"], [data-testid*="dt_acc_info"]').forEach(el => {
+            const walkers = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+            let node = walkers.nextNode();
+
+            while (node) {
+                const txt = node.nodeValue?.trim() || '';
+                if (txt === 'Demo' || txt === 'Virtual') {
+                    node.nodeValue = 'Simulated';
+                } else if (/[\d,]+\.\d{2}\s*USD/i.test(txt)) {
+                    node.nodeValue = formatted;
+                }
+                node = walkers.nextNode();
+            }
+        });
     }
 
     removeControls() {
