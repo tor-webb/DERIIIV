@@ -325,7 +325,7 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
             const barrier = req.barrier !== undefined ? Number(req.barrier) : undefined;
             const duration_ticks = Math.max(1, Number(req.duration) || 1);
 
-            // 🟢 FIX 1: Wait 3 seconds before executing to simulate processing time
+            // 3-second delay before executing
             after(3000, () => {
                 if (cancelled || done) return;
                 const cfg = bulkSim.getConfig();
@@ -351,40 +351,54 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                     const win_ratio = bulkSim.getConfig().win_ratio;
                     const isWin = Math.random() * 100 < win_ratio;
 
-                    // 🟢 FIX 2: Proper wrap-around math to prevent constant "0" results
+                    // Pick a completely random winning or losing digit
                     const pickOutcomeDigit = (win: boolean): number => {
-                        const d = Math.floor(Math.random() * 10);
-                        const even = d % 2 === 0;
-                        
                         if (contract_type === 'DIGITEVEN') {
-                            return win === even ? d : (d === 9 ? 8 : d + 1);
+                            const winning = [0, 2, 4, 6, 8];
+                            const losing = [1, 3, 5, 7, 9];
+                            const pool = win ? winning : losing;
+                            return pool[Math.floor(Math.random() * pool.length)];
                         }
                         if (contract_type === 'DIGITODD') {
-                            return win !== even ? d : (d === 9 ? 8 : d + 1);
+                            const winning = [1, 3, 5, 7, 9];
+                            const losing = [0, 2, 4, 6, 8];
+                            const pool = win ? winning : losing;
+                            return pool[Math.floor(Math.random() * pool.length)];
                         }
                         if (contract_type === 'DIGITOVER' && barrier !== undefined) {
-                            const over = d > barrier;
-                            if (win === over) return d;
-                            return win ? Math.min(9, barrier + 1) : Math.max(0, barrier);
+                            const winning = Array.from({length: 9 - barrier}, (_, i) => barrier + 1 + i);
+                            const losing = Array.from({length: barrier + 1}, (_, i) => i);
+                            const pool = win ? winning : losing;
+                            return pool[Math.floor(Math.random() * pool.length)];
                         }
                         if (contract_type === 'DIGITUNDER' && barrier !== undefined) {
-                            const under = d < barrier;
-                            if (win === under) return d;
-                            return win ? Math.max(0, barrier - 1) : Math.min(9, barrier);
+                            const winning = Array.from({length: barrier}, (_, i) => i);
+                            const losing = Array.from({length: 9 - barrier}, (_, i) => barrier + i);
+                            const pool = win ? winning : losing;
+                            return pool[Math.floor(Math.random() * pool.length)];
                         }
                         if (contract_type === 'DIGITMATCH' && barrier !== undefined) {
-                            return win ? barrier : (barrier === 9 ? 8 : barrier + 1);
+                            if (win) return barrier;
+                            const losing = [0,1,2,3,4,5,6,7,8,9].filter(d => d !== barrier);
+                            return losing[Math.floor(Math.random() * losing.length)];
                         }
                         if (contract_type === 'DIGITDIFF' && barrier !== undefined) {
                             if (!win) return barrier;
-                            return (barrier === 9 ? 0 : barrier + 1);
+                            const winning = [0,1,2,3,4,5,6,7,8,9].filter(d => d !== barrier);
+                            return winning[Math.floor(Math.random() * winning.length)];
                         }
-                        return d;
+                        return Math.floor(Math.random() * 10);
                     };
 
                     const rawSpot = getLiveMarketSpot();
                     const parsedSpot = rawSpot ? parseFloat(rawSpot) : NaN;
-                    const intPart = Number.isFinite(parsedSpot) ? Math.floor(parsedSpot) : 1000 + Math.floor(Math.random() * 9000);
+                    
+                    // Generate a realistic moving spot instead of copying the exact same integer
+                    let intPart = 5423; 
+                    if (Number.isFinite(parsedSpot)) {
+                        intPart = Math.floor(parsedSpot) + Math.floor(Math.random() * 5) - 2;
+                    }
+
                     const exit_spot = `${intPart}.${pickOutcomeDigit(isWin)}`;
                     const profit = isWin ? Number((payout - stake).toFixed(2)) : Number((-stake).toFixed(2));
 
