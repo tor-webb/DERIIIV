@@ -11,8 +11,8 @@ import { bulkSim, createSimulatedExecutor, useBulkSim } from './bulk-sim-control
 import { LiveBulkTrader, TLiveOrder, TLiveSnapshot, TPlaceResult } from './live-bulk-trader';
 
 const EMPTY: TLiveSnapshot = {
-    transactions: new Array<TLiveSnapshot['transactions'][number]>(),
-    journal: new Array<TLiveSnapshot['journal'][number]>(),
+    transactions: [],
+    journal: [],
     placing: 0,
     open: 0,
     halted: false,
@@ -40,8 +40,7 @@ export const useLiveTrader = () => {
                 api: createWsBotApi(WS) as TBotApi,
                 currency,
                 is_virtual,
-                getBalance: () =>
-                    bulkSim.isActive() ? bulkSim.getConfig().sim_balance : balance.current,
+                getBalance: () => (bulkSim.isActive() ? bulkSim.getConfig().sim_balance : balance.current),
                 onChange: setSnapshot,
                 createExecutor: opts =>
                     bulkSim.isActive() ? createSimulatedExecutor(opts) : new ContractExecutor(opts),
@@ -60,9 +59,9 @@ export const useLiveTrader = () => {
     );
 
     const place = React.useCallback((order: TLiveOrder): TPlaceResult => ensure().place(order), [ensure]);
-    const stop = React.useCallback(() => trader.current?.stop(), new Array<unknown>());
-    const resume = React.useCallback(() => trader.current?.resume(), new Array<unknown>());
-    const reset = React.useCallback(() => trader.current?.reset(), new Array<unknown>());
+    const stop = React.useCallback(() => trader.current?.stop(), []);
+    const resume = React.useCallback(() => trader.current?.resume(), []);
+    const reset = React.useCallback(() => trader.current?.reset(), []);
 
     return { snapshot, place, stop, resume, reset };
 };
