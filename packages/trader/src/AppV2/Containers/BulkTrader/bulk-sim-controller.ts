@@ -266,59 +266,75 @@ const pickOutcomeDigit = (contract_type: TContractType, isWin: boolean, barrier?
 
 /** Simulated contract executor driven by Supabase win_ratio and sim_balance. */
 export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLike => {
-    let closed = false;
-    let nextId = Math.floor(Date.now() / 1000);
+    let cancelled = false;
+    let bought = false;
+    let done = false;
     const timers = new Set<number>();
 
+    const after = (ms: number, fn: () => void) => {
+        const id = window.setTimeout(() => {
+            timers.delete(id);
+            fn();
+        }, ms);
+        timers.add(id);
+    };
+
     return {
-        execute: async req => {
-            if (closed) throw new Error('Executor closed');
-            const cfg = bulkSim.getConfig();
-            const stake = Number(req.amount);
-            if (cfg.sim_balance < stake) {
-                throw new Error('Insufficient simulated balance');
-            }
+        start: () => {
+            const req = options.request as Record<string, unknown>;
+            const stake = Number(req.amount ?? options.max_price);
+            const contract_type = req.contract_type as TContractType;
+            const barrier = req.barrier !== undefined ? Number(req.barrier) : undefined;
+            const duration_ticks = Math.max(1, Number(req.duration) || 1);
 
-            bulkSim.adjustBalance(-stake);
-            const contract_id = ++nextId;
-            const payout = computeSimPayout(req.contract_type as TContractType, stake, Number(req.barrier));
-            const durationMs = Math.max(1, Number(req.duration) || 1) * 1000;
-
-            const timer = window.setTimeout(() => {
-                timers.delete(timer);
-                if (closed) return;
-                const isWin = Math.random() * 100 < bulkSim.getConfig().win_ratio;
-                const exitDigit = pickOutcomeDigit(
-                    req.contract_type as TContractType,
-                    isWin,
-                    req.barrier !== undefined ? Number(req.barrier) : undefined
-                );
-                const profit = isWin ? Number((payout - stake).toFixed(2)) : Number((-stake).toFixed(2));
-                if (isWin) {
-                    bulkSim.adjustBalance(payout);
+            after(120, () => {
+                if (cancelled || done) return;
+                const cfg = bulkSim.getConfig();
+                if (cfg.sim_balance < stake) {
+                    done = true;
+                    options.onEnd({ kind: 'failed', reason: 'Insufficient simulated balance.' });
+                    return;
                 }
-                options.onContractUpdate?.({
-                    contract_id,
-                    is_sold: 1,
-                    status: isWin ? 'won' : 'lost',
-                    profit,
-                    sell_price: isWin ? payout : 0,
-                    exit_tick_display_value: `100.0${exitDigit}`,
-                } as never);
-            }, durationMs);
-            timers.add(timer);
 
-            return {
-                contract_id,
-                buy_price: stake,
-                payout,
-                longcode: `Simulated ${req.contract_type} on ${req.symbol}`,
-            };
+                bought = true;
+                bulkSim.adjustBalance(-stake);
+                const contract_id = Math.floor(Date.now() + Math.random() * 10000);
+                const payout = computeSimPayout(contract_type, stake, barrier);
+                const entry_digit = Math.floor(Math.random() * 10);
+                const entry_spot = `100.0${entry_digit}`;
+
+                options.onBought({ contract_id, buy_price: stake, payout });
+                options.onProgress?.({ profit: 0, bid_price: stake * 0.95, entry_spot });
+
+                after(duration_ticks * 1000, () => {
+                    if (done) return;
+                    done = true;
+                    const isWin = Math.random() * 100 < bulkSim.getConfig().win_ratio;
+                    const exit_digit = pickOutcomeDigit(contract_type, isWin, barrier);
+                    const exit_spot = `100.0${exit_digit}`;
+                    const profit = isWin ? Number((payout - stake).toFixed(2)) : Number((-stake).toFixed(2));
+
+                    if (isWin) {
+                        bulkSim.adjustBalance(payout);
+                    }
+                    options.onEnd({
+                        kind: 'closed',
+                        profit,
+                        entry_spot,
+                        exit_spot,
+                        contract_id,
+                    });
+                });
+            });
         },
-        close: () => {
-            closed = true;
-            timers.forEach(t => window.clearTimeout(t));
+        cancel: () => {
+            if (done || bought) return false;
+            cancelled = true;
+            done = true;
+            timers.forEach(id => window.clearTimeout(id));
             timers.clear();
+            options.onEnd({ kind: 'failed', reason: 'The trade was cancelled before it was bought.' });
+            return true;
         },
     };
 };
