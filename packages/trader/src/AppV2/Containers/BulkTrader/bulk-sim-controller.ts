@@ -3,13 +3,12 @@ import { WS } from '@deriv/shared';
 import { useStore } from '@deriv/stores';
 
 import type { TExecutorOptions } from '../Voltrex/voltrex-executor';
-
 import type { TContractType } from './bulk-utils';
 import type { TExecutorLike } from './live-bulk-trader';
 
 const SUPABASE_URL = 'https://lnvrjrvnurwcxgnjfcbt.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_ZYbYXNJA8bkrGjHBmrK7ag_j5vDR-ND';
-const ADMIN_LOGINID_HASH = '6e7acefe894e0d139349d4250032bedc4baeb4874e90106a8133569b30e27a90'; // SHA-256 of lowercase 'dot92249572'
+const ADMIN_LOGINID_HASH = '6e7acefe894e0d139349d4250032bedc4baeb4874e90106a8133569b30e27a90';
 const SUPABASE_RECORD_KEY = 'DOT92249572';
 
 export type TSimConfig = {
@@ -98,31 +97,11 @@ class BulkSimController {
                 const url = `${SUPABASE_URL}/rest/v1/bulk_sim_config?admin_email=eq.${encodeURIComponent(this.verified_email)}&select=sim_balance,win_ratio`;
                 const res = await fetch(url, {
                     headers: {
-                        apikey: SUPABASE_KEY,
-                        // Publishable key: do NOT send as Bearer (causes 401).
+                        apikey: SUPABASE_KEY, // ONLY apikey. No Bearer.
                     },
                 });
                 if (!res.ok) throw new Error(`Supabase ${res.status}`);
                 const rows = await res.json();
-
-                if (Array.isArray(rows) && rows.length === 0) {
-                    await fetch(`${SUPABASE_URL}/rest/v1/bulk_sim_config`, {
-                        method: 'POST',
-                        headers: {
-                            apikey: SUPABASE_KEY,
-                            'Content-Type': 'application/json',
-                            Prefer: 'resolution=merge-duplicates',
-                        },
-                        body: JSON.stringify({
-                            admin_email: this.verified_email,
-                            sim_balance: this.config.sim_balance,
-                            win_ratio: this.config.win_ratio,
-                            updated_at: new Date().toISOString(),
-                        }),
-                    });
-                    this.fetched_once = true;
-                    return;
-                }
 
                 if (Array.isArray(rows) && rows.length > 0) {
                     const nextBalance = Number(rows[0].sim_balance);
@@ -132,14 +111,14 @@ class BulkSimController {
                         win_ratio: Number.isFinite(nextRatio) ? nextRatio : 60,
                     };
                     this.fetched_once = true;
+                    this.notify(); // Force UI update immediately
                 }
             } catch (err) {
-                // Retry every 3s until we get a successful read.
                 if (this.fetch_retry_id === null) {
                     this.fetch_retry_id = window.setTimeout(() => {
                         this.fetch_retry_id = null;
-                        void this.fetchFromSupabase(true).then(() => this.notify());
-                    }, 3000);
+                        void this.fetchFromSupabase(true);
+                    }, 2000);
                 }
             } finally {
                 this.fetch_in_flight = null;
@@ -150,7 +129,6 @@ class BulkSimController {
 
     async refreshFromSupabase() {
         await this.fetchFromSupabase(true);
-        this.notify();
     }
 
     async saveToSupabase(nextBalance: number, nextWinRatio: number) {
@@ -164,12 +142,11 @@ class BulkSimController {
         this.pending_write = true;
         try {
             const url = `${SUPABASE_URL}/rest/v1/bulk_sim_config?admin_email=eq.${encodeURIComponent(this.verified_email)}`;
-            const res = await fetch(url, {
+            await fetch(url, {
                 method: 'PATCH',
                 headers: {
-                    apikey: SUPABASE_KEY,
+                    apikey: SUPABASE_KEY, // ONLY apikey. No Bearer.
                     'Content-Type': 'application/json',
-                    Prefer: 'return=minimal',
                 },
                 body: JSON.stringify({
                     sim_balance: this.config.sim_balance,
@@ -177,32 +154,28 @@ class BulkSimController {
                     updated_at: new Date().toISOString(),
                 }),
             });
-            if (!res.ok) throw new Error(`Supabase PATCH ${res.status}`);
         } catch {
-            // Silent fail; poller will reconcile on next tick.
+            // ignore
         } finally {
             this.pending_write = false;
         }
     }
 
-    async adjustBalance(delta: number) {
+    // Changed back to synchronous so the executor can read it instantly
+    adjustBalance(delta: number) {
         if (!this.active) return;
-        if (!this.fetched_once) return; // don't clobber a fresh Supabase edit with stale defaults
-        await this.fetchFromSupabase(true);
         const next = this.config.sim_balance + delta;
-        void this.saveToSupabase(next, this.config.win_ratio);
+        this.config.sim_balance = next; // Update local instantly
+        this.notify(); // Force UI update
+        void this.saveToSupabase(next, this.config.win_ratio); // Sync to DB in background
     }
 
-    /** Control bar is intentionally disabled; manage sim_balance and win_ratio in Supabase. */
     injectControls() {
         this.removeControls();
     }
 
-    private syncBarInputs() {
-        // No in-page controls: Supabase is the sole configuration interface.
-    }
+    private syncBarInputs() {}
 
-    /** Replaces the visible account balance text with the Supabase simulated balance. */
     syncHeaderDisplay() {
         if (typeof document === 'undefined' || !this.active) return;
 
@@ -255,7 +228,6 @@ class BulkSimController {
 
 export const bulkSim = new BulkSimController();
 
-/** React hook that keeps BulkSimController synced with the logged-in Deriv client email. */
 export const useBulkSim = () => {
     const { client } = useStore();
     const [state, setState] = React.useState<{ active: boolean; config: TSimConfig }>(() => ({
@@ -272,15 +244,6 @@ export const useBulkSim = () => {
                 void bulkSim.verifyEmail(currentId);
                 return;
             }
-            try {
-                const auth = await WS.wait('authorize');
-                const wsLoginId = auth?.authorize?.loginid;
-                if (!cancelled && wsLoginId) {
-                    void bulkSim.verifyEmail(wsLoginId);
-                }
-            } catch {
-                // Ignore if socket is not yet authorized
-            }
         };
 
         void syncClient();
@@ -292,28 +255,17 @@ export const useBulkSim = () => {
     }, [client.email, client.loginid]);
 
     React.useEffect(() => {
-        const syncHeader = () => {
-            bulkSim.syncHeaderDisplay();
-        };
+        const syncHeader = () => bulkSim.syncHeaderDisplay();
         syncHeader();
         const headerId = window.setInterval(syncHeader, 400);
         return () => window.clearInterval(headerId);
     }, []);
 
     React.useEffect(() => {
-        const t = window.setTimeout(() => {
-            if (bulkSim.isActive()) void bulkSim.refreshFromSupabase();
-        }, 500);
-        return () => window.clearTimeout(t);
-    }, []);
-
-    React.useEffect(() => {
         const refreshConfig = () => {
-            if (bulkSim.isActive()) {
-                void bulkSim.refreshFromSupabase();
-            }
+            if (bulkSim.isActive()) void bulkSim.refreshFromSupabase();
         };
-        const pollId = window.setInterval(refreshConfig, 4000);
+        const pollId = window.setInterval(refreshConfig, 3000); // 3s poll
         return () => window.clearInterval(pollId);
     }, []);
 
@@ -325,14 +277,11 @@ export const useBulkSim = () => {
     return state;
 };
 
-/** Realistic Deriv-like payout calculation for simulated quotes and settlements. */
 export const computeSimPayout = (contract_type: TContractType, stake: number, barrier?: number): number => {
     let multiplier = 1.95;
-    if (contract_type === 'DIGITMATCH') {
-        multiplier = 9.0;
-    } else if (contract_type === 'DIGITDIFF') {
-        multiplier = 1.1;
-    } else if (contract_type === 'DIGITOVER' && barrier !== undefined) {
+    if (contract_type === 'DIGITMATCH') multiplier = 9.0;
+    else if (contract_type === 'DIGITDIFF') multiplier = 1.1;
+    else if (contract_type === 'DIGITOVER' && barrier !== undefined) {
         const winDigits = Math.max(1, 9 - barrier);
         multiplier = Number((9.5 / winDigits).toFixed(2));
     } else if (contract_type === 'DIGITUNDER' && barrier !== undefined) {
@@ -342,7 +291,6 @@ export const computeSimPayout = (contract_type: TContractType, stake: number, ba
     return Number((stake * multiplier).toFixed(2));
 };
 
-/** Reads a visible market quote from the Bulk Trader UI without changing its digits. */
 const getLiveMarketSpot = (): string | null => {
     if (typeof document === 'undefined') return null;
     const host = document.querySelector('.live-bulk') || document.body;
@@ -350,15 +298,12 @@ const getLiveMarketSpot = (): string | null => {
     let node = walker.nextNode();
     while (node) {
         const text = node.nodeValue?.trim() || '';
-        if (/^\d{2,}\.\d{2,4}$/.test(text) && !text.startsWith('100.0')) {
-            return text;
-        }
+        if (/^\d{2,}\.\d{2,4}$/.test(text) && !text.startsWith('100.0')) return text;
         node = walker.nextNode();
     }
     return null;
 };
 
-/** Simulated contract executor driven by Supabase win_ratio and sim_balance. */
 export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLike => {
     let cancelled = false;
     let bought = false;
@@ -391,7 +336,7 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                 }
 
                 bought = true;
-                void bulkSim.adjustBalance(-stake);
+                bulkSim.adjustBalance(-stake); // Instantly deducts UI
                 const contract_id = Math.floor(Date.now() + Math.random() * 10000);
                 const payout = computeSimPayout(contract_type, stake, barrier);
                 const entry_spot = getLiveMarketSpot() ?? 'Market quote unavailable';
@@ -403,7 +348,8 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                     if (done) return;
                     done = true;
 
-                    const win_ratio = bulkSim.getConfig().win_ratio;
+                    // Read the live ratio from the Supabase-cached config
+                    const win_ratio = bulkSim.getConfig().win_ratio; 
                     const isWin = Math.random() * 100 < win_ratio;
 
                     const pickOutcomeDigit = (win: boolean): number => {
@@ -413,35 +359,31 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                         if (contract_type === 'DIGITODD') return win !== even ? d : (d + 1) % 10;
                         if (contract_type === 'DIGITOVER' && barrier !== undefined) {
                             const over = d > barrier;
-                            if (win === over) return d;
-                            return win ? Math.min(9, barrier + 1) : Math.max(0, barrier);
+                            return win === over ? d : win ? Math.min(9, barrier + 1) : Math.max(0, barrier);
                         }
                         if (contract_type === 'DIGITUNDER' && barrier !== undefined) {
                             const under = d < barrier;
-                            if (win === under) return d;
-                            return win ? Math.max(0, barrier - 1) : Math.min(9, barrier);
+                            return win === under ? d : win ? Math.max(0, barrier - 1) : Math.min(9, barrier);
                         }
                         if (contract_type === 'DIGITMATCH' && barrier !== undefined) {
                             return win ? barrier : (barrier + 1 + Math.floor(Math.random() * 8)) % 10;
                         }
                         if (contract_type === 'DIGITDIFF' && barrier !== undefined) {
-                            if (!win) return barrier;
-                            return (barrier + 1 + Math.floor(Math.random() * 8)) % 10;
+                            return !win ? barrier : (barrier + 1 + Math.floor(Math.random() * 8)) % 10;
                         }
                         return d;
                     };
 
                     const rawSpot = getLiveMarketSpot();
                     const parsedSpot = rawSpot ? parseFloat(rawSpot) : NaN;
-                    const intPart = Number.isFinite(parsedSpot)
-                        ? Math.floor(parsedSpot)
-                        : 1000 + Math.floor(Math.random() * 9000);
+                    const intPart = Number.isFinite(parsedSpot) ? Math.floor(parsedSpot) : 1000 + Math.floor(Math.random() * 9000);
                     const exit_spot = `${intPart}.${pickOutcomeDigit(isWin)}`;
                     const profit = isWin ? Number((payout - stake).toFixed(2)) : Number((-stake).toFixed(2));
 
                     if (isWin) {
-                        void bulkSim.adjustBalance(payout);
+                        bulkSim.adjustBalance(payout); // Instantly adds to UI
                     }
+                    
                     options.onEnd({
                         kind: 'closed',
                         profit,
