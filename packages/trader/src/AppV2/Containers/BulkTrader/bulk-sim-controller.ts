@@ -250,3 +250,75 @@ const pickOutcomeDigit = (contract_type: TContractType, isWin: boolean, barrier?
     const b = barrier ?? 5;
     const allDigits = Array.from({ length: 10 }, (_, idx) => idx);
     const matching = allDigits.filter(d => {
+        if (contract_type === 'DIGITEVEN') return d % 2 === 0;
+        if (contract_type === 'DIGITODD') return d % 2 !== 0;
+        if (contract_type === 'DIGITOVER') return d > b;
+        if (contract_type === 'DIGITUNDER') return d < b;
+        if (contract_type === 'DIGITMATCH') return d === b;
+        if (contract_type === 'DIGITDIFF') return d !== b;
+        return false;
+    });
+
+    const pool = isWin ? matching : allDigits.filter(d => !matching.includes(d));
+    const candidates = pool.length ? pool : allDigits;
+    return candidates[Math.floor(Math.random() * candidates.length)];
+};
+
+/** Simulated contract executor driven by Supabase win_ratio and sim_balance. */
+export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLike => {
+    let closed = false;
+    let nextId = Math.floor(Date.now() / 1000);
+    const timers = new Set<number>();
+
+    return {
+        execute: async req => {
+            if (closed) throw new Error('Executor closed');
+            const cfg = bulkSim.getConfig();
+            const stake = Number(req.amount);
+            if (cfg.sim_balance < stake) {
+                throw new Error('Insufficient simulated balance');
+            }
+
+            bulkSim.adjustBalance(-stake);
+            const contract_id = ++nextId;
+            const payout = computeSimPayout(req.contract_type as TContractType, stake, Number(req.barrier));
+            const durationMs = Math.max(1, Number(req.duration) || 1) * 1000;
+
+            const timer = window.setTimeout(() => {
+                timers.delete(timer);
+                if (closed) return;
+                const isWin = Math.random() * 100 < bulkSim.getConfig().win_ratio;
+                const exitDigit = pickOutcomeDigit(
+                    req.contract_type as TContractType,
+                    isWin,
+                    req.barrier !== undefined ? Number(req.barrier) : undefined
+                );
+                const profit = isWin ? Number((payout - stake).toFixed(2)) : Number((-stake).toFixed(2));
+                if (isWin) {
+                    bulkSim.adjustBalance(payout);
+                }
+                options.onContractUpdate?.({
+                    contract_id,
+                    is_sold: 1,
+                    status: isWin ? 'won' : 'lost',
+                    profit,
+                    sell_price: isWin ? payout : 0,
+                    exit_tick_display_value: `100.0${exitDigit}`,
+                } as never);
+            }, durationMs);
+            timers.add(timer);
+
+            return {
+                contract_id,
+                buy_price: stake,
+                payout,
+                longcode: `Simulated ${req.contract_type} on ${req.symbol}`,
+            };
+        },
+        close: () => {
+            closed = true;
+            timers.forEach(t => window.clearTimeout(t));
+            timers.clear();
+        },
+    };
+};
