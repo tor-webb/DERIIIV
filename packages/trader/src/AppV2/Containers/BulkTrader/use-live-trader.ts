@@ -6,19 +6,29 @@ import { useStore } from '@deriv/stores';
 import type { TBotApi } from '../BotBuilder/Engine/types';
 import { createWsBotApi } from '../BotBuilder/Engine/ws-adapter';
 
+import { createSimulatedExecutor, useBulkSim } from './bulk-sim-controller';
 import { LiveBulkTrader, TLiveOrder, TLiveSnapshot, TPlaceResult } from './live-bulk-trader';
 
-const EMPTY: TLiveSnapshot = { transactions: [], journal: [], placing: 0, open: 0, halted: false };
+const EMPTY: TLiveSnapshot = {
+    transactions: new Array<TLiveSnapshot['transactions'][number]>(),
+    journal: new Array<TLiveSnapshot['journal'][number]>(),
+    placing: 0,
+    open: 0,
+    halted: false,
+};
 
 /** Gives the page a live bulk trader for the account that is logged in, and its latest state. */
 export const useLiveTrader = () => {
     const { client } = useStore();
+    const sim = useBulkSim();
+
     const currency = client.currency || 'USD';
-    const is_virtual = !!client.is_virtual;
+    const is_virtual = sim.active ? true : !!client.is_virtual;
     const loginid = client.loginid ?? '';
 
-    const balance = React.useRef(Number(client.balance));
-    balance.current = Number(client.balance);
+    const activeBalance = sim.active ? sim.config.sim_balance : Number(client.balance);
+    const balance = React.useRef(activeBalance);
+    balance.current = activeBalance;
 
     const trader = React.useRef<LiveBulkTrader | null>(null);
     const [snapshot, setSnapshot] = React.useState<TLiveSnapshot>(EMPTY);
@@ -31,10 +41,11 @@ export const useLiveTrader = () => {
                 is_virtual,
                 getBalance: () => balance.current,
                 onChange: setSnapshot,
+                ...(sim.active && { createExecutor: createSimulatedExecutor }),
             });
         }
         return trader.current;
-    }, [currency, is_virtual]);
+    }, [currency, is_virtual, sim.active]);
 
     // a different account (or account type, or currency) needs a trader of its own; contracts not yet bought are cancelled
     React.useEffect(
@@ -43,13 +54,13 @@ export const useLiveTrader = () => {
             trader.current = null;
             setSnapshot(EMPTY);
         },
-        [loginid, is_virtual, currency]
+        [loginid, is_virtual, currency, sim.active]
     );
 
     const place = React.useCallback((order: TLiveOrder): TPlaceResult => ensure().place(order), [ensure]);
-    const stop = React.useCallback(() => trader.current?.stop(), []);
-    const resume = React.useCallback(() => trader.current?.resume(), []);
-    const reset = React.useCallback(() => trader.current?.reset(), []);
+    const stop = React.useCallback(() => trader.current?.stop(), new Array<unknown>());
+    const resume = React.useCallback(() => trader.current?.resume(), new Array<unknown>());
+    const reset = React.useCallback(() => trader.current?.reset(), new Array<unknown>());
 
     return { snapshot, place, stop, resume, reset };
 };
