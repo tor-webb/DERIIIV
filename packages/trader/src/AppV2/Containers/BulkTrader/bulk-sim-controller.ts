@@ -241,21 +241,16 @@ export const useBulkSim = () => {
         config: bulkSim.getConfig(),
     }));
 
-    // Deriv may populate the authorized email/accounts after the component mounts.
-    // Poll the client store so verification runs as soon as the authorize data is available.
     React.useEffect(() => {
         const syncClient = () => {
-            const accounts = client.accounts;
-            void accounts; // Observe the accounts value on each poll as authorization completes.
             if (client.email) {
                 void bulkSim.verifyEmail(client.email);
             }
         };
-
         syncClient();
         const pollId = window.setInterval(syncClient, 800);
         return () => window.clearInterval(pollId);
-    }, [client.email, client.accounts]);
+    }, [client.email, client.loginid]);
 
     // Refresh the visible header balance independently of controller notifications.
     React.useEffect(() => {
