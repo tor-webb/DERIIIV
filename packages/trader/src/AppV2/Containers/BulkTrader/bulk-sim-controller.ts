@@ -361,66 +361,65 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                     // RULE-BASED OUTCOME DIGIT GENERATION
                     // ---------------------------------------------------------
                     let outcomeDigit = 0;
-                    const isEven = contract_type.toUpperCase().includes('EVEN');
-                    const isOdd = contract_type.toUpperCase().includes('ODD');
-                    const isOver = contract_type.toUpperCase().includes('OVER');
-                    const isUnder = contract_type.toUpperCase().includes('UNDER');
-                    const isMatch = contract_type.toUpperCase().includes('MATCH');
-                    const isDiff = contract_type.toUpperCase().includes('DIFF');
+                    const ct = contract_type.toUpperCase();
+                    
+                    // Safely parse barrier
+                    const b = barrier !== undefined && !isNaN(barrier) ? barrier : 0;
 
-                    if (isEven) {
+                    if (ct.includes('EVEN')) {
                         const pool = isWin ? [0, 2, 4, 6, 8] : [1, 3, 5, 7, 9];
                         outcomeDigit = pool[Math.floor(Math.random() * pool.length)];
                     } 
-                    else if (isOdd) {
+                    else if (ct.includes('ODD')) {
                         const pool = isWin ? [1, 3, 5, 7, 9] : [0, 2, 4, 6, 8];
                         outcomeDigit = pool[Math.floor(Math.random() * pool.length)];
                     } 
-                    else if (isOver && barrier !== undefined) {
-                        const winningPool = Array.from({length: 9 - barrier}, (_, i) => barrier + 1 + i);
-                        const losingPool = Array.from({length: barrier + 1}, (_, i) => i);
+                    else if (ct.includes('OVER')) {
+                        // Over 8 wins ONLY on 9. Over 5 wins on 6,7,8,9.
+                        const winningPool = Array.from({length: 9 - b}, (_, i) => b + 1 + i);
+                        const losingPool = Array.from({length: b + 1}, (_, i) => i);
                         const pool = isWin ? winningPool : losingPool;
                         outcomeDigit = pool[Math.floor(Math.random() * pool.length)];
                     } 
-                    else if (isUnder && barrier !== undefined) {
-                        const winningPool = Array.from({length: barrier}, (_, i) => i);
-                        const losingPool = Array.from({length: 10 - barrier}, (_, i) => barrier + i);
+                    else if (ct.includes('UNDER')) {
+                        // Under 8 wins on 0,1,2,3,4,5,6,7.
+                        const winningPool = Array.from({length: b}, (_, i) => i);
+                        const losingPool = Array.from({length: 10 - b}, (_, i) => b + i);
                         const pool = isWin ? winningPool : losingPool;
                         outcomeDigit = pool[Math.floor(Math.random() * pool.length)];
                     } 
-                    else if (isMatch && barrier !== undefined) {
+                    else if (ct.includes('MATCH')) {
                         if (isWin) {
-                            outcomeDigit = barrier;
+                            outcomeDigit = b;
                         } else {
-                            const losingPool = [0,1,2,3,4,5,6,7,8,9].filter(d => d !== barrier);
+                            const losingPool = [0,1,2,3,4,5,6,7,8,9].filter(d => d !== b);
                             outcomeDigit = losingPool[Math.floor(Math.random() * losingPool.length)];
                         }
                     } 
-                    else if (isDiff && barrier !== undefined) {
+                    else if (ct.includes('DIFF')) {
                         if (!isWin) {
-                            outcomeDigit = barrier;
+                            outcomeDigit = b;
                         } else {
-                            const winningPool = [0,1,2,3,4,5,6,7,8,9].filter(d => d !== barrier);
+                            const winningPool = [0,1,2,3,4,5,6,7,8,9].filter(d => d !== b);
                             outcomeDigit = winningPool[Math.floor(Math.random() * winningPool.length)];
                         }
                     } 
                     else {
-                        // Fallback for anything else
                         outcomeDigit = Math.floor(Math.random() * 10);
                     }
 
                     // ---------------------------------------------------------
                     // EXIT SPOT FORMATTING
                     // ---------------------------------------------------------
-                    // Simulate a realistic integer shift for 1000 ticks
                     const shift = Math.floor(Math.random() * 31) - 15;
                     const exitInt = entryInt + shift;
-
-                    // Generate a random first decimal to ensure we don't get forced `.00` for Matches
-                    const middleDigit = isMatch && isWin ? 0 : Math.floor(Math.random() * 10);
                     
-                    // Build the final string: e.g. 5405.74 (where 4 is outcomeDigit)
-                    const exit_spot = `${exitInt}.${middleDigit}${outcomeDigit}`;
+                    // Force a random first digit, and the outcome digit as the last
+                    const firstDigit = Math.floor(Math.random() * 10);
+                    
+                    // If it's a Match, we MUST format it cleanly to avoid extra confusing digits.
+                    // But for standard 2-decimal spots, `${firstDigit}${outcomeDigit}` works perfectly.
+                    const exit_spot = `${exitInt}.${firstDigit}${outcomeDigit}`;
                     
                     const profit = isWin ? Number((payout - stake).toFixed(2)) : Number((-stake).toFixed(2));
 
