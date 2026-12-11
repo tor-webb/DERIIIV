@@ -249,3 +249,4 @@ export const computeSimPayout = (contract_type: TContractType, stake: number, ba
 const pickOutcomeDigit = (contract_type: TContractType, isWin: boolean, barrier?: number): number => {
     const b = barrier ?? 5;
     const allDigits = Array.from({ length: 10 }, (_, idx) => idx);
+    const matching = allDigits.filter(d => {
