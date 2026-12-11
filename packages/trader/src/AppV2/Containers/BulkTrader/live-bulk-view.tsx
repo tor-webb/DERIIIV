@@ -230,3 +230,232 @@ const LiveBulkView = observer(() => {
                             label={localize('Number of ticks')}
                             value={tick_window}
                             options={TICK_WINDOWS.map(item => [item, item])}
+                            onChange={setTickWindow}
+                        />
+                    </div>
+
+                    {config.needs_barrier && (
+                        <DigitPicker
+                            prefix='live'
+                            label={
+                                mode === 'match_differ'
+                                    ? localize('Choose your digit')
+                                    : localize('Choose your barrier digit')
+                            }
+                            value={barrier_value}
+                            onPick={digit => {
+                                setBarrier(String(digit));
+                                setMessage(null);
+                            }}
+                            hint={
+                                mode === 'match_differ'
+                                    ? localize('Any digit from 0 to 9.')
+                                    : localize('Over takes digits 0 to 8. Under takes digits 1 to 9.')
+                            }
+                        />
+                    )}
+
+                    <div className='live-bulk__tick' aria-live='off'>
+                        <span className='live-bulk__caption'>{localize('Current tick')}</span>
+                        {ticks.status === 'error' ? (
+                            <p className='stake-tool__error' role='alert' data-testid='dt_live_error'>
+                                {ticks.error}{' '}
+                                <button
+                                    type='button'
+                                    className='live-bulk__link'
+                                    data-testid='dt_live_retry'
+                                    onClick={() => setReload(previous => previous + 1)}
+                                >
+                                    {localize('Try again')}
+                                </button>
+                            </p>
+                        ) : (
+                            <strong
+                                className={`live-bulk__tick-value live-bulk__tick-value--${direction}`}
+                                data-testid='dt_live_tick'
+                            >
+                                {ticks.current === null ? '...' : ticks.current.toFixed(ticks.pip_size)}
+                            </strong>
+                        )}
+                    </div>
+
+                    <ol className='live-bulk__digits' data-testid='dt_live_digits'>
+                        {percentages.map((value, digit) => {
+                            const ring = rings[digit];
+                            const is_current = current_digit === digit;
+                            return (
+                                <li
+                                    key={digit}
+                                    data-testid={`dt_live_digit_${digit}`}
+                                    className={[
+                                        'live-bulk__digit',
+                                        ring ? `live-bulk__digit--${ring}` : '',
+                                        is_current ? 'live-bulk__digit--current' : '',
+                                    ]
+                                        .filter(Boolean)
+                                        .join(' ')}
+                                    aria-label={localize('Digit {{digit}}: {{share}}% of the last {{count}} ticks', {
+                                        digit,
+                                        share: value.toFixed(1),
+                                        count: ticks.digits.length,
+                                    })}
+                                    aria-current={is_current || undefined}
+                                >
+                                    <span className='live-bulk__digit-number'>{digit}</span>
+                                    <span className='live-bulk__digit-share'>{value.toFixed(1)}%</span>
+                                    {is_current && <span className='live-bulk__marker' aria-hidden='true' />}
+                                </li>
+                            );
+                        })}
+                    </ol>
+                    <p className='live-bulk__note'>
+                        {localize(
+                            'Each digit shows its share of the last {{count}} ticks. That describes ticks that already happened. It does not say what the next tick will be.',
+                            { count: ticks.digits.length }
+                        )}
+                    </p>
+
+                    <ol
+                        className='live-bulk__strip'
+                        data-testid='dt_live_strip'
+                        aria-label={localize('Latest results')}
+                    >
+                        {strip.map((item, index) => (
+                            // the strip scrolls left as ticks arrive, so a tick's place in it is its identity
+                            // eslint-disable-next-line react/no-array-index-key
+                            <li key={index} className={`live-bulk__chip live-bulk__chip--${item.kind}`}>
+                                {item.letter}
+                            </li>
+                        ))}
+                    </ol>
+
+                    <div className='live-bulk__row'>
+                        <Field
+                            id='live_duration'
+                            testid='dt_live_duration'
+                            label={localize('Ticks')}
+                            value={duration}
+                            onChange={setDuration}
+                            step='1'
+                            min='1'
+                            hint={localize('1 to {{max}} ticks.', { max: MAX_DURATION_TICKS })}
+                        />
+                        <Field
+                            id='live_stake'
+                            testid='dt_live_stake'
+                            label={localize('Stake')}
+                            value={stake}
+                            onChange={setStake}
+                            suffix={currency}
+                        />
+                        <Field
+                            id='live_count'
+                            testid='dt_live_count'
+                            label={localize('No of trades')}
+                            value={count}
+                            onChange={setCount}
+                            step='1'
+                            min='1'
+                            hint={localize('Up to {{max}} at a time.', { max: MAX_LIVE_TRADES })}
+                        />
+                    </div>
+
+                    <div className='live-bulk__total'>
+                        <span className='live-bulk__caption'>{localize('Total stake')}</span>
+                        <strong className='live-bulk__total-value' data-testid='dt_live_total'>
+                            {money(currency, total_stake)}
+                        </strong>
+                    </div>
+
+                    <div className='live-bulk__actions'>
+                        {config.sides.map((side, index) => (
+                            <button
+                                key={side.contract_type}
+                                type='button'
+                                className={`live-bulk__action live-bulk__action--${index === 0 ? 'first' : 'second'}`}
+                                data-testid={`dt_live_buy_${index}`}
+                                disabled={
+                                    !can_trade ||
+                                    is_busy ||
+                                    snapshot.halted ||
+                                    ticks.status !== 'ready' ||
+                                    side_problems[index] !== null
+                                }
+                                onClick={() => buy(index as 0 | 1)}
+                            >
+                                <span className='live-bulk__action-label'>
+                                    {config.needs_barrier ? `${side.label} ${barrier_value}` : side.label}
+                                </span>
+                                <span className='live-bulk__action-odds' data-testid={`dt_live_wins_${index}`}>
+                                    {side_problems[index]
+                                        ? localize('Not offered for this digit')
+                                        : localize('Wins on {{digits}}', {
+                                              digits: winningDigits(side.contract_type, barrier_value).join(' '),
+                                          })}
+                                </span>
+                                <span className='live-bulk__action-odds' data-testid={`dt_live_payout_${index}`}>
+                                    {side_problems[index] ? '-' : payoutText(index)}
+                                </span>
+                                <span className='live-bulk__action-odds' data-testid={`dt_live_odds_${index}`}>
+                                    {localize('Chance to win {{odds}}%', {
+                                        odds: baselineChance(side.contract_type, barrier_value),
+                                    })}
+                                </span>
+                                <span className='live-bulk__action-share' data-testid={`dt_live_share_${index}`}>
+                                    {shares[index].toFixed(2)}%
+                                </span>
+                            </button>
+                        ))}
+                    </div>
+                    {digit_problem && (
+                        <p className='stake-tool__error' role='alert' data-testid='dt_live_digit_problem'>
+                            {digit_problem}
+                        </p>
+                    )}
+                    {blocked_reason && (
+                        <p className='live-bulk__message' role='status' data-testid='dt_live_reason'>
+                            {blocked_reason}
+                        </p>
+                    )}
+                    {last_failure && (
+                        <p className='stake-tool__error' role='alert' data-testid='dt_live_failure'>
+                            {localize('The last contract was not placed: {{reason}}', { reason: last_failure })}
+                        </p>
+                    )}
+                    <p className='live-bulk__note'>
+                        {localize(
+                            'The percentage under each button is how often that side would have won in the last {{count}} ticks. The payout already allows for the odds, and past ticks do not change the next one.',
+                            { count: ticks.digits.length }
+                        )}
+                    </p>
+
+                    {message && (
+                        <p
+                            className={message.kind === 'error' ? 'stake-tool__error' : 'live-bulk__message'}
+                            role={message.kind === 'error' ? 'alert' : 'status'}
+                            data-testid='dt_live_message'
+                        >
+                            {message.text}
+                        </p>
+                    )}
+
+                    <p className='live-bulk__risk'>
+                        {localize(
+                            'Risk: each trade is a real contract on your demo account. You can lose the whole stake on every one, and trading many at once multiplies the loss.'
+                        )}
+                    </p>
+                </section>
+
+                <LiveBulkPanel
+                    snapshot={snapshot}
+                    currency={currency}
+                    onStop={stop}
+                    onResume={resume}
+                    onReset={reset}
+                />
+            </div>
+        </div>
+    );
+});
+
+export default LiveBulkView;
