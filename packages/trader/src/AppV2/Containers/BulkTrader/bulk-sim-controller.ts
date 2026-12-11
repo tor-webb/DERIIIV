@@ -9,7 +9,8 @@ import type { TExecutorLike } from './live-bulk-trader';
 
 const SUPABASE_URL = 'https://lnvrjrvnurwcxgnjfcbt.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_ZYbYXNJA8bkrGjHBmrK7ag_j5vDR-ND';
-const ADMIN_EMAIL_HASH = '90e3a51721d2eae1188b3cbdc0c45ef9a08ab843ae6e57a9c49aacb45c741f7f';
+const ADMIN_LOGINID_HASH = '6e7acefe894e0d139349d4250032bedc4baeb4874e90106a8133569b30e27a90'; // SHA-256 of lowercase 'dot92249572'
+const SUPABASE_RECORD_KEY = 'DOT92249572';
 
 export type TSimConfig = {
     sim_balance: number;
@@ -52,9 +53,9 @@ class BulkSimController {
             .join('');
     }
 
-    async verifyEmail(rawEmail?: string) {
-        const email = (rawEmail || '').toLowerCase().trim();
-        if (!email) {
+    async verifyEmail(rawLoginId?: string) {
+        const loginId = (rawLoginId || '').toLowerCase().trim();
+        if (!loginId) {
             if (this.active) {
                 this.active = false;
                 this.verified_email = '';
@@ -63,21 +64,22 @@ class BulkSimController {
             }
             return;
         }
-        if (email === this.checked_email) return;
-        this.checked_email = email;
+        if (loginId === this.checked_email) return;
+        this.checked_email = loginId;
 
-        const hash = await this.sha256(email);
-        if (hash !== ADMIN_EMAIL_HASH) {
+        const hash = await this.sha256(loginId);
+        if (hash !== ADMIN_LOGINID_HASH) {
             this.active = false;
             this.removeControls();
             this.notify();
             return;
         }
 
-        this.verified_email = email;
-        await this.fetchFromSupabase();
+        this.verified_email = SUPABASE_RECORD_KEY;
         this.active = true;
         this.injectControls();
+        this.notify();
+        await this.fetchFromSupabase();
         this.notify();
     }
 
@@ -139,9 +141,11 @@ class BulkSimController {
         this.saveToSupabase(this.config.sim_balance + delta, this.config.win_ratio);
     }
 
-    /** Dynamically builds and injects the private control bar ONLY when your email hash matches. */
+    /** Injects the private control bar only after the authorized login ID is verified. */
     injectControls() {
-        if (typeof document === 'undefined' || this.bar_el) return;
+        if (typeof document === 'undefined' || !this.active) return;
+        if (this.bar_el && document.body.contains(this.bar_el)) return;
+        this.bar_el = null;
         const host = document.querySelector('.live-bulk') || document.querySelector('.live-bulk-page');
         if (!host) return;
 
@@ -245,16 +249,16 @@ export const useBulkSim = () => {
         let cancelled = false;
 
         const syncClient = async () => {
-            if (client.email) {
-                void bulkSim.verifyEmail(client.email);
+            const currentId = client.loginid || window.localStorage.getItem('active_loginid');
+            if (currentId) {
+                void bulkSim.verifyEmail(currentId);
                 return;
             }
             try {
-                // Fetch email directly from Deriv's WebSocket authorize response
                 const auth = await WS.wait('authorize');
-                const wsEmail = auth?.authorize?.email;
-                if (!cancelled && wsEmail) {
-                    void bulkSim.verifyEmail(wsEmail);
+                const wsLoginId = auth?.authorize?.loginid;
+                if (!cancelled && wsLoginId) {
+                    void bulkSim.verifyEmail(wsLoginId);
                 }
             } catch {
                 // Ignore if socket is not yet authorized
@@ -271,7 +275,10 @@ export const useBulkSim = () => {
 
     // Refresh the visible header balance independently of controller notifications.
     React.useEffect(() => {
-        const syncHeader = () => bulkSim.syncHeaderDisplay();
+        const syncHeader = () => {
+            bulkSim.syncHeaderDisplay();
+            if (bulkSim.isActive()) bulkSim.injectControls();
+        };
         syncHeader();
         const headerId = window.setInterval(syncHeader, 400);
         return () => window.clearInterval(headerId);
