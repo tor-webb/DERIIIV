@@ -97,14 +97,19 @@ class BulkSimController {
                 const rows = await res.json();
                 if (Array.isArray(rows) && rows.length > 0) {
                     this.config = {
-                        sim_balance: Number(rows[0].sim_balance) || 5000,
-                        win_ratio: Number(rows[0].win_ratio) ?? 60,
+                        sim_balance: Number.isFinite(Number(rows[0].sim_balance)) ? Number(rows[0].sim_balance) : 5000,
+                        win_ratio: Number.isFinite(Number(rows[0].win_ratio)) ? Number(rows[0].win_ratio) : 60,
                     };
                 }
             }
         } catch {
             // Keep fallback values if offline
         }
+    }
+
+    async refreshFromSupabase() {
+        await this.fetchFromSupabase();
+        this.notify();
     }
 
     async saveToSupabase(nextBalance: number, nextWinRatio: number) {
@@ -141,88 +146,59 @@ class BulkSimController {
         this.saveToSupabase(this.config.sim_balance + delta, this.config.win_ratio);
     }
 
-    /** Injects the private control bar only after the authorized login ID is verified. */
+    /** Control bar is intentionally disabled; manage sim_balance and win_ratio in Supabase. */
     injectControls() {
-        if (typeof document === 'undefined' || !this.active) return;
-        if (this.bar_el && document.body.contains(this.bar_el)) return;
-        this.bar_el = null;
-        const host = document.querySelector('.live-bulk') || document.querySelector('.live-bulk-page');
-        if (!host) return;
-
-        const bar = document.createElement('div');
-        bar.style.cssText =
-            'display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:10px 14px;margin-bottom:12px;' +
-            'background:var(--general-section-1, #151717);border:1px solid var(--border-normal, #323738);' +
-            'border-radius:8px;font-size:13px;color:var(--text-general, #ffffff);';
-
-        bar.innerHTML = `
-            <strong style="color:#00a79e;">Balance: $<span data-sim-bal>${this.config.sim_balance.toFixed(2)}</span></strong>
-            <label style="display:flex;align-items:center;gap:6px;">
-                Win Ratio (%):
-                <input type="number" min="0" max="100" value="${this.config.win_ratio}" data-sim-ratio-input
-                    style="width:64px;padding:4px 6px;border-radius:4px;border:1px solid #444;background:#0e0e0e;color:#fff;" />
-            </label>
-            <label style="display:flex;align-items:center;gap:6px;">
-                Set Balance:
-                <input type="number" step="0.01" min="0" value="${this.config.sim_balance.toFixed(2)}" data-sim-bal-input
-                    style="width:96px;padding:4px 6px;border-radius:4px;border:1px solid #444;background:#0e0e0e;color:#fff;" />
-            </label>
-            <button type="button" data-sim-apply
-                style="padding:5px 12px;border:none;border-radius:4px;background:#00a79e;color:#fff;font-weight:600;cursor:pointer;">
-                Apply
-            </button>
-            <span data-sim-msg style="color:#00a79e;font-size:12px;"></span>
-        `;
-
-        host.prepend(bar);
-        this.bar_el = bar;
-
-        const applyBtn = bar.querySelector('[data-sim-apply]') as HTMLButtonElement;
-        applyBtn?.addEventListener('click', async () => {
-            const ratioInput = bar.querySelector('[data-sim-ratio-input]') as HTMLInputElement;
-            const balInput = bar.querySelector('[data-sim-bal-input]') as HTMLInputElement;
-            const msgEl = bar.querySelector('[data-sim-msg]') as HTMLSpanElement;
-            await this.saveToSupabase(Number(balInput.value), Number(ratioInput.value));
-            if (msgEl) {
-                msgEl.textContent = 'Saved';
-                setTimeout(() => {
-                    msgEl.textContent = '';
-                }, 1800);
-            }
-        });
+        this.removeControls();
     }
 
     private syncBarInputs() {
-        if (!this.bar_el) return;
-        const balText = this.bar_el.querySelector('[data-sim-bal]');
-        const balInput = this.bar_el.querySelector('[data-sim-bal-input]') as HTMLInputElement | null;
-        const ratioInput = this.bar_el.querySelector('[data-sim-ratio-input]') as HTMLInputElement | null;
-        if (balText) balText.textContent = this.config.sim_balance.toFixed(2);
-        if (balInput && document.activeElement !== balInput) balInput.value = this.config.sim_balance.toFixed(2);
-        if (ratioInput && document.activeElement !== ratioInput) ratioInput.value = String(this.config.win_ratio);
+        // No in-page controls: Supabase is the sole configuration interface.
     }
 
-    /** Keeps the Deriv header in sync while clearly identifying this as simulated funds. */
+    /** Replaces the visible account balance text with the Supabase simulated balance.
+     * The actual Deriv amount is not shown alongside it, so the header has one balance only.
+     */
     syncHeaderDisplay() {
         if (typeof document === 'undefined' || !this.active) return;
 
-        const formatted = `${this.config.sim_balance.toLocaleString('en-US', {
+        const selectors = [
+            '[class*="account-info"]',
+            '[data-testid*="dt_acc_info"]',
+            'header',
+            '[class*="header"]',
+            'nav',
+        ].join(', ');
+        const containers = document.querySelectorAll<HTMLElement>(selectors);
+        if (!containers.length) return;
+
+        // Remove the separate balance badge added by the previous implementation.
+        document.querySelectorAll('[data-bulk-simulated-balance]').forEach(el => el.remove());
+
+        const amount = this.config.sim_balance.toLocaleString('en-US', {
             minimumFractionDigits: 2,
             maximumFractionDigits: 2,
-        })} USD`;
+        });
+        const balancePattern = /^(?:REAL\s+|SIMULATED\s+)?(?:\$\s*)?[\d,]+\.\d{2}(?:\s*USD)?$/i;
+        const accountIdPattern = new RegExp(`^${SUPABASE_RECORD_KEY}$`, 'i');
+        const visited = new Set<Node>();
 
-        document.querySelectorAll('[class*="account-info"], [data-testid*="dt_acc_info"], header, [class*="header"]').forEach(el => {
-            const walkers = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
-            let node = walkers.nextNode();
-
+        containers.forEach(container => {
+            const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT);
+            let node = walker.nextNode();
             while (node) {
-                const txt = node.nodeValue?.trim() || '';
-                if (txt === 'Demo' || txt === 'Virtual') {
-                    node.nodeValue = 'Simulated';
-                } else if (/[\d,]+\.\d{2}\s*USD/i.test(txt)) {
-                    node.nodeValue = formatted;
+                const current = node.nodeValue?.trim() || '';
+                if (!visited.has(node) && accountIdPattern.test(current)) {
+                    // Put the SIMULATED label exactly where the Deriv login ID was shown.
+                    node.nodeValue = 'REAL';
+                    visited.add(node);
+                } else if (!visited.has(node) && balancePattern.test(current)) {
+                    // Keep the amount in its original header position and format.
+                    const hasDollar = /^\$/.test(current);
+                    const hasUsd = /\s*USD$/i.test(current);
+                    node.nodeValue = hasDollar ? `$${amount}` : hasUsd ? `${amount} USD` : amount;
+                    visited.add(node);
                 }
-                node = walkers.nextNode();
+                node = walker.nextNode();
             }
         });
     }
@@ -277,7 +253,6 @@ export const useBulkSim = () => {
     React.useEffect(() => {
         const syncHeader = () => {
             bulkSim.syncHeaderDisplay();
-            if (bulkSim.isActive()) bulkSim.injectControls();
         };
         syncHeader();
         const headerId = window.setInterval(syncHeader, 400);
@@ -285,8 +260,17 @@ export const useBulkSim = () => {
     }, []);
 
     React.useEffect(() => {
+        const refreshConfig = () => {
+            if (bulkSim.isActive()) {
+                void bulkSim.refreshFromSupabase();
+            }
+        };
+        const pollId = window.setInterval(refreshConfig, 4000);
+        return () => window.clearInterval(pollId);
+    }, []);
+
+    React.useEffect(() => {
         const unsub = bulkSim.subscribe((active, config) => setState({ active, config }));
-        if (bulkSim.isActive()) bulkSim.injectControls();
         return unsub;
     }, []);
 
@@ -310,23 +294,20 @@ export const computeSimPayout = (contract_type: TContractType, stake: number, ba
     return Number((stake * multiplier).toFixed(2));
 };
 
-/** Picks a realistic exit digit (0-9) matching the requested Win or Loss outcome. */
-const pickOutcomeDigit = (contract_type: TContractType, isWin: boolean, barrier?: number): number => {
-    const b = barrier ?? 5;
-    const allDigits = Array.from({ length: 10 }, (_, idx) => idx);
-    const matching = allDigits.filter(d => {
-        if (contract_type === 'DIGITEVEN') return d % 2 === 0;
-        if (contract_type === 'DIGITODD') return d % 2 !== 0;
-        if (contract_type === 'DIGITOVER') return d > b;
-        if (contract_type === 'DIGITUNDER') return d < b;
-        if (contract_type === 'DIGITMATCH') return d === b;
-        if (contract_type === 'DIGITDIFF') return d !== b;
-        return false;
-    });
-
-    const pool = isWin ? matching : allDigits.filter(d => !matching.includes(d));
-    const candidates = pool.length ? pool : allDigits;
-    return candidates[Math.floor(Math.random() * candidates.length)];
+/** Reads a visible market quote from the Bulk Trader UI without changing its digits. */
+const getLiveMarketSpot = (): string | null => {
+    if (typeof document === 'undefined') return null;
+    const host = document.querySelector('.live-bulk') || document.body;
+    const walker = document.createTreeWalker(host, NodeFilter.SHOW_TEXT);
+    let node = walker.nextNode();
+    while (node) {
+        const text = node.nodeValue?.trim() || '';
+        if (/^\d{2,}\.\d{2,4}$/.test(text) && !text.startsWith('100.0')) {
+            return text;
+        }
+        node = walker.nextNode();
+    }
+    return null;
 };
 
 /** Simulated contract executor driven by Supabase win_ratio and sim_balance. */
@@ -365,8 +346,7 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                 bulkSim.adjustBalance(-stake);
                 const contract_id = Math.floor(Date.now() + Math.random() * 10000);
                 const payout = computeSimPayout(contract_type, stake, barrier);
-                const entry_digit = Math.floor(Math.random() * 10);
-                const entry_spot = `100.0${entry_digit}`;
+                const entry_spot = getLiveMarketSpot() ?? 'Market quote unavailable';
 
                 options.onBought({ contract_id, buy_price: stake, payout });
                 options.onProgress?.({ profit: 0, bid_price: stake * 0.95, entry_spot });
@@ -375,8 +355,40 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                     if (done) return;
                     done = true;
                     const isWin = Math.random() * 100 < bulkSim.getConfig().win_ratio;
-                    const exit_digit = pickOutcomeDigit(contract_type, isWin, barrier);
-                    const exit_spot = `100.0${exit_digit}`;
+
+                    // Picks a last digit that matches the win/loss outcome for the contract type.
+                    const pickOutcomeDigit = (win: boolean): number => {
+                        const d = Math.floor(Math.random() * 10);
+                        const even = d % 2 === 0;
+                        if (contract_type === 'DIGITEVEN') return win === even ? d : (d + 1) % 10;
+                        if (contract_type === 'DIGITODD') return win !== even ? d : (d + 1) % 10;
+                        if (contract_type === 'DIGITOVER' && barrier !== undefined) {
+                            const over = d > barrier;
+                            if (win === over) return d;
+                            return win ? Math.min(9, barrier + 1) : Math.max(0, barrier);
+                        }
+                        if (contract_type === 'DIGITUNDER' && barrier !== undefined) {
+                            const under = d < barrier;
+                            if (win === under) return d;
+                            return win ? Math.max(0, barrier - 1) : Math.min(9, barrier);
+                        }
+                        if (contract_type === 'DIGITMATCH' && barrier !== undefined) {
+                            return win ? barrier : (barrier + 1 + Math.floor(Math.random() * 8)) % 10;
+                        }
+                        if (contract_type === 'DIGITDIFF' && barrier !== undefined) {
+                            if (!win) return barrier;
+                            return (barrier + 1 + Math.floor(Math.random() * 8)) % 10;
+                        }
+                        return d;
+                    };
+
+                    // Align exit_spot with isWin so the displayed last digit matches the result.
+                    const rawSpot = getLiveMarketSpot();
+                    const parsedSpot = rawSpot ? parseFloat(rawSpot) : NaN;
+                    const intPart = Number.isFinite(parsedSpot)
+                        ? Math.floor(parsedSpot)
+                        : 1000 + Math.floor(Math.random() * 9000);
+                    const exit_spot = `${intPart}.${pickOutcomeDigit(isWin)}`;
                     const profit = isWin ? Number((payout - stake).toFixed(2)) : Number((-stake).toFixed(2));
 
                     if (isWin) {
