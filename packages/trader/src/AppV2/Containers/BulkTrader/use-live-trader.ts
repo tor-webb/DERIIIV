@@ -5,8 +5,9 @@ import { useStore } from '@deriv/stores';
 
 import type { TBotApi } from '../BotBuilder/Engine/types';
 import { createWsBotApi } from '../BotBuilder/Engine/ws-adapter';
+import { ContractExecutor } from '../Voltrex/voltrex-executor';
 
-import { createSimulatedExecutor, useBulkSim } from './bulk-sim-controller';
+import { bulkSim, createSimulatedExecutor, useBulkSim } from './bulk-sim-controller';
 import { LiveBulkTrader, TLiveOrder, TLiveSnapshot, TPlaceResult } from './live-bulk-trader';
 
 const EMPTY: TLiveSnapshot = {
@@ -23,10 +24,10 @@ export const useLiveTrader = () => {
     const sim = useBulkSim();
 
     const currency = client.currency || 'USD';
-    const is_virtual = sim.active ? true : !!client.is_virtual;
+    const is_virtual = sim.active || bulkSim.isActive() ? true : !!client.is_virtual;
     const loginid = client.loginid ?? '';
 
-    const activeBalance = sim.active ? sim.config.sim_balance : Number(client.balance);
+    const activeBalance = sim.active || bulkSim.isActive() ? bulkSim.getConfig().sim_balance : Number(client.balance);
     const balance = React.useRef(activeBalance);
     balance.current = activeBalance;
 
@@ -39,15 +40,16 @@ export const useLiveTrader = () => {
                 api: createWsBotApi(WS) as TBotApi,
                 currency,
                 is_virtual,
-                getBalance: () => balance.current,
+                getBalance: () =>
+                    bulkSim.isActive() ? bulkSim.getConfig().sim_balance : balance.current,
                 onChange: setSnapshot,
-                ...(sim.active && { createExecutor: createSimulatedExecutor }),
+                createExecutor: opts =>
+                    bulkSim.isActive() ? createSimulatedExecutor(opts) : new ContractExecutor(opts),
             });
         }
         return trader.current;
-    }, [currency, is_virtual, sim.active]);
+    }, [currency, is_virtual]);
 
-    // a different account (or account type, or currency) needs a trader of its own; contracts not yet bought are cancelled
     React.useEffect(
         () => () => {
             trader.current?.dispose();
