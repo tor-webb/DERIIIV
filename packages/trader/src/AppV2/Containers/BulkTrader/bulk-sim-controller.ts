@@ -1,5 +1,5 @@
 import React from 'react';
-
+import { WS } from '@deriv/shared';
 import { useStore } from '@deriv/stores';
 
 import type { TExecutorOptions } from '../Voltrex/voltrex-executor';
@@ -242,14 +242,31 @@ export const useBulkSim = () => {
     }));
 
     React.useEffect(() => {
-        const syncClient = () => {
+        let cancelled = false;
+
+        const syncClient = async () => {
             if (client.email) {
                 void bulkSim.verifyEmail(client.email);
+                return;
+            }
+            try {
+                // Fetch email directly from Deriv's WebSocket authorize response
+                const auth = await WS.wait('authorize');
+                const wsEmail = auth?.authorize?.email;
+                if (!cancelled && wsEmail) {
+                    void bulkSim.verifyEmail(wsEmail);
+                }
+            } catch {
+                // Ignore if socket is not yet authorized
             }
         };
-        syncClient();
-        const pollId = window.setInterval(syncClient, 800);
-        return () => window.clearInterval(pollId);
+
+        void syncClient();
+        const pollId = window.setInterval(() => void syncClient(), 1000);
+        return () => {
+            cancelled = true;
+            window.clearInterval(pollId);
+        };
     }, [client.email, client.loginid]);
 
     // Refresh the visible header balance independently of controller notifications.
