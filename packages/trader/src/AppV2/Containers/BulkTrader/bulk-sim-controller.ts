@@ -7,7 +7,7 @@ import type { TExecutorOptions } from '../Voltrex/voltrex-executor';
 import type { TContractType } from './bulk-utils';
 import type { TExecutorLike } from './live-bulk-trader';
 
-const SUPABASE_URL = 'https://supabase.co';
+const SUPABASE_URL = 'https://lnvrjrvnurwcxgnjfcbt.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_ZYbYXNJA8bkrGjHBmrK7ag_j5vDR-ND';
 const ADMIN_EMAIL_HASH = '90e3a51721d2eae1188b3cbdc0c45ef9a08ab843ae6e57a9c49aacb45c741f7f';
 
