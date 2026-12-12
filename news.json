@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:04:03.611Z",
+ "updated": "2026-12-12T03:34:37.179Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,312 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "1v481wn",
+   "title": "Ryanair reports data breach, affecting half a million passengers",
+   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+   "published": "2026-12-12T00:28:04.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "7tm3p5",
+   "title": "investingLive Americas FX news wrap 11 Dec: It’s a Wrap: Fed talks hikes as oil slides 6%",
+   "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/",
+   "summary": "Nasdaq rebounds, but U.S. stocks fall for the week What’s on tap next week? US retail sales and three big central bank decisions Bitcoin's bear market is brutal, but one major technical pattern is still intact. Fed’s…",
+   "published": "2026-12-11T22:19:13.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1la066y",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-12-11T21:57:21.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "m5pg2q",
+   "title": "US lawmaker moves to block CFTC’s prediction market framework",
+   "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting.",
+   "published": "2026-12-11T21:52:25.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1fgxoz8",
+   "title": "Nasdaq rebounds, but U.S. stocks fall for the week",
+   "link": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/",
+   "summary": "The Nasdaq led a partial rebound in U.S. stocks on Friday after Thursday’s broad selloff. The Nasdaq 100 gained 1.28%, the Nasdaq Composite rose 1.09%, and the S&P 500 added 0.28%. The Dow and Russell 2000 still closed…",
+   "published": "2026-12-11T21:50:44.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1mwylqx",
+   "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+   "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+   "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+   "published": "2026-12-11T21:49:15.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1xk50wq",
+   "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+   "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.",
+   "published": "2026-12-11T21:32:38.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "z83u1o",
+   "title": "What’s on tap next week? US retail sales and three big central bank decisions",
+   "link": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/",
+   "summary": "There is plenty on tap for the week of December 14–18. After this week’s Fed hike, the next question for US yields and the dollar is what the data say about inflation and demand. The forecasts call for a decline in…",
+   "published": "2026-12-11T21:25:50.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "nypk7x",
+   "title": "AUDUSD breaks out of its recent range to the downside. What comes next?",
+   "link": "https://investinglive.com/technical-analysis/audusd-breaks-out-of-its-recent-range-to-the-downside-what-comes-next/",
+   "summary": "The AUDUSD has been trending lower, but the move lost momentum after the pair bottomed on November 24. Since then, the price has been consolidating, with buyers leaning against the same floor and sellers stepping in at…",
+   "published": "2026-12-11T21:10:15.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "xybizf",
+   "title": "Bitcoin's bear market is brutal, but one major technical pattern is still intact.",
+   "link": "https://investinglive.com/cryptocurrency/bitcoin-s-bear-market-is-brutal-but-one-major-technical-pattern-is-still-intact/",
+   "summary": "Bitcoin has fallen more than 60% from its peak. But this major channel is still intact. Bitcoin futures briefly fell to $41,000 before recovering back inside a long-term descending channel. If bulls can defend this…",
+   "published": "2026-12-11T20:49:00.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1oocd15",
+   "title": "Fed’s Cook says at least two or three more rate hikes are in order",
+   "link": "https://investinglive.com/central-banks/fed-s-cook-says-at-least-two-or-three-more-rate-hikes-are-in-order/",
+   "summary": "Comments from the Fed’s Cook on interest rates, inflation expectations and cyber risk crossed the wires. My biggest fear is inflation expectations becoming unanchored. Does not see inflation expectations becoming…",
+   "published": "2026-12-11T20:22:42.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "y1oa2j",
+   "title": "Nasdaq leads the U.S. stock rebound as key support holds",
+   "link": "https://investinglive.com/stocks/nasdaq-leads-the-u-s-stock-rebound-as-key-support-holds/",
+   "summary": "U.S. stocks are rebounding after Thursday’s selloff, with the Nasdaq leading the way. At the latest snapshot, the Nasdaq Composite was up 290.36 points, or 1.25%, to 23,627.70, and the Nasdaq 100 was up 1.54%. The S&P…",
+   "published": "2026-12-11T20:21:06.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "dnfpeo",
+   "title": "Ledger finds 7 more apps affected by private key vulnerability",
+   "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability.",
+   "published": "2026-12-11T19:59:39.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "177v83m",
+   "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+   "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+   "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+   "published": "2026-12-11T19:52:02.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "t2qniy",
+   "title": "OpenAI introduces GPT 6.3 Astra",
+   "link": "https://investinglive.com/news/openai-introduces-gpt-6-3-astra/",
+   "summary": "The first thing markets should be reading is the cost column. On Terminal-Bench 4.1, an agentic coding test, Astra scored 67.3% at a cost of $4.40 per task. Anthropic's Claude Fable 5.2 scored 65.8% at $49.98. So…",
+   "published": "2026-12-11T19:50:10.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "3t599i",
+   "title": "Fed's Waller says he supported 25 bps instead of 50 bps because dot plot was 'appropriately hawkish'",
+   "link": "https://investinglive.com/central-banks/fed-s-waller-says-he-supported-25-bps-instead-of-50-bps-because-dot-plot-was-appropriately-hawkish/",
+   "summary": "Says a quater-point in December and another in January was equivalent to a larger hike in December Won't say whether he forecasts two or three hikes in 2027 Fed has been waiting for several years for price shocks to…",
+   "published": "2026-12-11T19:14:15.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1bry22f",
+   "title": "US Senate advances funding bill to avert government shutdown",
+   "link": "https://investinglive.com/news/us-senate-advances-funding-bill-to-avert-government-shutdown/",
+   "summary": "The US Senate cleared a procedural hurdle Friday on a funding bill aimed at averting a government shutdown. The House passed the measure 344–74 on Wednesday. A final Senate vote is expected later Friday, with President…",
+   "published": "2026-12-11T17:50:03.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "18dwwsi",
+   "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+   "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
+   "published": "2026-12-11T17:43:44.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "yoh9f2",
+   "title": "European stocks close lower across the board as the DAX leads the weekly declines",
+   "link": "https://investinglive.com/stocks/european-stocks-close-lower-across-the-board-as-the-dax-leads-the-weekly-declines/",
+   "summary": "As London and European traders head for the exits, the major stock indices are closing lower across the board as indices caught up to the sharp decline from US stock in the afternoon on Thursday. Germany’s DAX led the…",
+   "published": "2026-12-11T17:17:33.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1ahn13k",
+   "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+   "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
+   "published": "2026-12-11T17:05:44.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1lbgwtl",
+   "title": "Nasdaq leads stock rebound as yields fall and crude slides despite hawkish Fed talk",
+   "link": "https://investinglive.com/technical-analysis/nasdaq-leads-stock-rebound-as-yields-fall-and-crude-slides-despite-hawkish-fed-talk/",
+   "summary": "US stocks are rebounding after yesterday’s rout, and Treasury yields are lower across the curve despite hawkish comments from Fed Presidents Austan Goolsbee and Tom Barkin. The Nasdaq 100 is leading the way, up 1.66%,…",
+   "published": "2026-12-11T16:53:10.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "xffaeh",
+   "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+   "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+   "published": "2026-12-11T16:00:00.000Z",
+   "source": "Federal Reserve",
+   "category": "economy"
+  },
+  {
+   "id": "g4zsjf",
+   "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+   "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+   "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+   "published": "2026-12-11T13:53:36.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "6enoi9",
+   "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+   "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+   "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+   "published": "2026-12-11T13:47:05.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "15jwuj4",
+   "title": "NHS contract with Palantir to cost three times original estimate",
+   "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+   "summary": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
+   "published": "2026-12-11T13:44:53.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "irbisf",
+   "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+   "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Robinhood’s prediction markets are gaining traction as crypto trading slows, less than two years after the launch of its dedicated prediction market hub in March 2025.",
+   "published": "2026-12-11T13:15:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1e3clmz",
+   "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
+   "link": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Zcash is testing quantum-resistant signatures for transparent transactions and blocking new deposits into its older Sapling privacy pool.",
+   "published": "2026-12-11T12:41:31.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "2er4m2",
+   "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+   "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
+   "published": "2026-12-11T11:52:08.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1u6e086",
+   "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+   "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+   "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+   "published": "2026-12-11T11:15:53.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "am2j0w",
+   "title": "THORChain proposal offers nodes a way to turn away illicit funds",
+   "link": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "THORChain node operators could screen wallets linked to illicit activity without changing consensus rules, but doing so could reduce their rewards.",
+   "published": "2026-12-11T11:08:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1dkp812",
+   "title": "AI is about to bestow income inequality we’ve never seen before",
+   "link": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+   "summary": "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines Are Americans ready for the wave of inequality that is about to overcome them? The burst in income…",
+   "published": "2026-12-11T11:00:04.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
+   "id": "kdh1ur",
+   "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+   "link": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+   "summary": "Global stock markets fall over fears US will continue to raise interest rates Oil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by US politicians and…",
+   "published": "2026-12-11T10:10:35.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
+   "id": "zp7kxz",
+   "title": "UK economy stalls in October but overall growth robust",
+   "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+   "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+   "published": "2026-12-11T10:07:51.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "12v3qtu",
+   "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
+   "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Blockchain.com joins Luno and Quidax among the first crypto exchanges to secure full registration from Nigeria’s Securities and Exchange Commission.",
+   "published": "2026-12-11T10:02:35.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
   {
    "id": "1i1pmxb",
    "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
@@ -30,191 +336,11 @@
    "category": "crypto"
   },
   {
-   "id": "zp7kxz",
-   "title": "UK economy stalls in October but overall growth robust",
-   "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-   "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
-   "published": "2026-12-11T09:00:30.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "fkpygy",
-   "title": "Gold hit by liquidation flows as equity selloff deepens, while Eisenkot raises hopes of Iran de-escalation",
-   "link": "https://investinglive.com/commodities/gold-hit-by-liquidation-flows-as-equity-selloff-deepens-while-eisenkot-raises-hopes-of-iran-de-escalation/",
-   "summary": "Gold came under pressure yesterday as the stock market selloff likely triggered some liquidation in precious metals, a pattern we’ve already seen during previous equity market downturns. It’s hard to find a clear…",
-   "published": "2026-12-11T08:58:09.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "6enoi9",
-   "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-   "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-   "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-   "published": "2026-12-11T08:45:53.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "zc3r8m",
-   "title": "The market selloff deepens but there's a bit of a twist today",
-   "link": "https://investinglive.com/news/the-market-selloff-deepens-but-there-s-a-bit-of-a-twist-today/",
-   "summary": "The market rout is continuing into European morning trade today but not without a bit of a twist. Stocks are coming under heavy pressure again while bonds are still finding plenty of love. But this time around, the…",
-   "published": "2026-12-11T08:33:23.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "xfajd4",
-   "title": "Anthropic's $1.5 trillion starting valuation: Trade ANT with Trading Sphere",
-   "link": "https://investinglive.com/education/anthropic-s-1-5-trillion-starting-valuation-trade-ant-with-trading-sphere/",
-   "summary": "The company behind Claude has officially joined the Nasdaq Global Select Market under the ticker ANT, taking its place among the world's most closely watched publicly traded technology companies. Starting at $83 per…",
-   "published": "2026-12-11T08:26:08.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1va66qj",
-   "title": "Nasdaq futures fell 4%. Where should prop traders look for the next trade?",
-   "link": "https://investinglive.com/stock-market-update/nasdaq-futures-fell-4-where-should-prop-traders-look-for-the-next-trade/",
-   "summary": "If you're trying to surpass a prop trading challenge or are already day trading the Nasdaq, here is a simple map to consider today A potential 25,700-26,000 range offers MNQ and Nasdaq-100 CFD traders two areas to…",
-   "published": "2026-12-11T08:25:12.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "g0suaa",
-   "title": "European stock market open: The selloff deepens as risk aversion continues to grip markets",
-   "link": "https://investinglive.com/stocks/european-stock-market-open-the-selloff-deepens-as-risk-aversion-continues-to-grip-markets/",
-   "summary": "Eurostoxx -1.9% Germany DAX -2.0% France CAC 40 -1.5% UK FTSE -1.4% Spain IBEX -1.6% Italy FTSE MIB -2.0% It's getting quite ugly out there. European stocks are off to a rough start as the risk-off mood continues to…",
-   "published": "2026-12-11T08:21:41.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "12ei4h4",
-   "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
-   "link": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
-   "published": "2026-12-11T07:58:36.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1t9odt3",
-   "title": "French inflation falls back below 3% in November",
-   "link": "https://investinglive.com/news/french-inflation-falls-back-below-3-in-november/",
-   "summary": "France November final CPI +2.8% vs +2.9% y/y prelim Prior +3.4% France November final HICP +3.1% vs +3.2% y/y prelim Prior +3.7% French inflation pressures are seen easing further in November, with headline annual…",
-   "published": "2026-12-11T07:45:43.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1uvyb72",
-   "title": "What are the main events for today?",
-   "link": "https://investinglive.com/news/what-are-the-main-events-for-today-105/",
-   "summary": "EUROPEAN SESSION In the European session, we don't have much on the agenda other than a couple of low-tier releases like the final French CPI and Italian industrial production. The data won't change anything for the…",
-   "published": "2026-12-11T07:28:27.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "rgghd",
-   "title": "UK economy loses steam in October as growth falls short of estimates",
-   "link": "https://investinglive.com/news/uk-economy-loses-steam-in-october-as-growth-falls-short-of-estimates/",
-   "summary": "UK October monthly GDP 0.0% vs +0.1% m/m expected Prior +0.2% UK October services output -0.1% vs +0.1% m/m expected Prior +0.2% UK October industrial output +0.3% vs 0.0% m/m expected Prior +0.3% UK October…",
-   "published": "2026-12-11T07:00:48.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "hdqttr",
-   "title": "FX option expiries for 11 December 10am New York cut",
-   "link": "https://investinglive.com/orders/fx-option-expiries-for-11-december-10am-new-york-cut/",
-   "summary": "There are a couple of key expiry levels to take note of on the day, as highlighted in bold below. The first being for EUR/USD at the 1.0800 level, with the strike sitting roughly 25 pips away from the spot price. The…",
-   "published": "2026-12-11T06:37:33.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "12n246a",
-   "title": "Market playbook: How prop traders can use FX option expiries to better time their trades",
-   "link": "https://investinglive.com/education/market-playbook-how-prop-traders-can-use-fx-option-expiries-to-better-time-their-trades/",
-   "summary": "Have you ever found yourself getting stopped out of a trade, only to watch the market move in the exact direction you had anticipated an hour later? Yes, I'm sure we've all been there. Well, it's frustrating enough…",
-   "published": "2026-12-11T06:23:32.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "1rtoerd",
    "title": "What GWR renationalisation means for passengers",
    "link": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
    "summary": "GWR is returning to public ownership, but will fares, delays and overcrowding improve?",
    "published": "2026-12-11T06:20:05.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "1la066y",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-11T06:00:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "hsvk9y",
-   "title": "The dollar is having a December to remember as risk aversion takes hold",
-   "link": "https://investinglive.com/forex/the-dollar-is-having-a-december-to-remember-as-risk-aversion-takes-hold/",
-   "summary": "Ho, ho, ho. The dollar is enjoying a bit more of a festive cheer this month as it continues to go from strength to strength this week. The Fed and US CPI report have both come and gone, and the greenback is coming out…",
-   "published": "2026-12-11T05:30:59.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "44lxab",
-   "title": "investingLive Asia-Pacific market news: Asia catches Wall Street's perfect storm",
-   "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
-   "summary": "Summary: The Kospi fell about 4.4% after triggering a sidecar, led by SK Hynix (down more than 7%) and Samsung (down about 5%). The Nikkei lost about 3.1%, and the Hang Seng and Shanghai fell about 1%. RBA researchers…",
-   "published": "2026-12-11T04:45:32.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "9rstra",
-   "title": "Who is Time Person of The Year Dario Amodei?",
-   "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-   "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
-   "published": "2026-12-11T04:44:15.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "12m3kpd",
-   "title": "Anthropic warns it may be unable to stop AI from deploying itself",
-   "link": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions.",
-   "published": "2026-12-11T03:51:23.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "dusob6",
-   "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
-   "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027.",
-   "published": "2026-12-11T02:43:27.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1u6e086",
-   "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-   "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-   "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-   "published": "2026-12-11T02:42:20.000Z",
    "source": "BBC Business",
    "category": "economy"
   },
@@ -228,22 +354,13 @@
    "category": "markets"
   },
   {
-   "id": "o2o12z",
-   "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
-   "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
-   "published": "2026-12-11T00:55:47.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "rpfusy",
-   "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
-   "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
-   "published": "2026-12-11T00:11:47.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
+   "id": "1v7mdpk",
+   "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+   "link": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
+   "summary": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
+   "published": "2026-12-11T01:34:21.000Z",
+   "source": "BBC Business",
+   "category": "economy"
   },
   {
    "id": "570t2m",
@@ -256,21 +373,12 @@
   },
   {
    "id": "alqumw",
-   "title": "Should you always go to work socials?",
+   "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
    "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
    "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
    "published": "2026-12-11T00:01:36.000Z",
    "source": "BBC Business",
    "category": "economy"
-  },
-  {
-   "id": "jfsgp3",
-   "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
-   "link": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers.",
-   "published": "2026-12-10T23:16:48.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "17b9are",
@@ -282,24 +390,6 @@
    "category": "economy"
   },
   {
-   "id": "alh8yd",
-   "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-   "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
-   "published": "2026-12-10T21:29:16.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1s86stv",
-   "title": "US regulators push ahead with crypto rules before Democrats take control",
-   "link": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outlook for 2027.",
-   "published": "2026-12-10T21:14:54.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "1f8s2ji",
    "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
    "link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
@@ -309,15 +399,6 @@
    "category": "markets"
   },
   {
-   "id": "1bxvg4r",
-   "title": "Ethereum weighs greater power for large validators to counter quantum threats",
-   "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
-   "published": "2026-12-10T20:52:35.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "1lfv2ld",
    "title": "Construction jobs shielded as visa rules tightened further",
    "link": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
@@ -325,15 +406,6 @@
    "published": "2026-12-10T19:49:11.000Z",
    "source": "BBC Business",
    "category": "economy"
-  },
-  {
-   "id": "59zamf",
-   "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
-   "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.",
-   "published": "2026-12-10T19:01:26.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "ws3ut1",
@@ -352,42 +424,6 @@
    "published": "2026-12-10T15:04:52.000Z",
    "source": "CNBC Finance",
    "category": "markets"
-  },
-  {
-   "id": "1ecqv8d",
-   "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-   "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
-   "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
-   "published": "2026-12-10T14:17:21.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "ewdlbl",
-   "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-   "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-   "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
-   "published": "2026-12-10T13:26:22.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "1ixgyfn",
-   "title": "Royal Mail six-day delivery duty may need to change, regulator says",
-   "link": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
-   "summary": "Royal Mail must currently deliver letters to UK addresses six days a week under its Universal Service Obligation.",
-   "published": "2026-12-10T12:48:14.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "e7l3db",
-   "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-   "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-   "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-   "published": "2026-12-10T10:10:25.000Z",
-   "source": "BBC Business",
-   "category": "economy"
   },
   {
    "id": "x2wxko",
@@ -561,24 +597,6 @@
    "category": "markets"
   },
   {
-   "id": "a55g7l",
-   "title": "Elon Musk’s Tesla and SpaceX end merger talks",
-   "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-   "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger…",
-   "published": "2026-12-07T18:08:42.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "928lcf",
-   "title": "New York Times agrees to acquire film platform Letterboxd for $330m",
-   "link": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
-   "summary": "Times Company says platform to log and review films will remain free to access with paid subscription models The New York Times company has entered into an agreement to acquire Letterboxd, the popular social network…",
-   "published": "2026-12-07T14:36:36.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
    "id": "56gg0z",
    "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
    "link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
@@ -602,51 +620,6 @@
    "link": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
    "summary": "Store owners reliant on imported goods say slew of levies means they have been forced to pass cost rises to shoppers As the holiday season gets into full swing, US small business retailers reliant on holiday shopping…",
    "published": "2026-12-05T12:00:26.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "5zdm3h",
-   "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-   "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-   "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-   "published": "2026-12-04T22:49:18.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
-  },
-  {
-   "id": "z3delg",
-   "title": "Federal Reserve Board announces approval of application by First Bancorp",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-   "summary": "Federal Reserve Board announces approval of application by First Bancorp",
-   "published": "2026-12-04T21:30:00.000Z",
-   "source": "Federal Reserve",
-   "category": "economy"
-  },
-  {
-   "id": "1w26839",
-   "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-   "summary": "",
-   "published": "2026-12-04T13:00:00.000Z",
-   "source": "ECB",
-   "category": "economy"
-  },
-  {
-   "id": "1gxrd0b",
-   "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
-   "link": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
-   "summary": "Nathanaël Benjamin has been reappointed to the Financial Policy Committee (FPC), by the Governor, after consultation with the Chancellor.",
-   "published": "2026-12-04T12:00:00.000Z",
-   "source": "Bank of England",
-   "category": "economy"
-  },
-  {
-   "id": "3sf36i",
-   "title": "Why unhappy US consumers are spending $17.5m every minute",
-   "link": "https://www.theguardian.com/business/2026/dec/04/us-consumer-spending-economy",
-   "summary": "The psychology of money and spending is complicated, so the reason for the gap is complex Americans have never felt worse about the economy, but that hasn’t stopped a rush of spending this holiday season. Consumer…",
-   "published": "2026-12-04T11:00:42.000Z",
    "source": "The Guardian Business",
    "category": "economy"
   }
