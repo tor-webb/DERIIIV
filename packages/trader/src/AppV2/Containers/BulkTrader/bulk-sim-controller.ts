@@ -178,6 +178,7 @@ class BulkSimController {
     syncHeaderDisplay() {
         if (typeof document === 'undefined' || !this.active) return;
 
+        // 1. Find the target container to hide the old "REAL" text
         const selectors = [
             '[class*="account-info"]',
             '[data-testid*="dt_acc_info"]',
@@ -186,52 +187,6 @@ class BulkSimController {
             'nav',
         ].join(', ');
         const containers = document.querySelectorAll<HTMLElement>(selectors);
-        if (!containers.length) return;
-
-        document.querySelectorAll('[data-bulk-simulated-balance]').forEach(el => el.remove());
-
-        const amount = this.config.sim_balance.toLocaleString('en-US', {
-            minimumFractionDigits: 2,
-            maximumFractionDigits: 2,
-        });
-
-        // Pure SVG format. No divs. No flex. No overflow issues.
-        const svgHtml = `
-            <svg data-bulk-simulated-balance="true" width="140" height="24" viewBox="0 0 140 24" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle;">
-                <!-- Circular Flag Background -->
-                <g transform="translate(0, 3)">
-                    <clipPath id="bulkSimFlagClip">
-                        <circle cx="9" cy="9" r="9" />
-                    </clipPath>
-                    <g clip-path="url(#bulkSimFlagClip)">
-                        <rect width="18" height="18" fill="#f0f0f0"/>
-                        <path d="M0,3 h18 M0,6 h18 M0,9 h18 M0,12 h18 M0,15 h18 M3,0 v18 M6,0 v18 M9,0 v18 M12,0 v18 M15,0 v18" stroke="#d3d3d3" stroke-width="1"/>
-                        <rect width="9" height="9" fill="#3c3b6e"/>
-                        <circle cx="1.5" cy="1.5" r="0.5" fill="#fff"/>
-                        <circle cx="4.5" cy="1.5" r="0.5" fill="#fff"/>
-                        <circle cx="7.5" cy="1.5" r="0.5" fill="#fff"/>
-                        <circle cx="3" cy="3" r="0.5" fill="#fff"/>
-                        <circle cx="6" cy="3" r="0.5" fill="#fff"/>
-                        <circle cx="1.5" cy="4.5" r="0.5" fill="#fff"/>
-                        <circle cx="4.5" cy="4.5" r="0.5" fill="#fff"/>
-                        <circle cx="7.5" cy="4.5" r="0.5" fill="#fff"/>
-                        <circle cx="3" cy="6" r="0.5" fill="#fff"/>
-                        <circle cx="6" cy="6" r="0.5" fill="#fff"/>
-                        <circle cx="1.5" cy="7.5" r="0.5" fill="#fff"/>
-                        <circle cx="4.5" cy="7.5" r="0.5" fill="#fff"/>
-                        <circle cx="7.5" cy="7.5" r="0.5" fill="#fff"/>
-                    </g>
-                </g>
-                <!-- Amount Text -->
-                <text x="24" y="16" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="#00a884">
-                    ${amount}
-                </text>
-                <!-- USD Text -->
-                <text x="105" y="16" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="#00a884">
-                    USD
-                </text>
-            </svg>
-        `;
 
         const balancePattern = /^(?:REAL\s+|SIMULATED\s+)?(?:\$\s*)?[\d,]+(?:\.\d{1,2})?(?:\s*USD)?$/i;
         const accountIdPattern = new RegExp(`^${SUPABASE_RECORD_KEY}$`, 'i');
@@ -242,22 +197,59 @@ class BulkSimController {
             let node = walker.nextNode();
             while (node) {
                 const current = node.nodeValue?.trim() || '';
-                
                 if (!visited.has(node) && (accountIdPattern.test(current) || current === 'REAL')) {
-                    const span = document.createElement('span');
-                    span.innerHTML = svgHtml;
-                    node.parentNode?.replaceChild(span, node);
-                    visited.add(span.firstChild as Node);
+                    // Just hide the text, don't replace the DOM node structure
+                    if (node.parentElement) node.parentElement.style.visibility = 'hidden';
+                    visited.add(node);
                 } 
                 else if (!visited.has(node) && balancePattern.test(current)) {
-                    const span = document.createElement('span');
-                    span.innerHTML = svgHtml;
-                    node.parentNode?.replaceChild(span, node);
-                    visited.add(span.firstChild as Node);
+                    if (node.parentElement) node.parentElement.style.visibility = 'hidden';
+                    visited.add(node);
                 }
                 node = walker.nextNode();
             }
         });
+
+        // 2. Create/Fix the floating balance badge
+        let badge = document.getElementById('bulk-sim-floating-badge') as HTMLElement;
+        if (!badge) {
+            badge = document.createElement('div');
+            badge.id = 'bulk-sim-floating-badge';
+            // Use fixed positioning so it floats above everything
+            badge.style.cssText = `
+                position: fixed !important; 
+                top: 12px !important; 
+                right: 160px !important; 
+                z-index: 999999 !important; 
+                display: flex !important; 
+                align-items: center !important; 
+                gap: 8px !important;
+                background: transparent !important;
+                font-family: Arial, sans-serif !important;
+            `;
+            document.body.appendChild(badge);
+        }
+
+        const amount = this.config.sim_balance.toLocaleString('en-US', {
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2,
+        });
+
+        // SVG Icon for Flag
+        const flagSvg = `
+            <svg width="18" height="18" viewBox="0 0 18 18" style="border-radius: 50%; flex-shrink: 0;">
+                <circle cx="9" cy="9" r="9" fill="#f0f0f0"/>
+                <path d="M0,9 h18 M9,0 v18 M0,4.5 h18 M0,13.5 h18 M4.5,0 v18 M13.5,0 v18" stroke="#d3d3d3" stroke-width="1"/>
+                <path d="M0,0 h9 v9 h-9 z" fill="#3c3b6e"/>
+                <path d="M1.5,1.5 h1 v1 h-1 z M3.5,1.5 h1 v1 h-1 z M5.5,1.5 h1 v1 h-1 z M7.5,1.5 h1 v1 h-1 z M2.5,3.5 h1 v1 h-1 z M4.5,3.5 h1 v1 h-1 z M6.5,3.5 h1 v1 h-1 z M1.5,5.5 h1 v1 h-1 z M3.5,5.5 h1 v1 h-1 z M5.5,5.5 h1 v1 h-1 z M7.5,5.5 h1 v1 h-1 z M2.5,7.5 h1 v1 h-1 z M4.5,7.5 h1 v1 h-1 z M6.5,7.5 h1 v1 h-1 z" fill="#fff"/>
+            </svg>
+        `;
+
+        badge.innerHTML = `
+            ${flagSvg}
+            <span style="color: #00a884; font-weight: 700; font-size: 16px;">${amount}</span>
+            <span style="color: #00a884; font-weight: 700; font-size: 16px;">USD</span>
+        `;
     }
 
     removeControls() {
@@ -265,7 +257,8 @@ class BulkSimController {
             this.bar_el.remove();
             this.bar_el = null;
         }
-        document.querySelectorAll('[data-bulk-simulated-balance]').forEach(el => el.remove());
+        const badge = document.getElementById('bulk-sim-floating-badge');
+        if (badge) badge.remove();
     }
 }
 
