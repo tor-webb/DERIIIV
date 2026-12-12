@@ -188,19 +188,22 @@ class BulkSimController {
         const containers = document.querySelectorAll<HTMLElement>(selectors);
         if (!containers.length) return;
 
-        // Clean up old instances
         document.querySelectorAll('[data-bulk-simulated-balance]').forEach(el => el.remove());
 
-        // Format the amount (e.g., "1,638.43")
         const amount = this.config.sim_balance.toLocaleString('en-US', {
             minimumFractionDigits: 2,
             maximumFractionDigits: 2,
         });
 
-        // Define the HTML structure we want to inject
+        // Using a robust inline SVG for the flag and nowrap to keep it on one line
         const htmlContent = `
-            <div data-bulk-simulated-balance="true" style="display: flex; align-items: center; gap: 8px; font-family: inherit; font-size: 14px; font-weight: 700; padding: 4px 8px;">
-                <span style="font-size: 18px; line-height: 1;">🇺🇸</span>
+            <div data-bulk-simulated-balance="true" style="display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; font-family: inherit; font-size: 14px; font-weight: 700;">
+                <svg width="20" height="20" viewBox="0 0 20 20" style="border-radius: 50%; flex-shrink: 0;">
+                    <circle cx="10" cy="10" r="10" fill="#f0f0f0"/>
+                    <path d="M0,10 h20 M10,0 v20 M0,5 h20 M0,15 h20 M5,0 v20 M15,0 v20" stroke="#d3d3d3" stroke-width="1"/>
+                    <path d="M0,0 h10 v10 h-10 z" fill="#3c3b6e"/>
+                    <path d="M2,2 h1 v1 h-1 z M4,2 h1 v1 h-1 z M6,2 h1 v1 h-1 z M8,2 h1 v1 h-1 z M3,4 h1 v1 h-1 z M5,4 h1 v1 h-1 z M7,4 h1 v1 h-1 z M2,6 h1 v1 h-1 z M4,6 h1 v1 h-1 z M6,6 h1 v1 h-1 z M8,6 h1 v1 h-1 z M3,8 h1 v1 h-1 z M5,8 h1 v1 h-1 z M7,8 h1 v1 h-1 z" fill="#fff"/>
+                </svg>
                 <span style="color: #00a884; font-size: 16px; letter-spacing: 0.5px;">${amount}</span>
                 <span style="color: #00a884; font-size: 16px; font-weight: 700;">USD</span>
             </div>
@@ -216,18 +219,17 @@ class BulkSimController {
             while (node) {
                 const current = node.nodeValue?.trim() || '';
                 
-                // Find the login ID or balance text to replace
-                if (!visited.has(node) && accountIdPattern.test(current)) {
+                if (!visited.has(node) && (accountIdPattern.test(current) || current === 'REAL')) {
                     const span = document.createElement('span');
                     span.innerHTML = htmlContent;
                     node.parentNode?.replaceChild(span, node);
-                    visited.add(span.firstChild as Node); // Prevent double injection
+                    visited.add(span.firstChild as Node);
                 } 
                 else if (!visited.has(node) && balancePattern.test(current)) {
                     const span = document.createElement('span');
                     span.innerHTML = htmlContent;
                     node.parentNode?.replaceChild(span, node);
-                    visited.add(span.firstChild as Node); // Prevent double injection
+                    visited.add(span.firstChild as Node);
                 }
                 node = walker.nextNode();
             }
@@ -349,7 +351,6 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
             const entryDecimals = Number.isFinite(parsedEntry) ? parsedEntry.toFixed(2) : '00.00';
             const entryDecStr = entryDecimals.split('.')[1] || '00';
 
-            // 3-second delay before executing
             after(3000, () => {
                 if (cancelled || done) return;
                 const cfg = bulkSim.getConfig();
@@ -375,9 +376,6 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                     const win_ratio = bulkSim.getConfig().win_ratio;
                     const isWin = Math.random() * 100 < win_ratio;
 
-                    // ---------------------------------------------------------
-                    // RULE-BASED OUTCOME DIGIT GENERATION
-                    // ---------------------------------------------------------
                     let outcomeDigit = 0;
                     const ct = contract_type.toUpperCase();
                     const b = barrier !== undefined && !isNaN(barrier) ? barrier : 0;
@@ -422,9 +420,6 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                         outcomeDigit = Math.floor(Math.random() * 10);
                     }
 
-                    // ---------------------------------------------------------
-                    // EXIT SPOT FORMATTING
-                    // ---------------------------------------------------------
                     const shift = Math.floor(Math.random() * 31) - 15;
                     const exitInt = entryInt + shift;
                     const firstDigit = Math.floor(Math.random() * 10);
