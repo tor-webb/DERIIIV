@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:34:37.179Z",
+ "updated": "2026-12-12T19:14:20.044Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -12,13 +12,85 @@
  },
  "items": [
   {
+   "id": "1o2b4d4",
+   "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+   "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+   "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+   "published": "2026-12-12T18:00:01.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "y9qz29",
+   "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+   "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+   "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+   "published": "2026-12-12T16:00:01.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "1la066y",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-12-12T13:19:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1ehr133",
+   "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+   "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
+   "published": "2026-12-12T12:02:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "tf118h",
+   "title": "What’s ruining grandma’s recipes? It’s probably Wall Street",
+   "link": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
+   "summary": "As food companies find new ways to cut costs, US bakers are finding that ingredient changes and shrinking packaging is wreaking havoc on beloved family recipes Bernie remembers when her favorite recipe for a chocolate…",
+   "published": "2026-12-12T12:00:33.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
    "id": "1v481wn",
-   "title": "Ryanair reports data breach, affecting half a million passengers",
+   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-   "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
-   "published": "2026-12-12T00:28:04.000Z",
+   "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+   "published": "2026-12-12T11:14:55.000Z",
    "source": "BBC Business",
    "category": "economy"
+  },
+  {
+   "id": "q3x4f2",
+   "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+   "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
+   "published": "2026-12-12T09:13:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1ud4am2",
+   "title": "Lego owner set to take over UK theme park giant",
+   "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+   "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
+   "published": "2026-12-12T07:25:38.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "16052l0",
+   "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+   "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily.",
+   "published": "2026-12-12T06:44:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
   },
   {
    "id": "7tm3p5",
@@ -28,15 +100,6 @@
    "published": "2026-12-11T22:19:13.000Z",
    "source": "investingLive",
    "category": "forex"
-  },
-  {
-   "id": "1la066y",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-11T21:57:21.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "m5pg2q",
@@ -273,15 +336,6 @@
    "category": "economy"
   },
   {
-   "id": "am2j0w",
-   "title": "THORChain proposal offers nodes a way to turn away illicit funds",
-   "link": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "THORChain node operators could screen wallets linked to illicit activity without changing consensus rules, but doing so could reduce their rewards.",
-   "published": "2026-12-11T11:08:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "1dkp812",
    "title": "AI is about to bestow income inequality we’ve never seen before",
    "link": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
@@ -309,15 +363,6 @@
    "category": "economy"
   },
   {
-   "id": "12v3qtu",
-   "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
-   "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Blockchain.com joins Luno and Quidax among the first crypto exchanges to secure full registration from Nigeria’s Securities and Exchange Commission.",
-   "published": "2026-12-11T10:02:35.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "1i1pmxb",
    "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
    "link": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
@@ -325,15 +370,6 @@
    "published": "2026-12-11T10:00:00.000Z",
    "source": "Bank of England",
    "category": "economy"
-  },
-  {
-   "id": "94mkzm",
-   "title": "Washington state judge rules Coinbase staking is not a security",
-   "link": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "A Washington judge set aside a proposed $4 million fine against Coinbase, ruling that its staking service does not constitute a securities offering.",
-   "published": "2026-12-11T09:14:53.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "1rtoerd",
@@ -399,15 +435,6 @@
    "category": "markets"
   },
   {
-   "id": "1lfv2ld",
-   "title": "Construction jobs shielded as visa rules tightened further",
-   "link": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
-   "summary": "It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes.",
-   "published": "2026-12-10T19:49:11.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "ws3ut1",
    "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
@@ -415,15 +442,6 @@
    "published": "2026-12-10T16:45:00.000Z",
    "source": "Federal Reserve",
    "category": "economy"
-  },
-  {
-   "id": "u6z6xy",
-   "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-   "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-   "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-   "published": "2026-12-10T15:04:52.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
   },
   {
    "id": "x2wxko",
@@ -603,24 +621,6 @@
    "summary": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
    "published": "2026-12-07T08:30:00.000Z",
    "source": "Bank of England",
-   "category": "economy"
-  },
-  {
-   "id": "dm7oke",
-   "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-   "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-   "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
-   "published": "2026-12-07T00:52:54.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
-  },
-  {
-   "id": "z8kw8m",
-   "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
-   "link": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
-   "summary": "Store owners reliant on imported goods say slew of levies means they have been forced to pass cost rises to shoppers As the holiday season gets into full swing, US small business retailers reliant on holiday shopping…",
-   "published": "2026-12-05T12:00:26.000Z",
-   "source": "The Guardian Business",
    "category": "economy"
   }
  ]
