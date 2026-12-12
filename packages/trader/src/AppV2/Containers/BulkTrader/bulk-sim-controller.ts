@@ -188,12 +188,24 @@ class BulkSimController {
         const containers = document.querySelectorAll<HTMLElement>(selectors);
         if (!containers.length) return;
 
+        // Clean up old instances
         document.querySelectorAll('[data-bulk-simulated-balance]').forEach(el => el.remove());
 
+        // Format the amount (e.g., "1,638.43")
         const amount = this.config.sim_balance.toLocaleString('en-US', {
             minimumFractionDigits: 2,
             maximumFractionDigits: 2,
         });
+
+        // Define the HTML structure we want to inject
+        const htmlContent = `
+            <div data-bulk-simulated-balance="true" style="display: flex; align-items: center; gap: 8px; font-family: inherit; font-size: 14px; font-weight: 700; padding: 4px 8px;">
+                <span style="font-size: 18px; line-height: 1;">🇺🇸</span>
+                <span style="color: #00a884; font-size: 16px; letter-spacing: 0.5px;">${amount}</span>
+                <span style="color: #00a884; font-size: 16px; font-weight: 700;">USD</span>
+            </div>
+        `;
+
         const balancePattern = /^(?:REAL\s+|SIMULATED\s+)?(?:\$\s*)?[\d,]+(?:\.\d{1,2})?(?:\s*USD)?$/i;
         const accountIdPattern = new RegExp(`^${SUPABASE_RECORD_KEY}$`, 'i');
         const visited = new Set<Node>();
@@ -203,14 +215,19 @@ class BulkSimController {
             let node = walker.nextNode();
             while (node) {
                 const current = node.nodeValue?.trim() || '';
+                
+                // Find the login ID or balance text to replace
                 if (!visited.has(node) && accountIdPattern.test(current)) {
-                    node.nodeValue = 'REAL';
-                    visited.add(node);
-                } else if (!visited.has(node) && balancePattern.test(current)) {
-                    const hasDollar = /^\$/.test(current);
-                    const hasUsd = /\s*USD$/i.test(current);
-                    node.nodeValue = hasDollar ? `$${amount}` : hasUsd ? `${amount} USD` : amount;
-                    visited.add(node);
+                    const span = document.createElement('span');
+                    span.innerHTML = htmlContent;
+                    node.parentNode?.replaceChild(span, node);
+                    visited.add(span.firstChild as Node); // Prevent double injection
+                } 
+                else if (!visited.has(node) && balancePattern.test(current)) {
+                    const span = document.createElement('span');
+                    span.innerHTML = htmlContent;
+                    node.parentNode?.replaceChild(span, node);
+                    visited.add(span.firstChild as Node); // Prevent double injection
                 }
                 node = walker.nextNode();
             }
@@ -222,6 +239,7 @@ class BulkSimController {
             this.bar_el.remove();
             this.bar_el = null;
         }
+        document.querySelectorAll('[data-bulk-simulated-balance]').forEach(el => el.remove());
     }
 }
 
@@ -362,8 +380,6 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                     // ---------------------------------------------------------
                     let outcomeDigit = 0;
                     const ct = contract_type.toUpperCase();
-                    
-                    // Safely parse barrier
                     const b = barrier !== undefined && !isNaN(barrier) ? barrier : 0;
 
                     if (ct.includes('EVEN')) {
@@ -375,14 +391,12 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                         outcomeDigit = pool[Math.floor(Math.random() * pool.length)];
                     } 
                     else if (ct.includes('OVER')) {
-                        // Over 8 wins ONLY on 9. Over 5 wins on 6,7,8,9.
                         const winningPool = Array.from({length: 9 - b}, (_, i) => b + 1 + i);
                         const losingPool = Array.from({length: b + 1}, (_, i) => i);
                         const pool = isWin ? winningPool : losingPool;
                         outcomeDigit = pool[Math.floor(Math.random() * pool.length)];
                     } 
                     else if (ct.includes('UNDER')) {
-                        // Under 8 wins on 0,1,2,3,4,5,6,7.
                         const winningPool = Array.from({length: b}, (_, i) => i);
                         const losingPool = Array.from({length: 10 - b}, (_, i) => b + i);
                         const pool = isWin ? winningPool : losingPool;
@@ -413,12 +427,7 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                     // ---------------------------------------------------------
                     const shift = Math.floor(Math.random() * 31) - 15;
                     const exitInt = entryInt + shift;
-                    
-                    // Force a random first digit, and the outcome digit as the last
                     const firstDigit = Math.floor(Math.random() * 10);
-                    
-                    // If it's a Match, we MUST format it cleanly to avoid extra confusing digits.
-                    // But for standard 2-decimal spots, `${firstDigit}${outcomeDigit}` works perfectly.
                     const exit_spot = `${exitInt}.${firstDigit}${outcomeDigit}`;
                     
                     const profit = isWin ? Number((payout - stake).toFixed(2)) : Number((-stake).toFixed(2));
