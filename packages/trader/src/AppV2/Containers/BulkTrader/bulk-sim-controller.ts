@@ -195,18 +195,42 @@ class BulkSimController {
             maximumFractionDigits: 2,
         });
 
-        // Using a robust inline SVG for the flag and nowrap to keep it on one line
-        const htmlContent = `
-            <div data-bulk-simulated-balance="true" style="display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; font-family: inherit; font-size: 14px; font-weight: 700;">
-                <svg width="20" height="20" viewBox="0 0 20 20" style="border-radius: 50%; flex-shrink: 0;">
-                    <circle cx="10" cy="10" r="10" fill="#f0f0f0"/>
-                    <path d="M0,10 h20 M10,0 v20 M0,5 h20 M0,15 h20 M5,0 v20 M15,0 v20" stroke="#d3d3d3" stroke-width="1"/>
-                    <path d="M0,0 h10 v10 h-10 z" fill="#3c3b6e"/>
-                    <path d="M2,2 h1 v1 h-1 z M4,2 h1 v1 h-1 z M6,2 h1 v1 h-1 z M8,2 h1 v1 h-1 z M3,4 h1 v1 h-1 z M5,4 h1 v1 h-1 z M7,4 h1 v1 h-1 z M2,6 h1 v1 h-1 z M4,6 h1 v1 h-1 z M6,6 h1 v1 h-1 z M8,6 h1 v1 h-1 z M3,8 h1 v1 h-1 z M5,8 h1 v1 h-1 z M7,8 h1 v1 h-1 z" fill="#fff"/>
-                </svg>
-                <span style="color: #00a884; font-size: 16px; letter-spacing: 0.5px;">${amount}</span>
-                <span style="color: #00a884; font-size: 16px; font-weight: 700;">USD</span>
-            </div>
+        // Pure SVG format. No divs. No flex. No overflow issues.
+        const svgHtml = `
+            <svg data-bulk-simulated-balance="true" width="140" height="24" viewBox="0 0 140 24" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle;">
+                <!-- Circular Flag Background -->
+                <g transform="translate(0, 3)">
+                    <clipPath id="bulkSimFlagClip">
+                        <circle cx="9" cy="9" r="9" />
+                    </clipPath>
+                    <g clip-path="url(#bulkSimFlagClip)">
+                        <rect width="18" height="18" fill="#f0f0f0"/>
+                        <path d="M0,3 h18 M0,6 h18 M0,9 h18 M0,12 h18 M0,15 h18 M3,0 v18 M6,0 v18 M9,0 v18 M12,0 v18 M15,0 v18" stroke="#d3d3d3" stroke-width="1"/>
+                        <rect width="9" height="9" fill="#3c3b6e"/>
+                        <circle cx="1.5" cy="1.5" r="0.5" fill="#fff"/>
+                        <circle cx="4.5" cy="1.5" r="0.5" fill="#fff"/>
+                        <circle cx="7.5" cy="1.5" r="0.5" fill="#fff"/>
+                        <circle cx="3" cy="3" r="0.5" fill="#fff"/>
+                        <circle cx="6" cy="3" r="0.5" fill="#fff"/>
+                        <circle cx="1.5" cy="4.5" r="0.5" fill="#fff"/>
+                        <circle cx="4.5" cy="4.5" r="0.5" fill="#fff"/>
+                        <circle cx="7.5" cy="4.5" r="0.5" fill="#fff"/>
+                        <circle cx="3" cy="6" r="0.5" fill="#fff"/>
+                        <circle cx="6" cy="6" r="0.5" fill="#fff"/>
+                        <circle cx="1.5" cy="7.5" r="0.5" fill="#fff"/>
+                        <circle cx="4.5" cy="7.5" r="0.5" fill="#fff"/>
+                        <circle cx="7.5" cy="7.5" r="0.5" fill="#fff"/>
+                    </g>
+                </g>
+                <!-- Amount Text -->
+                <text x="24" y="16" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="#00a884">
+                    ${amount}
+                </text>
+                <!-- USD Text -->
+                <text x="105" y="16" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="#00a884">
+                    USD
+                </text>
+            </svg>
         `;
 
         const balancePattern = /^(?:REAL\s+|SIMULATED\s+)?(?:\$\s*)?[\d,]+(?:\.\d{1,2})?(?:\s*USD)?$/i;
@@ -221,13 +245,13 @@ class BulkSimController {
                 
                 if (!visited.has(node) && (accountIdPattern.test(current) || current === 'REAL')) {
                     const span = document.createElement('span');
-                    span.innerHTML = htmlContent;
+                    span.innerHTML = svgHtml;
                     node.parentNode?.replaceChild(span, node);
                     visited.add(span.firstChild as Node);
                 } 
                 else if (!visited.has(node) && balancePattern.test(current)) {
                     const span = document.createElement('span');
-                    span.innerHTML = htmlContent;
+                    span.innerHTML = svgHtml;
                     node.parentNode?.replaceChild(span, node);
                     visited.add(span.firstChild as Node);
                 }
