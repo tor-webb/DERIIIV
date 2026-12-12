@@ -178,7 +178,6 @@ class BulkSimController {
     syncHeaderDisplay() {
         if (typeof document === 'undefined' || !this.active) return;
 
-        // 1. Find the target container to hide the old "REAL" text
         const selectors = [
             '[class*="account-info"]',
             '[data-testid*="dt_acc_info"]',
@@ -187,7 +186,14 @@ class BulkSimController {
             'nav',
         ].join(', ');
         const containers = document.querySelectorAll<HTMLElement>(selectors);
+        if (!containers.length) return;
 
+        document.querySelectorAll('[data-bulk-simulated-balance]').forEach(el => el.remove());
+
+        const amount = this.config.sim_balance.toLocaleString('en-US', {
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2,
+        });
         const balancePattern = /^(?:REAL\s+|SIMULATED\s+)?(?:\$\s*)?[\d,]+(?:\.\d{1,2})?(?:\s*USD)?$/i;
         const accountIdPattern = new RegExp(`^${SUPABASE_RECORD_KEY}$`, 'i');
         const visited = new Set<Node>();
@@ -197,59 +203,18 @@ class BulkSimController {
             let node = walker.nextNode();
             while (node) {
                 const current = node.nodeValue?.trim() || '';
-                if (!visited.has(node) && (accountIdPattern.test(current) || current === 'REAL')) {
-                    // Just hide the text, don't replace the DOM node structure
-                    if (node.parentElement) node.parentElement.style.visibility = 'hidden';
+                if (!visited.has(node) && accountIdPattern.test(current)) {
+                    node.nodeValue = 'REAL';
                     visited.add(node);
-                } 
-                else if (!visited.has(node) && balancePattern.test(current)) {
-                    if (node.parentElement) node.parentElement.style.visibility = 'hidden';
+                } else if (!visited.has(node) && balancePattern.test(current)) {
+                    const hasDollar = /^\$/.test(current);
+                    const hasUsd = /\s*USD$/i.test(current);
+                    node.nodeValue = hasDollar ? `$${amount}` : hasUsd ? `${amount} USD` : amount;
                     visited.add(node);
                 }
                 node = walker.nextNode();
             }
         });
-
-        // 2. Create/Fix the floating balance badge
-        let badge = document.getElementById('bulk-sim-floating-badge') as HTMLElement;
-        if (!badge) {
-            badge = document.createElement('div');
-            badge.id = 'bulk-sim-floating-badge';
-            // Use fixed positioning so it floats above everything
-            badge.style.cssText = `
-                position: fixed !important; 
-                top: 12px !important; 
-                right: 160px !important; 
-                z-index: 999999 !important; 
-                display: flex !important; 
-                align-items: center !important; 
-                gap: 8px !important;
-                background: transparent !important;
-                font-family: Arial, sans-serif !important;
-            `;
-            document.body.appendChild(badge);
-        }
-
-        const amount = this.config.sim_balance.toLocaleString('en-US', {
-            minimumFractionDigits: 2,
-            maximumFractionDigits: 2,
-        });
-
-        // SVG Icon for Flag
-        const flagSvg = `
-            <svg width="18" height="18" viewBox="0 0 18 18" style="border-radius: 50%; flex-shrink: 0;">
-                <circle cx="9" cy="9" r="9" fill="#f0f0f0"/>
-                <path d="M0,9 h18 M9,0 v18 M0,4.5 h18 M0,13.5 h18 M4.5,0 v18 M13.5,0 v18" stroke="#d3d3d3" stroke-width="1"/>
-                <path d="M0,0 h9 v9 h-9 z" fill="#3c3b6e"/>
-                <path d="M1.5,1.5 h1 v1 h-1 z M3.5,1.5 h1 v1 h-1 z M5.5,1.5 h1 v1 h-1 z M7.5,1.5 h1 v1 h-1 z M2.5,3.5 h1 v1 h-1 z M4.5,3.5 h1 v1 h-1 z M6.5,3.5 h1 v1 h-1 z M1.5,5.5 h1 v1 h-1 z M3.5,5.5 h1 v1 h-1 z M5.5,5.5 h1 v1 h-1 z M7.5,5.5 h1 v1 h-1 z M2.5,7.5 h1 v1 h-1 z M4.5,7.5 h1 v1 h-1 z M6.5,7.5 h1 v1 h-1 z" fill="#fff"/>
-            </svg>
-        `;
-
-        badge.innerHTML = `
-            ${flagSvg}
-            <span style="color: #00a884; font-weight: 700; font-size: 16px;">${amount}</span>
-            <span style="color: #00a884; font-weight: 700; font-size: 16px;">USD</span>
-        `;
     }
 
     removeControls() {
@@ -257,8 +222,6 @@ class BulkSimController {
             this.bar_el.remove();
             this.bar_el = null;
         }
-        const badge = document.getElementById('bulk-sim-floating-badge');
-        if (badge) badge.remove();
     }
 }
 
@@ -368,6 +331,7 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
             const entryDecimals = Number.isFinite(parsedEntry) ? parsedEntry.toFixed(2) : '00.00';
             const entryDecStr = entryDecimals.split('.')[1] || '00';
 
+            // 3-second delay before executing
             after(3000, () => {
                 if (cancelled || done) return;
                 const cfg = bulkSim.getConfig();
@@ -393,54 +357,70 @@ export const createSimulatedExecutor = (options: TExecutorOptions): TExecutorLik
                     const win_ratio = bulkSim.getConfig().win_ratio;
                     const isWin = Math.random() * 100 < win_ratio;
 
+                    // ---------------------------------------------------------
+                    // RULE-BASED OUTCOME DIGIT GENERATION
+                    // ---------------------------------------------------------
                     let outcomeDigit = 0;
-                    const ct = contract_type.toUpperCase();
-                    const b = barrier !== undefined && !isNaN(barrier) ? barrier : 0;
+                    const isEven = contract_type.toUpperCase().includes('EVEN');
+                    const isOdd = contract_type.toUpperCase().includes('ODD');
+                    const isOver = contract_type.toUpperCase().includes('OVER');
+                    const isUnder = contract_type.toUpperCase().includes('UNDER');
+                    const isMatch = contract_type.toUpperCase().includes('MATCH');
+                    const isDiff = contract_type.toUpperCase().includes('DIFF');
 
-                    if (ct.includes('EVEN')) {
+                    if (isEven) {
                         const pool = isWin ? [0, 2, 4, 6, 8] : [1, 3, 5, 7, 9];
                         outcomeDigit = pool[Math.floor(Math.random() * pool.length)];
                     } 
-                    else if (ct.includes('ODD')) {
+                    else if (isOdd) {
                         const pool = isWin ? [1, 3, 5, 7, 9] : [0, 2, 4, 6, 8];
                         outcomeDigit = pool[Math.floor(Math.random() * pool.length)];
                     } 
-                    else if (ct.includes('OVER')) {
-                        const winningPool = Array.from({length: 9 - b}, (_, i) => b + 1 + i);
-                        const losingPool = Array.from({length: b + 1}, (_, i) => i);
+                    else if (isOver && barrier !== undefined) {
+                        const winningPool = Array.from({length: 9 - barrier}, (_, i) => barrier + 1 + i);
+                        const losingPool = Array.from({length: barrier + 1}, (_, i) => i);
                         const pool = isWin ? winningPool : losingPool;
                         outcomeDigit = pool[Math.floor(Math.random() * pool.length)];
                     } 
-                    else if (ct.includes('UNDER')) {
-                        const winningPool = Array.from({length: b}, (_, i) => i);
-                        const losingPool = Array.from({length: 10 - b}, (_, i) => b + i);
+                    else if (isUnder && barrier !== undefined) {
+                        const winningPool = Array.from({length: barrier}, (_, i) => i);
+                        const losingPool = Array.from({length: 10 - barrier}, (_, i) => barrier + i);
                         const pool = isWin ? winningPool : losingPool;
                         outcomeDigit = pool[Math.floor(Math.random() * pool.length)];
                     } 
-                    else if (ct.includes('MATCH')) {
+                    else if (isMatch && barrier !== undefined) {
                         if (isWin) {
-                            outcomeDigit = b;
+                            outcomeDigit = barrier;
                         } else {
-                            const losingPool = [0,1,2,3,4,5,6,7,8,9].filter(d => d !== b);
+                            const losingPool = [0,1,2,3,4,5,6,7,8,9].filter(d => d !== barrier);
                             outcomeDigit = losingPool[Math.floor(Math.random() * losingPool.length)];
                         }
                     } 
-                    else if (ct.includes('DIFF')) {
+                    else if (isDiff && barrier !== undefined) {
                         if (!isWin) {
-                            outcomeDigit = b;
+                            outcomeDigit = barrier;
                         } else {
-                            const winningPool = [0,1,2,3,4,5,6,7,8,9].filter(d => d !== b);
+                            const winningPool = [0,1,2,3,4,5,6,7,8,9].filter(d => d !== barrier);
                             outcomeDigit = winningPool[Math.floor(Math.random() * winningPool.length)];
                         }
                     } 
                     else {
+                        // Fallback for anything else
                         outcomeDigit = Math.floor(Math.random() * 10);
                     }
 
+                    // ---------------------------------------------------------
+                    // EXIT SPOT FORMATTING
+                    // ---------------------------------------------------------
+                    // Simulate a realistic integer shift for 1000 ticks
                     const shift = Math.floor(Math.random() * 31) - 15;
                     const exitInt = entryInt + shift;
-                    const firstDigit = Math.floor(Math.random() * 10);
-                    const exit_spot = `${exitInt}.${firstDigit}${outcomeDigit}`;
+
+                    // Generate a random first decimal to ensure we don't get forced `.00` for Matches
+                    const middleDigit = isMatch && isWin ? 0 : Math.floor(Math.random() * 10);
+                    
+                    // Build the final string: e.g. 5405.74 (where 4 is outcomeDigit)
+                    const exit_spot = `${exitInt}.${middleDigit}${outcomeDigit}`;
                     
                     const profit = isWin ? Number((payout - stake).toFixed(2)) : Number((-stake).toFixed(2));
 
