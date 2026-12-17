@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:47:13.504Z",
+ "updated": "2026-12-17T20:54:45.594Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -12,8 +12,107 @@
  },
  "items": [
   {
+   "id": "11b7i8s",
+   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the…",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "published": "2026-12-17T20:30:00.000Z",
+   "source": "Federal Reserve",
+   "category": "economy"
+  },
+  {
+   "id": "ukfe06",
+   "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+   "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
+   "published": "2026-12-17T20:05:06.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "16tbssu",
+   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+   "published": "2026-12-17T19:40:59.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "146bnln",
+   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+   "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "published": "2026-12-17T19:29:17.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1bsk7l8",
+   "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+   "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+   "summary": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a…",
+   "published": "2026-12-17T19:15:50.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
+   "id": "1q5s6ye",
+   "title": "The Nasdaq composite and Nasdaq 100 are taking back some bearish technical breaks today.",
+   "link": "https://investinglive.com/stocks/the-nasdaq-composite-and-nasdaq-100-are-taking-back-some-bearish-technical-breaks-today/",
+   "summary": "The Nasdaq Composite and Nasdaq 100 are each up around 4% on the day, putting both on pace for their second-strongest day of the year and their second-strongest going back to May 2025. The buyers are making a play…",
+   "published": "2026-12-17T19:08:23.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "i4z68g",
+   "title": "Russia, Brazil move to close gaps in crypto regulation",
+   "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.",
+   "published": "2026-12-17T18:45:33.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1isy3jf",
+   "title": "AUDUSD corrective rally tests the old floor. Can buyers get through line in the sand?",
+   "link": "https://investinglive.com/technical-analysis/audusd-corrective-rally-tests-the-old-floor-can-buyers-get-through-line-in-the-sand/",
+   "summary": "The AUDUSD fell 688 pips, or 9.7%, in about seven weeks, from a high near 0.7064 at the end of October to yesterday’s low at 0.6376. That is a big move in a relatively short period of time. Along the way, the rallies…",
+   "published": "2026-12-17T18:08:15.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "uvwswn",
+   "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
+   "published": "2026-12-17T17:35:38.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1lm4ksv",
+   "title": "European stocks rally as the ECB hikes and the Bank of England holds",
+   "link": "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/",
+   "summary": "As London and European traders head home, the major indices are higher across the board, led by Italy’s FTSE MIB (+2.04%) and Germany’s DAX (+1.40%). The ECB raised its deposit rate by 25 basis points to 2.75%, as…",
+   "published": "2026-12-17T17:14:10.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "9cxhet",
+   "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+   "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.",
+   "published": "2026-12-17T17:12:06.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
    "id": "1lpzngn",
-   "title": "US lawmakers vote to ban Chinese EV sales until 2042",
+   "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
    "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
    "summary": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
    "published": "2026-12-17T16:30:26.000Z",
@@ -21,13 +120,13 @@
    "category": "economy"
   },
   {
-   "id": "16tbssu",
-   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-   "published": "2026-12-17T16:27:31.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
+   "id": "4cnff",
+   "title": "USDCHF corrects after a 456-pip rally, but buyers lean against the 100-hour MA. What next?",
+   "link": "https://investinglive.com/technical-analysis/usdchf-corrects-after-a-456-pip-rally-but-buyers-lean-against-the-100-hour-ma-what-next/",
+   "summary": "The USDCHF rallied 456 pips, or about 5.5%, from the November 25 low at 0.82844 to a high of 0.87403. Looking at the hourly chart, the pair stepped higher in a series of higher highs and higher lows, with both the 100-…",
+   "published": "2026-12-17T16:26:41.000Z",
+   "source": "investingLive",
+   "category": "forex"
   },
   {
    "id": "11b84rz",
@@ -58,7 +157,7 @@
   },
   {
    "id": "34wfr",
-   "title": "US House votes to override Trump's Epstein files veto",
+   "title": "US House votes to override Trump's Epstein files veto (update: Senate too)",
    "link": "https://investinglive.com/news/us-house-votes-to-override-trump-s-epstein-files-veto/",
    "summary": "At the last possible minute yesterday, President Trump voted to veto the act that would start a process to release 2 million Epstein files. Congress has the ability to override the President and that process looks to…",
    "published": "2026-12-17T15:38:32.000Z",
@@ -139,7 +238,7 @@
   },
   {
    "id": "q7n04x",
-   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
    "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
    "summary": "",
    "published": "2026-12-17T14:00:00.000Z",
@@ -192,38 +291,11 @@
    "category": "forex"
   },
   {
-   "id": "v6cd8",
-   "title": "Canada November PPI -2.9% vs -0.1% expected",
-   "link": "https://investinglive.com/news/canada-november-ppi-2-9-vs-0-1-expected/",
-   "summary": "Prior +0.3% PPI Y/Y +8.6% vs +12.6% prior Raw Material Price index M/M -7.2% vs -1.0% prior Raw Material Price index Y/Y +14.6% vs +23.5% prior Canadian producer prices fell sharply in November as improving oil supply…",
-   "published": "2026-12-17T13:30:35.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "15lhzep",
-   "title": "US November housing starts 1.191m vs 1.254m expected",
-   "link": "https://investinglive.com/news/us-november-housing-starts-vs-1-254m-expected/",
-   "summary": "Prior was 1.309M Starts change -7.1% vs +9.9% prior Building permits 1.191M vs 1.295M expected Prior permits 1.310M Permits change -8.2% m/m vs vs -7.4% prior Some of the recent news in the US housing market has been…",
-   "published": "2026-12-17T13:30:28.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "1y2yrdy",
    "title": "US initial claims for the current week 181K vs 195K estimate",
    "link": "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate/",
    "summary": "Initial jobless claims fell 14,000 to 181,000 vs 194,000 expected. Prior revised to 195,000 from 193,000. Four-week average of initial claims fell 5,250 to 187,000. Prior revised to 192,250 from 191,750. Continuing…",
    "published": "2026-12-17T13:30:22.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "2tqq0n",
-   "title": "US November import price index +0.8% m/m vs -0.4% expected",
-   "link": "https://investinglive.com/news/us-november-import-price-index-0-8-m-m-vs-0-4-expected/",
-   "summary": "Prior was -0.4% Export prices -0.7% m/m vs -0.8% expected Prior +1.1% This is a surprise reading on import prices and marks two months of price pressures. That's not what the Fed wants to see at the start of the…",
-   "published": "2026-12-17T13:30:15.000Z",
    "source": "investingLive",
    "category": "forex"
   },
@@ -244,15 +316,6 @@
    "published": "2026-12-17T13:16:11.000Z",
    "source": "The Guardian Business",
    "category": "economy"
-  },
-  {
-   "id": "m88owm",
-   "title": "ECB raises key interest rates by 25 bps in December monetary policy meeting, as expected",
-   "link": "https://investinglive.com/central-banks/ecb-raises-key-interest-rates-by-25-bps-in-december-monetary-policy-meeting-as-expected/",
-   "summary": "Prior decision Main refinancing rate 2.90% vs 2.90% expected Prior 2.65% Deposit facility rate 2.75% vs 2.75% expected Prior 2.50% Marginal lending facility 3.15% Prior 2.90% The energy shock that started in March has…",
-   "published": "2026-12-17T13:15:11.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "ji69ku",
@@ -301,11 +364,20 @@
   },
   {
    "id": "c23v0u",
-   "title": "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
+   "title": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
    "link": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
    "summary": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay together Former Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the…",
    "published": "2026-12-17T12:00:38.000Z",
    "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
+   "id": "1urf40p",
+   "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+   "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "summary": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+   "published": "2026-12-17T12:00:00.000Z",
+   "source": "Bank of England",
    "category": "economy"
   },
   {
@@ -322,15 +394,6 @@
    "title": "Monetary Policy Committee dates for 2028",
    "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
    "summary": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
-   "published": "2026-12-17T12:00:00.000Z",
-   "source": "Bank of England",
-   "category": "economy"
-  },
-  {
-   "id": "1urf40p",
-   "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-   "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-   "summary": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
    "published": "2026-12-17T12:00:00.000Z",
    "source": "Bank of England",
    "category": "economy"
@@ -372,15 +435,6 @@
    "category": "crypto"
   },
   {
-   "id": "19ra3pi",
-   "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-   "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
-   "published": "2026-12-17T08:17:35.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "n0ofx",
    "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
    "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
@@ -388,15 +442,6 @@
    "published": "2026-12-17T06:22:05.000Z",
    "source": "BBC Business",
    "category": "economy"
-  },
-  {
-   "id": "1z2hrx",
-   "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
-   "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
-   "published": "2026-12-17T05:14:29.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "1xb7x9o",
@@ -417,15 +462,6 @@
    "category": "economy"
   },
   {
-   "id": "ox9do9",
-   "title": "SEC staff says certain DeFi lending activities don’t require registration",
-   "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
-   "published": "2026-12-17T00:44:15.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "6q96ei",
    "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
    "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
@@ -442,15 +478,6 @@
    "published": "2026-12-17T00:01:02.000Z",
    "source": "BBC Business",
    "category": "economy"
-  },
-  {
-   "id": "k8i6sh",
-   "title": "Robinhood joins crypto firms seeking US national bank charters",
-   "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
-   "published": "2026-12-16T23:54:23.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "1pgvx5j",
@@ -478,15 +505,6 @@
    "published": "2026-12-16T22:11:21.000Z",
    "source": "CNBC Finance",
    "category": "markets"
-  },
-  {
-   "id": "1060elq",
-   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-   "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-   "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-   "published": "2026-12-16T21:15:58.000Z",
-   "source": "BBC Business",
-   "category": "economy"
   },
   {
    "id": "1c5ztt2",
@@ -595,15 +613,6 @@
    "published": "2026-12-15T03:30:00.000Z",
    "source": "CNBC Finance",
    "category": "markets"
-  },
-  {
-   "id": "cb6cew",
-   "title": "Warren Buffett’s will sets aside millions for his longtime employees",
-   "link": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
-   "summary": "Billionaire leaves millions to family, assistant and CFO, and $100,000 for Berkshire Hathaway workers of six months or more Warren Buffett ’s will spells out that his wife will receive $100m and his three kids will…",
-   "published": "2026-12-15T00:34:43.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
   },
   {
    "id": "1he5u9u",
