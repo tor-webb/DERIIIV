@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:16:15.406Z",
+ "updated": "2026-12-17T16:47:13.504Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -12,31 +12,355 @@
  },
  "items": [
   {
-   "id": "1e8mjp2",
-   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-   "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-   "published": "2026-12-17T10:00:25.000Z",
+   "id": "1lpzngn",
+   "title": "US lawmakers vote to ban Chinese EV sales until 2042",
+   "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+   "summary": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
+   "published": "2026-12-17T16:30:26.000Z",
    "source": "BBC Business",
    "category": "economy"
   },
   {
-   "id": "imtmwg",
-   "title": "Eurozone November final CPI +3.7% vs +3.7% y/y prelim",
-   "link": "https://investinglive.com/news/eurozone-november-final-cpi-3-7-vs-3-7-y-y-prelim/",
-   "summary": "Eurozone November final CPI +3.7% vs +3.7% y/y prelim Prior +4.0% Eurozone November final core CPI +2.4% vs +2.4% y/y prelim Prior +2.6% More details to follow... This article was written by Justin Low at…",
-   "published": "2026-12-17T10:00:24.000Z",
+   "id": "16tbssu",
+   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+   "published": "2026-12-17T16:27:31.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "11b84rz",
+   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "published": "2026-12-17T16:00:00.000Z",
+   "source": "Federal Reserve",
+   "category": "economy"
+  },
+  {
+   "id": "11bxju8",
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+   "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "published": "2026-12-17T16:00:00.000Z",
+   "source": "Federal Reserve",
+   "category": "economy"
+  },
+  {
+   "id": "3ki7y9",
+   "title": "Nvidia shares are trading sharply higher with markets reacting positively to Commerce Sec. Lutnick's testimony",
+   "link": "https://investinglive.com/stocks/nvidia-shares-are-trading-sharply-higher-with-markets-reacting-positively-to-commerce-sec-lutnick-s-testimony/",
+   "summary": "Shares of Nvidia are up nearly 9% as Commerce Secretary Howard Lutnick fields questions on Capitol Hill about chip export controls and the diversion of advanced Nvidia chips to China. Lutnick told lawmakers that Nvidia…",
+   "published": "2026-12-17T15:41:14.000Z",
    "source": "investingLive",
    "category": "forex"
   },
   {
-   "id": "1rmy7od",
-   "title": "Bearish macro winds continue to weigh on Ethereum, while developers target 2027 quantum-resistant rollout",
-   "link": "https://investinglive.com/cryptocurrency/bearish-macro-winds-continue-to-weigh-on-ethereum-while-developers-target-2027-quantum-resistant-rollout/",
-   "summary": "Ethereum extended the losses yesterday as the negative risk sentiment in the crypto market persisted. The bearish macro pressures remain the same, that is the hawkish Fed, the tightening in financial conditions and the…",
-   "published": "2026-12-17T09:28:40.000Z",
+   "id": "34wfr",
+   "title": "US House votes to override Trump's Epstein files veto",
+   "link": "https://investinglive.com/news/us-house-votes-to-override-trump-s-epstein-files-veto/",
+   "summary": "At the last possible minute yesterday, President Trump voted to veto the act that would start a process to release 2 million Epstein files. Congress has the ability to override the President and that process looks to…",
+   "published": "2026-12-17T15:38:32.000Z",
    "source": "investingLive",
    "category": "forex"
+  },
+  {
+   "id": "1xh7664",
+   "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+   "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+   "published": "2026-12-17T15:34:08.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "547ita",
+   "title": "US November pending home sales -0.6% vs -0.1% expected",
+   "link": "https://investinglive.com/news/us-november-pending-home-sales-0-6-vs-0-1-expected/",
+   "summary": "Prior was -4.7% (revised to -4.5%) Pending home sales index 62.7 vs 63.0 prior This is the third straight record low in pending home sales and they're down 18.8% year over year. Yesterday, Lennar reported and the…",
+   "published": "2026-12-17T15:01:17.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1cx0csm",
+   "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+   "link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+   "summary": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
+   "published": "2026-12-17T15:00:00.000Z",
+   "source": "Bank of England",
+   "category": "economy"
+  },
+  {
+   "id": "lgiwp9",
+   "title": "Crude oil futures (February) are trading higher and taking baby steps to the upside. What next?",
+   "link": "https://investinglive.com/commodities/crude-oil-futures-february-are-trading-higher-and-taking-baby-steps-to-the-upside-what-next/",
+   "summary": "February crude oil futures are trading higher today, and buyers are taking back some control one level at a time. The price fell from $88.09 at the start of December to $75.64, where it formed a double bottom on…",
+   "published": "2026-12-17T14:31:30.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1jcns56",
+   "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+   "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+   "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+   "published": "2026-12-17T14:30:01.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "1e8mjp2",
+   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+   "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+   "published": "2026-12-17T14:04:59.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "pbdkpq",
+   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+   "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+   "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+   "published": "2026-12-17T14:03:48.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1phi8x3",
+   "title": "ECB's Lagarde: Inflation to remain somewhat above target in 2028",
+   "link": "https://investinglive.com/central-banks/ecb-s-lagarde-inflation-to-remain-somewhat-above-target-in-2028/",
+   "summary": "Energy shock impact limited, it's driving up production costs for intermediate goods Wage pressures moderate in Q3 Will closely monitor wage deals Most measures of longer term inflation expectations stand at around 2%…",
+   "published": "2026-12-17T14:01:30.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "q7n04x",
+   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+   "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "summary": "",
+   "published": "2026-12-17T14:00:00.000Z",
+   "source": "ECB",
+   "category": "economy"
+  },
+  {
+   "id": "j7biou",
+   "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+   "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
+   "published": "2026-12-17T14:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "5klsi2",
+   "title": "Fed's Goolsbee: Inflation drivers shifting from supply shocks to demand overheating",
+   "link": "https://investinglive.com/central-banks/fed-s-goolsbee-inflation-drivers-shifting-from-supply-shocks-to-demand-overheating/",
+   "summary": "One of the 'most optimistic' about longerr-run future of low rates (i.e. lower rates) It feels like the job market is pretty stable Job market stability doesn't mean sector feels great given low hiring Low hire, low…",
+   "published": "2026-12-17T13:51:29.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1rs64op",
+   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+   "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+   "published": "2026-12-17T13:51:23.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "1c8a7r6",
+   "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+   "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+   "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+   "published": "2026-12-17T13:43:08.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "10pzzzk",
+   "title": "Philadelphia Fed Business Index for December 2.3 vs 12.0 estimate",
+   "link": "https://investinglive.com/news/philadelphia-fed-business-index-for-december-2-3-vs-12-0-estimate/",
+   "summary": "The Philly Fed Business index for December is showing: General activity: 2.3 vs 12.3 expected. Prior 6.3. Current conditions, December vs November New orders: 21.5 vs −0.4 (+21.9 points) Shipments: 26.7 vs 25.7 (+1.0…",
+   "published": "2026-12-17T13:31:01.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "v6cd8",
+   "title": "Canada November PPI -2.9% vs -0.1% expected",
+   "link": "https://investinglive.com/news/canada-november-ppi-2-9-vs-0-1-expected/",
+   "summary": "Prior +0.3% PPI Y/Y +8.6% vs +12.6% prior Raw Material Price index M/M -7.2% vs -1.0% prior Raw Material Price index Y/Y +14.6% vs +23.5% prior Canadian producer prices fell sharply in November as improving oil supply…",
+   "published": "2026-12-17T13:30:35.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "15lhzep",
+   "title": "US November housing starts 1.191m vs 1.254m expected",
+   "link": "https://investinglive.com/news/us-november-housing-starts-vs-1-254m-expected/",
+   "summary": "Prior was 1.309M Starts change -7.1% vs +9.9% prior Building permits 1.191M vs 1.295M expected Prior permits 1.310M Permits change -8.2% m/m vs vs -7.4% prior Some of the recent news in the US housing market has been…",
+   "published": "2026-12-17T13:30:28.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1y2yrdy",
+   "title": "US initial claims for the current week 181K vs 195K estimate",
+   "link": "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate/",
+   "summary": "Initial jobless claims fell 14,000 to 181,000 vs 194,000 expected. Prior revised to 195,000 from 193,000. Four-week average of initial claims fell 5,250 to 187,000. Prior revised to 192,250 from 191,750. Continuing…",
+   "published": "2026-12-17T13:30:22.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "2tqq0n",
+   "title": "US November import price index +0.8% m/m vs -0.4% expected",
+   "link": "https://investinglive.com/news/us-november-import-price-index-0-8-m-m-vs-0-4-expected/",
+   "summary": "Prior was -0.4% Export prices -0.7% m/m vs -0.8% expected Prior +1.1% This is a surprise reading on import prices and marks two months of price pressures. That's not what the Fed wants to see at the start of the…",
+   "published": "2026-12-17T13:30:15.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1la066y",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-12-17T13:20:38.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1a11u69",
+   "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+   "link": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+   "summary": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users Business live – latest updates The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its…",
+   "published": "2026-12-17T13:16:11.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
+   "id": "m88owm",
+   "title": "ECB raises key interest rates by 25 bps in December monetary policy meeting, as expected",
+   "link": "https://investinglive.com/central-banks/ecb-raises-key-interest-rates-by-25-bps-in-december-monetary-policy-meeting-as-expected/",
+   "summary": "Prior decision Main refinancing rate 2.90% vs 2.90% expected Prior 2.65% Deposit facility rate 2.75% vs 2.75% expected Prior 2.50% Marginal lending facility 3.15% Prior 2.90% The energy shock that started in March has…",
+   "published": "2026-12-17T13:15:11.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "ji69ku",
+   "title": "Monetary policy decisions",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "summary": "",
+   "published": "2026-12-17T13:15:00.000Z",
+   "source": "ECB",
+   "category": "economy"
+  },
+  {
+   "id": "iuwroe",
+   "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
+   "published": "2026-12-17T13:13:17.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "126t611",
+   "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+   "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, with memecoin pairings helping fuel trading volumes.",
+   "published": "2026-12-17T13:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "53sk1c",
+   "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+   "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
+   "published": "2026-12-17T12:30:46.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1lgr5st",
+   "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+   "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+   "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+   "published": "2026-12-17T12:02:26.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "c23v0u",
+   "title": "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
+   "link": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+   "summary": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay together Former Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the…",
+   "published": "2026-12-17T12:00:38.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
+   "id": "1gs4cq",
+   "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+   "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+   "summary": "Exchange of letters between the Governor and the Chancellor",
+   "published": "2026-12-17T12:00:00.000Z",
+   "source": "Bank of England",
+   "category": "economy"
+  },
+  {
+   "id": "d8h0o0",
+   "title": "Monetary Policy Committee dates for 2028",
+   "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+   "summary": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
+   "published": "2026-12-17T12:00:00.000Z",
+   "source": "Bank of England",
+   "category": "economy"
+  },
+  {
+   "id": "1urf40p",
+   "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+   "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "summary": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+   "published": "2026-12-17T12:00:00.000Z",
+   "source": "Bank of England",
+   "category": "economy"
+  },
+  {
+   "id": "bzafp2",
+   "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+   "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
+   "published": "2026-12-17T11:39:11.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "a6douv",
+   "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+   "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.",
+   "published": "2026-12-17T10:51:54.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "3337mu",
+   "title": "A company has been hacked and my data has been stolen - what should I do?",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+   "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+   "published": "2026-12-17T10:07:16.000Z",
+   "source": "BBC Business",
+   "category": "economy"
   },
   {
    "id": "dtzh8w",
@@ -48,42 +372,6 @@
    "category": "crypto"
   },
   {
-   "id": "q0bfpr",
-   "title": "German business confidence edges higher in December but the outlook remains uncertain",
-   "link": "https://investinglive.com/news/german-business-confidence-edges-higher-in-december-but-the-outlook-remains-uncertain/",
-   "summary": "Germany December Ifo business climate index 90.7 vs 90.7 expected Prior 90.6 Germany December Ifo current conditions index 89.9 vs 89.3 expected Prior 89.4 Germany December Ifo expectations index 91.5 vs 92.0 expected…",
-   "published": "2026-12-17T09:00:40.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1mkhcc0",
-   "title": "AI investing is about more than productivity. Companies will also spend billions protecting themselves from AI.",
-   "link": "https://investinglive.com/stocks/ai-investing-is-about-more-than-productivity-companies-will-also-spend-billions-protecting-themselves-from-ai/",
-   "summary": "Cyera's new $20 billion valuation offers investors another reason to look beyond AI chips and data centers. From securing autonomous AI agents to preventing deepfake fraud, several investment themes are developing…",
-   "published": "2026-12-17T08:55:17.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "h0joy3",
-   "title": "European stock market open: Stocks rally as risk sentiment picks up ahead of the BOE and ECB",
-   "link": "https://investinglive.com/stocks/european-stock-market-open-stocks-rally-as-risk-sentiment-picks-up-ahead-of-the-boe-and-ecb/",
-   "summary": "Eurostoxx +1.1% Germany DAX +1.4% France CAC 40 +0.4% UK FTSE +0.3% Spain IBEX +0.9% Italy FTSE MIB +1.3% It's a much brighter start for European stocks as we get the session underway, with German and Italian equities…",
-   "published": "2026-12-17T08:49:18.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1tgla08",
-   "title": "Gold reverses the post-US PMI dip, but remains rangebound ahead of holiday lull",
-   "link": "https://investinglive.com/commodities/gold-reverses-the-post-us-pmi-dip-but-remains-rangebound-ahead-of-holiday-lull/",
-   "summary": "Gold probed briefly below a minor support zone yesterday following the US PMI data. The market reaction to the report was strange to say the least given the significant weakening in economic activity. Pretty much…",
-   "published": "2026-12-17T08:26:22.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "19ra3pi",
    "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -93,51 +381,6 @@
    "category": "crypto"
   },
   {
-   "id": "2e6o8c",
-   "title": "French business confidence improves slightly but remains subdued in December",
-   "link": "https://investinglive.com/news/french-business-confidence-improves-slightly-but-remains-subdued-in-december/",
-   "summary": "France December business confidence 95 vs 96 expected Prior 95; revised to 94 France December manufacturing confidence 105 Prior 104 France December services confidence 96 Prior 97; revised to 95 Even though a miss on…",
-   "published": "2026-12-17T07:45:40.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "17lo63u",
-   "title": "FX chart of the day: USD/JPY continues to play with fire ahead of the BOJ",
-   "link": "https://investinglive.com/technical-analysis/fx-chart-of-the-day-usd-jpy-continues-to-play-with-fire-ahead-of-the-boj/",
-   "summary": "Just how much further are Japanese authorities willing to let this run go in USD/JPY? The currency pair is now poised for a fourth straight week of gains, climbing further into relatively uncomfortable territory for…",
-   "published": "2026-12-17T07:39:59.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1uvybaq",
-   "title": "What are the main events for today?",
-   "link": "https://investinglive.com/news/what-are-the-main-events-for-today-109/",
-   "summary": "EUROPEAN SESSION In the European session, we have the BoE and ECB rate decisions. The Bank of England is expected to raise interest rates by 25 bps to 4.25%, although there's a chance of surprise hold given the…",
-   "published": "2026-12-17T07:37:18.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "x5o49n",
-   "title": "Nasdaq analysis after yesterday's breakout - for investors, swing traders and prop traders",
-   "link": "https://investinglive.com/technical-analysis/nasdaq-analysis-after-yesterday-s-breakout-for-investors-swing-traders-and-prop-traders/",
-   "summary": "Nasdaq futures have rallied more than 1,000 points from yesterday’s low. Is it time to get back in? The breakout has improved the bullish case considerably. But whether you should welcome another dip or be concerned…",
-   "published": "2026-12-17T07:23:22.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "io8ih1",
-   "title": "FX option expiries for 17 December 10am New York cut",
-   "link": "https://investinglive.com/orders/fx-option-expiries-for-17-december-10am-new-york-cut/",
-   "summary": "There is just one key expiry level to take note of on the day, as highlighted in bold below. That being for EUR/USD at the 1.0700 level, with the strike keeping within 25 pips of the spot price. The large expiries here…",
-   "published": "2026-12-17T06:38:10.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "n0ofx",
    "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
    "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
@@ -145,24 +388,6 @@
    "published": "2026-12-17T06:22:05.000Z",
    "source": "BBC Business",
    "category": "economy"
-  },
-  {
-   "id": "1la066y",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-17T06:00:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "eh0k58",
-   "title": "Wall Street bounces back but how convincing was the rebound really?",
-   "link": "https://investinglive.com/stocks/wall-street-bounces-back-but-how-convincing-was-the-rebound-really/",
-   "summary": "After a rough start to the week, the rebound in US stocks yesterday was a bit of a welcome one for Wall Street. But if we were to look under the hood, how convincing was it really? The S&P 500 gained by 1.2% but its…",
-   "published": "2026-12-17T05:54:10.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "1z2hrx",
@@ -192,15 +417,6 @@
    "category": "economy"
   },
   {
-   "id": "fee5zn",
-   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-   "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-   "published": "2026-12-17T01:19:32.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "ox9do9",
    "title": "SEC staff says certain DeFi lending activities don’t require registration",
    "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -219,26 +435,8 @@
    "category": "economy"
   },
   {
-   "id": "1lgr5st",
-   "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-   "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-   "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-   "published": "2026-12-17T00:10:30.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "1xh7664",
-   "title": "Interest rate vote on knife-edge ahead of decision",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-   "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
-   "published": "2026-12-17T00:07:29.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "r8h7rm",
-   "title": "How Trump's tariffs are reshaping the Irish whiskey sales market",
+   "title": "How Trump's tariffs are reshaping Irish whiskey sales",
    "link": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
    "summary": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
    "published": "2026-12-17T00:01:02.000Z",
@@ -282,33 +480,6 @@
    "category": "markets"
   },
   {
-   "id": "1y5olx4",
-   "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-   "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
-   "published": "2026-12-16T21:44:46.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1x4eiz9",
-   "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
-   "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-   "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
-   "published": "2026-12-16T21:27:42.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "1ooj6y2",
-   "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-   "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.",
-   "published": "2026-12-16T21:19:53.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "1060elq",
    "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
    "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
@@ -327,15 +498,6 @@
    "category": "economy"
   },
   {
-   "id": "16yi55m",
-   "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
-   "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
-   "published": "2026-12-16T20:20:56.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "1wwwmf0",
    "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
    "link": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
@@ -345,48 +507,12 @@
    "category": "economy"
   },
   {
-   "id": "1hj7d6",
-   "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-   "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
-   "published": "2026-12-16T18:54:11.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1pltw5s",
-   "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-   "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation.",
-   "published": "2026-12-16T18:17:25.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "wd3bxi",
-   "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
-   "published": "2026-12-16T16:24:15.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "m17spq",
    "title": "Index-linked Treasury Stock",
    "link": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
    "summary": "Index-linked treasury stocks are gilts issued by the UK Government. They pay out twice a year, with the amount indexed to the Retail Prices Index.",
    "published": "2026-12-16T14:30:00.000Z",
    "source": "Bank of England",
-   "category": "economy"
-  },
-  {
-   "id": "33jxcm",
-   "title": "Travelodge criticised for ending bookings for rough sleepers",
-   "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
-   "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
-   "published": "2026-12-16T14:12:01.000Z",
-   "source": "BBC Business",
    "category": "economy"
   },
   {
@@ -426,15 +552,6 @@
    "category": "economy"
   },
   {
-   "id": "i7kk5x",
-   "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-   "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-   "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-   "published": "2026-12-16T09:11:30.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "1me3jyo",
    "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
    "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
@@ -467,24 +584,6 @@
    "link": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
    "summary": "The president will be interviewed for seven hours ‘on the record’ over a two-day period next month After months of legal wrangling, attorney correspondence and court hearings, representatives for Donald Trump finally…",
    "published": "2026-12-15T17:36:26.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "1gt1y7y",
-   "title": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
-   "link": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
-   "summary": "Instead of joint communiques, multilateral declarations or policies, this summit was largely a commercial transaction Away from the video call with Vladimir Putin denying he had ever invaded Ukraine and the insistence…",
-   "published": "2026-12-15T17:03:47.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "2q2p2s",
-   "title": "Three people injured in plane collision on the ground at New York’s JFK airport",
-   "link": "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
-   "summary": "Authorities say two planes, carrying a total of 310 passengers, clipped tails amid conditions of heavy fog Three people were injured in a collision between two planes on the ground at New York ’s JFK international…",
-   "published": "2026-12-15T13:55:23.000Z",
    "source": "The Guardian Business",
    "category": "economy"
   },
@@ -543,15 +642,6 @@
    "category": "markets"
   },
   {
-   "id": "11bi39f",
-   "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-   "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-   "summary": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
-   "published": "2026-12-14T14:31:33.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
-  },
-  {
    "id": "1cqcn1f",
    "title": "Kristen Welker on prepping for Meet the Press, exhilarating interviews – and grilling Trump",
    "link": "https://www.theguardian.com/media/2026/dec/14/kristen-welker-meet-the-press-interview",
@@ -559,24 +649,6 @@
    "published": "2026-12-14T11:00:21.000Z",
    "source": "The Guardian Business",
    "category": "economy"
-  },
-  {
-   "id": "1o2b4d4",
-   "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-   "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
-   "published": "2026-12-12T18:00:01.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
-  },
-  {
-   "id": "y9qz29",
-   "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-   "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
-   "published": "2026-12-12T16:00:01.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
   },
   {
    "id": "tf118h",
@@ -603,15 +675,6 @@
    "summary": "The Prudential Regulation Authority (PRA) has today finalised new rules designed to support the safe, long-term use of funded reinsurance, by better reflecting its risks on UK life insurers’ balance sheets.",
    "published": "2026-12-11T10:00:00.000Z",
    "source": "Bank of England",
-   "category": "economy"
-  },
-  {
-   "id": "ws3ut1",
-   "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-   "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-   "published": "2026-12-10T16:45:00.000Z",
-   "source": "Federal Reserve",
    "category": "economy"
   }
  ]
