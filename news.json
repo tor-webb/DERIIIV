@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:09:05.141Z",
+ "updated": "2026-12-18T05:43:36.429Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,150 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "yd5jyl",
+   "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+   "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
+   "published": "2026-12-18T04:43:46.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "fh8kz3",
+   "title": "investingLive Asia-pacific market news wrap: Japan raises rates to a 31-year high",
+   "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/",
+   "summary": "Why is the yen still weak when Japan keeps raising interest rates? Bank of Japan signals more rate hikes after 7-2 vote: how soon is the next one? Alt headlines: Japan plans higher company taxes by 2031 to help pay for…",
+   "published": "2026-12-18T04:18:22.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "7gqqai",
+   "title": "Goldman sees Brent averaging $7 above US oil in 2027 as shipping costs stay high",
+   "link": "https://investinglive.com/commodities/goldman-sees-brent-averaging-7-above-us-oil-in-2027-as-shipping-costs-stay-high/",
+   "summary": "Goldman's view matters most for anyone trading the gap between the two oil benchmarks, because it implies the 2027 futures price is too narrow. A wider gap does not have to mean dearer Brent: it can also come from US…",
+   "published": "2026-12-18T03:55:09.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "12wbrgk",
+   "title": "Why is the yen still weak when Japan keeps raising interest rates?",
+   "link": "https://investinglive.com/central-banks/why-is-the-yen-still-weak-when-japan-keeps-raising-interest-rates/",
+   "summary": "The yen's muted response to Friday's hike suggests traders need more than another quarter point. The US side now matters at least as much as the Japanese one: signs that the Federal Reserve is finished raising rates…",
+   "published": "2026-12-18T03:18:52.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1lhv1ap",
+   "title": "Bank of Japan signals more rate hikes after 7-2 vote: how soon is the next one? Alt headlines:",
+   "link": "https://investinglive.com/central-banks/bank-of-japan-signals-more-rate-hikes-after-7-2-vote-how-soon-is-the-next-one-alt-headlines/",
+   "summary": "The message leans towards higher rates, which would normally support the yen and push up Japanese bond yields. But the hike was no surprise and two members opposed it, so the currency may need a firmer hint on timing…",
+   "published": "2026-12-18T02:59:11.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1wt8q0x",
+   "title": "Bank of Japan raises interest rates to 1.50%, as widely expected",
+   "link": "https://investinglive.com/central-banks/bank-of-japan-raises-interest-rates-to-1-50-as-widely-expected/",
+   "summary": "Quick headline; I'll have more to come on this separately. ADDED, here is the full piece: Bank of Japan signals more rate hikes after 7-2 vote: how soon is the next one? Alt headlines: Background: Preview: BOJ set to…",
+   "published": "2026-12-18T02:53:14.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "11hh3jw",
+   "title": "Japan plans higher company taxes by 2031 to help pay for a record defence buildup",
+   "link": "https://investinglive.com/news/japan-plans-higher-company-taxes-by-2031-to-help-pay-for-a-record-defence-buildup/",
+   "summary": "For bond investors, a named source of money is better than an open-ended promise, so the plan may ease some of the worry about extra government debt at a time when interest rates in Japan are going up. The relief could…",
+   "published": "2026-12-18T02:52:05.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "10m75h1",
+   "title": "USD/JPY has extended its losses today towards 161.10 ahead of expected BOJ hike",
+   "link": "https://investinglive.com/central-banks/usd-jpy-has-extended-its-losses-today-towards-161-10-ahead-of-expected-boj-hike/",
+   "summary": "The Bank of Japan is expected some time after 0230 GMT / 2130 US Eastern time. Governor Kurpoda will speak at 0630 GMT / 0130 US Eastern time. Earlier: Preview: BOJ set to raise rates to 1.5% on Friday, but can it stop…",
+   "published": "2026-12-18T02:26:02.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1bwoft4",
+   "title": "Crypto thefts soar past $9bn to new high, researchers say",
+   "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+   "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+   "published": "2026-12-18T02:13:28.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1gqxi1j",
+   "title": "ECB raises rates to 2.75%: why its own forecasts leave room for one more hike",
+   "link": "https://investinglive.com/central-banks/ecb-raises-rates-to-2-75-why-its-own-forecasts-leave-room-for-one-more-hike/",
+   "summary": "Short-dated German bonds took the biggest hit, because they are the most sensitive to where the ECB goes next. The two-year yield rose by a little over 0.1 percentage point to just above 3%, while the 10-year climbed…",
+   "published": "2026-12-18T02:04:42.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "160yph",
+   "title": "Bitcoin ETF short interest hits a record as quantum fears deepen, JPMorgan says",
+   "link": "https://investinglive.com/cryptocurrency/bitcoin-etf-short-interest-hits-a-record-as-quantum-fears-deepen-jpmorgan-says/",
+   "summary": "The positioning extremes did not stop a relief rally on Thursday. Ether outpaced Bitcoin, rising almost 10% to around $1,490, while Strategy (MSTR) was up roughly 9% to 10% in afternoon trade and IBIT gained about 5%.…",
+   "published": "2026-12-18T01:50:44.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "g022ef",
+   "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+   "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
+   "published": "2026-12-18T01:45:14.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1g8yyve",
+   "title": "AI's next bottleneck is heat and power: why CICC likes liquid cooling for 2027",
+   "link": "https://investinglive.com/stocks/ai-s-next-bottleneck-is-heat-and-power-why-cicc-likes-liquid-cooling-for-2027/",
+   "summary": "The theme matters in Asia, where many makers of cooling parts, power supplies and electrical equipment are listed in China, Taiwan, Japan and South Korea. Any sign that AI spending is holding up would support them,…",
+   "published": "2026-12-18T01:27:01.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "18pth0q",
+   "title": "PBOC sets USD/ CNY reference rate for today at 6.7060 (vs. estimate at 6.7015)",
+   "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7060-vs-estimate-at-6-7015/",
+   "summary": "Earlier: Yuan's slide probably suited the PBOC, until its first nudge back since March --- The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. PBOC injects 246.5 billion yuan of…",
+   "published": "2026-12-18T01:16:02.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1kcqfrx",
+   "title": "PBOC is expected to set the USD/CNY reference rate at 6.7015 – Reuters estimate",
+   "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7015-reuters-estimate/",
+   "summary": "A softer yuan usually weighs on currencies tied to Chinese demand, with the Australian and New Zealand dollars the first to feel it, and it makes life harder for Asian exporters competing with China. Thursday's firmer…",
+   "published": "2026-12-18T00:50:11.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1p6tbux",
+   "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
+   "published": "2026-12-18T00:18:02.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
   {
    "id": "1x6mak1",
    "title": "Amazon versus Walmart – the race for faster delivery",
@@ -30,24 +174,6 @@
    "category": "economy"
   },
   {
-   "id": "vah621",
-   "title": "Microsoft is Morgan Stanley's top software pick for 2027. It was for 2026 too",
-   "link": "https://investinglive.com/stocks/microsoft-is-morgan-stanley-s-top-software-pick-for-2027-it-was-for-2026-too/",
-   "summary": "Microsoft's 4% rise on Thursday helped a wider technology rebound, and its size means a lasting recovery would give the S&P 500 and Nasdaq a noticeable lift. The warning about software matters too. If business budgets…",
-   "published": "2026-12-17T23:48:40.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1bypdhq",
-   "title": "Japan November core CPI rises 2.6% y/y, as expected, the fastest pace in a year",
-   "link": "https://investinglive.com/news/japan-november-core-cpi-rises-2-6-y-y-as-expected-the-fastest-pace-in-a-year/",
-   "summary": "Japan national CPI, November 2026 Headline CPI: 2.5% y/y expected 2.5%, prior 2.3% Core CPI (excluding fresh food): 2.6% y/y expected 2.6%, prior 2.2% Core-core CPI (excluding fresh food and energy): 2.2% y/y prior…",
-   "published": "2026-12-17T23:32:35.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "146bnln",
    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
    "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
@@ -55,33 +181,6 @@
    "published": "2026-12-17T23:22:33.000Z",
    "source": "BBC Business",
    "category": "economy"
-  },
-  {
-   "id": "s89sh6",
-   "title": "The yield curve is close to a recession signal. How much of its record belongs to oil?",
-   "link": "https://investinglive.com/commodities/the-yield-curve-is-close-to-a-recession-signal-how-much-of-its-record-belongs-to-oil/",
-   "summary": "Thursday showed how the two markets connect. As crude jumped, the 2-year and 10-year Treasury yields both rose by around 10 basis points, so the gap between them barely moved. If oil keeps climbing, the important…",
-   "published": "2026-12-17T23:01:38.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "gqld9d",
-   "title": "Oil recap: crude jumps circa 4% after at least 8 tanker attacks in 24 hours",
-   "link": "https://investinglive.com/commodities/oil-recap-crude-jumps-circa-4-after-at-least-8-tanker-attacks-in-24-hours/",
-   "summary": "Oil has quickly rebuilt some of the risk premium it lost earlier this week, and with Brent just below $90, that round number is the obvious level for traders to watch. Confirmed damage to more vessels, or any pause in…",
-   "published": "2026-12-17T22:21:48.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "14ovtmx",
-   "title": "JPMorgan names 68 top growth stock picks for 2027, and Nvidia is not one of them",
-   "link": "https://investinglive.com/stocks/jpmorgan-names-68-top-growth-stock-picks-for-2027-and-nvidia-is-not-one-of-them/",
-   "summary": "Single-stock lists like this rarely move markets on their own, though smaller drug developers and other less widely followed names can react more than the giants. The broader message is about rotation. If other…",
-   "published": "2026-12-17T22:08:27.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "dc6ntt",
@@ -93,42 +192,6 @@
    "category": "crypto"
   },
   {
-   "id": "1la066y",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-17T21:59:21.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "58v3hz",
-   "title": "AI borrowing boom may be near its peak in 2027, Morgan Stanley debt chief says",
-   "link": "https://investinglive.com/stocks/ai-borrowing-boom-may-be-near-its-peak-in-2027-morgan-stanley-debt-chief-says/",
-   "summary": "Less hyperscaler borrowing would ease a supply burden on US investment-grade credit and, at the margin, take some pressure off long-term Treasury yields. The equity read-through is more mixed. Chipmakers, memory…",
-   "published": "2026-12-17T21:54:08.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "t2zca6",
-   "title": "New Zealand trade deficit halves in November, but food inflation jumps to 3.2%",
-   "link": "https://investinglive.com/news/new-zealand-trade-deficit-halves-in-november-but-food-inflation-jumps-to-3-2/",
-   "summary": "The data pull the New Zealand dollar in the same direction, though neither is likely to move it far. A smaller trade gap is a modest positive, and firmer food prices support the case for another RBNZ hike, which could…",
-   "published": "2026-12-17T21:53:42.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "stj2y0",
-   "title": "investingLive Americas market news wrap: Nvidia leads a monster stock market rebound",
-   "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/",
-   "summary": "ECB raises key interest rates by 25 bps in December monetary policy meeting, as expected ECB's Lagarde: Inflation to remain somewhat above target in 2028 US November housing starts 1.191m vs 1.254m expected Canada…",
-   "published": "2026-12-17T21:48:55.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "ygrxig",
    "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
    "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -136,42 +199,6 @@
    "published": "2026-12-17T21:44:08.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
-  },
-  {
-   "id": "1a65162",
-   "title": "UBS sees two more Fed hikes but says 10-year Treasury yield has probably peaked",
-   "link": "https://investinglive.com/central-banks/ubs-sees-two-more-fed-hikes-but-says-10-year-treasury-yield-has-probably-peaked/",
-   "summary": "A 10-year yield that holds below 5% would ease one of the main pressures on equity valuations, especially for growth and AI stocks, and remove some support for the US dollar. A clean break higher would do the reverse,…",
-   "published": "2026-12-17T21:42:14.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "731csy",
-   "title": "Economic calendar in Asia December 18, 2026 - Bank of Japan rate hike expected",
-   "link": "https://investinglive.com/central-banks/economic-calendar-in-asia-december-18-2026-bank-of-japan-rate-hike-expected/",
-   "summary": "USD/JPY goes into the day around 161.50, with traders alert to possible intervention threats. An expected hike on its own may do little for the yen. A broad upside surprise in inflation, followed by firm guidance from…",
-   "published": "2026-12-17T21:13:40.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "b4vysv",
-   "title": "Micron beats, adds $36 billion to buyback and sees Q2 margin holding at about 87%",
-   "link": "https://investinglive.com/stocks/micron-beats-adds-36-billion-to-buyback-and-sees-q2-margin-holding-at-about-87/",
-   "summary": "Micron shares rallied into the report, so a strong set of numbers does not guarantee a higher price, and the call could easily change the first after-hours move. The read-across for Asia centres on fellow memory makers…",
-   "published": "2026-12-17T21:09:50.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "rsfot5",
-   "title": "US stocks surge in one of the biggest rallies of the year. Nasdaq up 4.1%",
-   "link": "https://investinglive.com/stocks/us-stocks-surge-in-one-of-the-biggest-rallies-of-the-year-nasdaq-up-4-1/",
-   "summary": "Where were these buyers earlier this week? It was a monster day for US equities with the S&P 500 up 3.0% in one of the biggest rallies of the year. The Nasdaq climbed 4% as the beaten-down AI trade comes roaring back…",
-   "published": "2026-12-17T21:02:35.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "jw9rs9",
@@ -399,24 +426,6 @@
    "category": "crypto"
   },
   {
-   "id": "126t611",
-   "title": "Tokenized stocks find an unlikely growth engine in memecoins",
-   "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, with memecoin pairings helping fuel trading volumes.",
-   "published": "2026-12-17T13:00:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "53sk1c",
-   "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-   "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
-   "published": "2026-12-17T12:30:46.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "1lgr5st",
    "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
    "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
@@ -432,15 +441,6 @@
    "summary": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay together Former Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the…",
    "published": "2026-12-17T12:00:38.000Z",
    "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "1urf40p",
-   "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-   "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-   "summary": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
-   "published": "2026-12-17T12:00:00.000Z",
-   "source": "Bank of England",
    "category": "economy"
   },
   {
@@ -462,12 +462,12 @@
    "category": "economy"
   },
   {
-   "id": "3337mu",
-   "title": "A company has been hacked and my data has been stolen - what should I do?",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-   "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-   "published": "2026-12-17T10:07:16.000Z",
-   "source": "BBC Business",
+   "id": "1urf40p",
+   "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+   "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "summary": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+   "published": "2026-12-17T12:00:00.000Z",
+   "source": "Bank of England",
    "category": "economy"
   },
   {
