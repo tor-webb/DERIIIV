@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:21:10.147Z",
+ "updated": "2026-12-18T21:15:57.733Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,78 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "dgp8qa",
+   "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+   "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
+   "published": "2026-12-18T20:49:01.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "n4fyma",
+   "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+   "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
+   "published": "2026-12-18T20:42:03.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "twhf97",
+   "title": "USDCAD Technicals: The USDCAD is down for the 2nd day in a row, but only into the close support target",
+   "link": "https://investinglive.com/technical-analysis/usdcad-technicals-the-usdcad-is-down-for-the-2nd-day-in-a-row-but-only-into-the-close-support-target/",
+   "summary": "The daily chart: Old resistance is now support The USDCAD bottomed for the year in early February. Since then, the price has been trending to the upside with a series of higher highs and higher lows, although there has…",
+   "published": "2026-12-18T20:20:06.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "osip60",
+   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+   "published": "2026-12-18T19:54:20.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "bpygzx",
+   "title": "BMO sees two Fed hikes in 2027 and wonders if bond buyers will get another crack at 5.36%",
+   "link": "https://investinglive.com/forex/bmo-sees-two-fed-hikes-in-2027-and-wonders-if-bond-buyers-will-get-another-crack-at-5-36/",
+   "summary": "If you're looking for a forecast for 6% US 10-year Treasury yields in 2027, you won't find it at BMO. Ian Lyngen and his team are out with their annual US rates outlook today, titled Aging Bear, and while they're…",
+   "published": "2026-12-18T19:34:20.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "18rkkl5",
+   "title": "US stocks extend the rally as the S&P 500 climbs another 1.3%",
+   "link": "https://investinglive.com/stocks/us-stocks-extend-the-rally-as-the-s-p-500-climbs-another-1-3/",
+   "summary": "Yesterday I wrote that the first test of the rebound in equities would come with Micron earnings after the bell. Well, Micron is down 7% today and the Nasdaq is up another 1.4%. I think that tells you quite a bit about…",
+   "published": "2026-12-18T18:40:36.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "xdctme",
+   "title": "NZDUSD and AUDUSD are trying to rebound off the lows, but there is still work to do",
+   "link": "https://investinglive.com/technical-analysis/nzdusd-and-audusd-are-trying-to-rebound-off-the-lows-but-there-is-still-work-to-do/",
+   "summary": "The NZDUSD and AUDUSD have both been under pressure in 2026, with the declines from their respective highs for the year being even more pronounced. The NZDUSD ended 2025 near 0.5753 and is currently trading near…",
+   "published": "2026-12-18T18:05:39.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "d2qls2",
+   "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+   "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
+   "published": "2026-12-18T17:40:44.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
   {
    "id": "wdxxv",
    "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
@@ -93,15 +165,6 @@
    "category": "forex"
   },
   {
-   "id": "osip60",
-   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-   "published": "2026-12-18T14:48:16.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
-  },
-  {
    "id": "1la066y",
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -138,15 +201,6 @@
    "category": "forex"
   },
   {
-   "id": "uz69xh",
-   "title": "All 11 stock market sectors rallied. So why are seven of them still cooling off?",
-   "link": "https://investinglive.com/stocks/all-11-stock-market-sectors-rallied-so-why-are-seven-of-them-still-cooling-off/",
-   "summary": "Technology is heating up again, with semiconductor ETFs attracting billions of dollars. But the latest US stock market sector rotation reveals a surprisingly different picture for consumer stocks. Every major US stock…",
-   "published": "2026-12-18T14:14:51.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "9onc8b",
    "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
    "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
@@ -163,33 +217,6 @@
    "published": "2026-12-18T13:51:47.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
-  },
-  {
-   "id": "ypo67q",
-   "title": "Williams says policy needs to be more restrictive as demand becomes the \"new thing\" for inflation",
-   "link": "https://investinglive.com/central-banks/williams-says-policy-needs-to-be-more-restrictive-as-demand-becomes-the-new-thing-for-inflation/",
-   "summary": "We are seeing more demand factors hitting inflation Fed will bring inflation back to 2% but demand is creating more price pressure now Expects easing energy and tariff factors will help cool inflation The 'new thing'…",
-   "published": "2026-12-18T13:48:27.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1ayag90",
-   "title": "Canada October retail sales -1.0% vs -1.5% expected",
-   "link": "https://investinglive.com/news/canada-october-retail-sales-1-0-vs-1-5-expected/",
-   "summary": "Prior was +0.8% Ex-autos -0.4% vs -0.9% expected Prior ex-autos was +1.0% November advance retail sales -0.2% Yesterday, RBC cardholder data showed an acceleration in core Canadian consumer spending in November but I…",
-   "published": "2026-12-18T13:30:11.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "15austw",
-   "title": "Morning Kickstart: BOJ hikes rates, the USD is mixed and stocks mixed too",
-   "link": "https://investinglive.com/technical-analysis/morning-kickstart-boj-hikes-rates-the-usd-is-mixed-and-stocks-mixed-too/",
-   "summary": "The central bank decisions are behind us for the week, with the Bank of Japan rounding out the meetings overnight by raising rates by 25 basis points to 1.50% in a 7-2 vote. Despite the hike, the yen moved lower during…",
-   "published": "2026-12-18T13:22:03.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "ulj567",
@@ -336,15 +363,6 @@
    "category": "economy"
   },
   {
-   "id": "1p6tbux",
-   "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
-   "published": "2026-12-18T00:18:02.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "1x6mak1",
    "title": "Amazon versus Walmart – the race for faster delivery",
    "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
@@ -379,24 +397,6 @@
    "published": "2026-12-17T23:08:01.000Z",
    "source": "The Guardian Business",
    "category": "economy"
-  },
-  {
-   "id": "dc6ntt",
-   "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-   "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
-   "published": "2026-12-17T22:02:28.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "ygrxig",
-   "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-   "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
-   "published": "2026-12-17T21:44:08.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "11b7i8s",
