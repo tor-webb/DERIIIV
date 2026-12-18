@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:55:26.685Z",
+ "updated": "2026-12-18T17:21:10.147Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -12,6 +12,204 @@
  },
  "items": [
   {
+   "id": "wdxxv",
+   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+   "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+   "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
+   "published": "2026-12-18T17:11:02.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "1p4wofz",
+   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+   "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+   "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+   "published": "2026-12-18T17:09:50.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "1f3w0mj",
+   "title": "European stocks close higher as US stocks extend their rebound into the weekend",
+   "link": "https://investinglive.com/stocks/european-stocks-close-higher-as-us-stocks-extend-their-rebound-into-the-weekend/",
+   "summary": "As London and European traders head for the exits for the trading week, the major European stock indices are closing higher across the board. Germany's DAX led the way with a gain of 1.21%, followed by Italy's FTSE…",
+   "published": "2026-12-18T16:56:17.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1f4vgmo",
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
+   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "published": "2026-12-18T16:25:48.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "2mzj2b",
+   "title": "US stock indices extend gains. What has the rally done for the technical bias?",
+   "link": "https://investinglive.com/stocks/us-stock-indices-extend-gains-what-has-the-rally-done-for-the-technical-bias/",
+   "summary": "The broader US stock indices are extending yesterday's oversized gains, which saw both the Nasdaq Composite and Nasdaq 100 indices rise by more than 4%. Today's gains are more modest, but a positive week appears to be…",
+   "published": "2026-12-18T15:55:21.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1n10kfr",
+   "title": "Prop trading challenge: My accounts made $437.58 today. Why would another $20 be better earned on Monday?",
+   "link": "https://investinglive.com/education/prop-trading-challenge-my-accounts-made-437-58-today-why-would-another-20-be-better-earned-on-monday/",
+   "summary": "My two $5,000 accounts gained a combined $437.58 on Friday. On one of them, another $20 today would leave me short of passing Phase 1. The same $20 on Monday could get me through. Suppose I offered you a choice. You…",
+   "published": "2026-12-18T15:53:32.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1bpl38x",
+   "title": "Prop trading challenge Day 5: I made 198 trades, lost $6.23 and learned an expensive lesson about when to stop",
+   "link": "https://investinglive.com/education/prop-trading-challenge-day-5-i-made-198-trades-lost-6-23-and-learned-an-expensive-lesson-about-when-to-stop/",
+   "summary": "There is something slightly ridiculous about spending hours trading the financial markets, executing 198 trade tickets across two accounts and finishing the day with a combined loss of $6.23. Especially when doing…",
+   "published": "2026-12-18T15:32:05.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "2ufxun",
+   "title": "Gold Technicals: The technical bias is lower for gold, but ups and downs still dominate",
+   "link": "https://investinglive.com/commodities/gold-technicals-the-technical-bias-is-lower-for-gold-but-ups-and-downs-still-dominate/",
+   "summary": "The price of gold has been trading in an up-and-down fashion this week, but with a distinct bearish tilt. The high for the week was reached on Monday at $3,747.68, while the low was reached on Wednesday at $3,613.41.…",
+   "published": "2026-12-18T15:00:26.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "nqf0bl",
+   "title": "US UMich final December consumer sentiment 56.4 vs 55.7 expected",
+   "link": "https://investinglive.com/news/us-umich-final-december-consumer-sentiment-vs-55-7-expected/",
+   "summary": "Prelim was 55.7 Final November was 51.5 Current conditions 52.9 vs 51.4 expected Expectations 58.7 vs 58.2 expected 1-year inflation 3.5% vs 3.5% prelim 5-year inflation 3.2% vs 3.2% prelim The reading jumped in…",
+   "published": "2026-12-18T15:00:08.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "osip60",
+   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+   "published": "2026-12-18T14:48:16.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "1la066y",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-12-18T14:43:56.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1lb56jt",
+   "title": "Bitget secures Dubai license for spot and margin crypto trading",
+   "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
+   "published": "2026-12-18T14:35:31.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "ezsa66",
+   "title": "If the consumer is struggling, someone forgot to tell Carnival Cruise",
+   "link": "https://investinglive.com/stocks/if-the-consumer-is-struggling-someone-forgot-to-tell-carnival-cruise/",
+   "summary": "There are some encouraging signs for the American consumer in today's earnings report from Carnival Corporation. The cruise operator reported fourth-quarter adjusted earnings of $0.24 per share, beating its September…",
+   "published": "2026-12-18T14:29:08.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1y0momc",
+   "title": "Bitcoin technicals: Sellers remain in control, with the $40,000 and $50,000 areas defining the broader range",
+   "link": "https://investinglive.com/cryptocurrency/bitcoin-technicals-sellers-remain-in-control-with-the-40-000-and-50-000-areas-defining-the-broader-range/",
+   "summary": "The daily chart: The broader guardrails are defined The price of Bitcoin remains within a broader range but has kept a bearish bias in trading this week. Taking a look at the daily chart, there are two swing areas of…",
+   "published": "2026-12-18T14:14:59.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "uz69xh",
+   "title": "All 11 stock market sectors rallied. So why are seven of them still cooling off?",
+   "link": "https://investinglive.com/stocks/all-11-stock-market-sectors-rallied-so-why-are-seven-of-them-still-cooling-off/",
+   "summary": "Technology is heating up again, with semiconductor ETFs attracting billions of dollars. But the latest US stock market sector rotation reveals a surprisingly different picture for consumer stocks. Every major US stock…",
+   "published": "2026-12-18T14:14:51.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "9onc8b",
+   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+   "summary": "",
+   "published": "2026-12-18T14:00:00.000Z",
+   "source": "ECB",
+   "category": "economy"
+  },
+  {
+   "id": "1wn6hz4",
+   "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+   "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE.",
+   "published": "2026-12-18T13:51:47.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "ypo67q",
+   "title": "Williams says policy needs to be more restrictive as demand becomes the \"new thing\" for inflation",
+   "link": "https://investinglive.com/central-banks/williams-says-policy-needs-to-be-more-restrictive-as-demand-becomes-the-new-thing-for-inflation/",
+   "summary": "We are seeing more demand factors hitting inflation Fed will bring inflation back to 2% but demand is creating more price pressure now Expects easing energy and tariff factors will help cool inflation The 'new thing'…",
+   "published": "2026-12-18T13:48:27.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1ayag90",
+   "title": "Canada October retail sales -1.0% vs -1.5% expected",
+   "link": "https://investinglive.com/news/canada-october-retail-sales-1-0-vs-1-5-expected/",
+   "summary": "Prior was +0.8% Ex-autos -0.4% vs -0.9% expected Prior ex-autos was +1.0% November advance retail sales -0.2% Yesterday, RBC cardholder data showed an acceleration in core Canadian consumer spending in November but I…",
+   "published": "2026-12-18T13:30:11.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "15austw",
+   "title": "Morning Kickstart: BOJ hikes rates, the USD is mixed and stocks mixed too",
+   "link": "https://investinglive.com/technical-analysis/morning-kickstart-boj-hikes-rates-the-usd-is-mixed-and-stocks-mixed-too/",
+   "summary": "The central bank decisions are behind us for the week, with the Bank of Japan rounding out the meetings overnight by raising rates by 25 basis points to 1.50% in a 7-2 vote. Despite the hike, the yen moved lower during…",
+   "published": "2026-12-18T13:22:03.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "ulj567",
+   "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+   "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+   "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+   "published": "2026-12-18T12:20:42.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "der2i1",
+   "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+   "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
+   "published": "2026-12-18T12:00:07.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
    "id": "f1p0vh",
    "title": "OKX credits regulated derivatives for its European volume surge",
    "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -21,26 +219,17 @@
    "category": "crypto"
   },
   {
-   "id": "ttxesh",
-   "title": "ECB policymakers keep another rate hike on the table as inflation concerns persist, but data will have the final say",
-   "link": "https://investinglive.com/news/ecb-policymakers-keep-another-rate-hike-on-the-table-as-inflation-concerns-persist-but-data-will-have-the-final-say/",
-   "summary": "As it's usually the case after an ECB rate decision, several ECB policymakers shared their thoughts on monetary policy this morning following yesterday’s 25 bps rate hike to 2.75%. The overall message remains…",
-   "published": "2026-12-18T10:55:10.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1i2kyu4",
-   "title": "Zcash upgrades its quantum defences, but macro headwinds persist. What's next?",
-   "link": "https://investinglive.com/cryptocurrency/zcash-upgrades-its-quantum-defences-but-macro-headwinds-persist-what-s-next/",
-   "summary": "Zcash recovered some of the losses recently as the rally in equities helped improve the risk sentiment. The macro backdrop remains largely unchanged, though. In fact, the rebound in equities has contributed to a more…",
-   "published": "2026-12-18T10:39:50.000Z",
-   "source": "investingLive",
-   "category": "forex"
+   "id": "1ioey4g",
+   "title": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
+   "link": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
+   "summary": "The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the US Ever since the midterm elections, Lina Khan has been fielding calls from…",
+   "published": "2026-12-18T11:00:05.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
   },
   {
    "id": "k1lf29",
-   "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+   "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
    "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
    "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
    "published": "2026-12-18T10:28:56.000Z",
@@ -75,15 +264,6 @@
    "category": "economy"
   },
   {
-   "id": "1gnfst5",
-   "title": "Gold remains stuck in a tight range as the very thing supporting prices also caps the upside",
-   "link": "https://investinglive.com/commodities/gold-remains-stuck-in-a-tight-range-as-the-very-thing-supporting-prices-also-caps-the-upside/",
-   "summary": "Gold has been consolidating in a tight range this week as the lack of major catalysts and the proximity to the Christmas period contributed to the rangebound price action. Not even a very weak US PMI report managed to…",
-   "published": "2026-12-18T08:58:32.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "1dvbr6b",
    "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
    "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
@@ -102,15 +282,6 @@
    "category": "economy"
   },
   {
-   "id": "1uvybwq",
-   "title": "What are the main events for today?",
-   "link": "https://investinglive.com/news/what-are-the-main-events-for-today-110/",
-   "summary": "EUROPEAN SESSION In the European session, the only highlight was the UK Retail Sales report. The data beat expectations by a big margin across the board. The increase was driven primarily by a 1.1% rise in non-food…",
-   "published": "2026-12-18T07:32:32.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "va6yga",
    "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
    "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -120,69 +291,6 @@
    "category": "crypto"
   },
   {
-   "id": "1fa3di7",
-   "title": "UK retail sales surprise to the upside in November but Black Friday flatters the figures",
-   "link": "https://investinglive.com/news/uk-retail-sales-surprise-to-the-upside-in-november-but-black-friday-flatters-the-figures/",
-   "summary": "UK November retail sales +0.3% vs -0.2% m/m expected Prior +0.7%; revised to +0.6% UK November retail sales +2.7% vs +2.4% y/y expected Prior +2.3%; revised to +1.9% UK November retail sales (ex autos, fuel) +0.1% vs…",
-   "published": "2026-12-18T07:02:46.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "ahuzfl",
-   "title": "Germany consumer sentiment worsens as Christmas spending fails to deliver",
-   "link": "https://investinglive.com/news/germany-consumer-sentiment-worsens-as-christmas-spending-fails-to-deliver/",
-   "summary": "Germany January GfK consumer sentiment -31.2 vs -29.6 expected Prior -30.2; revised to -30.1 The trouble continues for the German economy as households are keeping their wallets shut, even during what is supposed to be…",
-   "published": "2026-12-18T07:02:43.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "ffuo67",
-   "title": "BOJ governor Ueda sticks to the familiar script as focus turns to upcoming wage talks",
-   "link": "https://investinglive.com/central-banks/boj-governor-ueda-sticks-to-the-familiar-script-as-focus-turns-to-upcoming-wage-talks/",
-   "summary": "Japanese economy is recovering moderately Financial conditions remain accommodative and should stay that way even after today's rate hike BOJ will continue to raise the policy rate in response to economic activity,…",
-   "published": "2026-12-18T06:58:17.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "71ss92",
-   "title": "FX option expiries for 18 December 10am New York cut",
-   "link": "https://investinglive.com/orders/fx-option-expiries-for-18-december-10am-new-york-cut/",
-   "summary": "There are quite a number of key expiry levels to take note of on the day, as highlighted in bold below. The first ones are for EUR/USD and they are layered mostly from 1.0725 through to 1.0765 (totalling €11.9…",
-   "published": "2026-12-18T06:22:34.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "3x4t38",
-   "title": "Here's why the BOJ might not have the luxury of patience on rate hikes next year",
-   "link": "https://investinglive.com/central-banks/here-s-why-the-boj-might-not-have-the-luxury-of-patience-on-rate-hikes-next-year/",
-   "summary": "While the headlines from the BOJ policy decision today might focus on the fact that interest rates are back to its highest level since 1995, I reckon there's a warning from the vote split that is worth noting as we…",
-   "published": "2026-12-18T06:02:19.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1la066y",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-18T06:00:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1uai4lj",
-   "title": "BOJ takes interest rates back to 1995 but where does that leave the yen?",
-   "link": "https://investinglive.com/central-banks/boj-takes-interest-rates-back-to-1995-but-where-does-that-leave-the-yen/",
-   "summary": "Do you get déjà vu when.. Well, we've seen this movie play out before, haven't we not? The BOJ delivered another 25 bps rate hike today, bringing its key policy rate to 1.50% in what was largely a repeat of its…",
-   "published": "2026-12-18T05:30:32.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "yd5jyl",
    "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
    "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -190,24 +298,6 @@
    "published": "2026-12-18T04:43:46.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
-  },
-  {
-   "id": "fh8kz3",
-   "title": "investingLive Asia-pacific market news wrap: Japan raises rates to a 31-year high",
-   "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/",
-   "summary": "Why is the yen still weak when Japan keeps raising interest rates? Bank of Japan signals more rate hikes after 7-2 vote: how soon is the next one? Alt headlines: Japan plans higher company taxes by 2031 to help pay for…",
-   "published": "2026-12-18T04:18:22.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "7gqqai",
-   "title": "Goldman sees Brent averaging $7 above US oil in 2027 as shipping costs stay high",
-   "link": "https://investinglive.com/commodities/goldman-sees-brent-averaging-7-above-us-oil-in-2027-as-shipping-costs-stay-high/",
-   "summary": "Goldman's view matters most for anyone trading the gap between the two oil benchmarks, because it implies the 2027 futures price is too narrow. A wider gap does not have to mean dearer Brent: it can also come from US…",
-   "published": "2026-12-18T03:55:09.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "1bwoft4",
@@ -228,20 +318,20 @@
    "category": "crypto"
   },
   {
+   "id": "jsg14q",
+   "title": "California passes historic ban on some artificial stone products amid lung disease crisis",
+   "link": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
+   "summary": "State grappling with dramatic increase in cases of silicosis among mostly Latino workers installing countertops California occupational health officials have approved a first-in-the-nation ban on the fabrication of…",
+   "published": "2026-12-18T01:28:32.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
    "id": "16eqvia",
    "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
    "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
    "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
    "published": "2026-12-18T00:42:47.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "1f4vgmo",
-   "title": "We have never seen this many cyber-attacks. This is why they're happening",
-   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-   "published": "2026-12-18T00:32:48.000Z",
    "source": "BBC Business",
    "category": "economy"
   },
@@ -282,6 +372,15 @@
    "category": "economy"
   },
   {
+   "id": "1w7q6qt",
+   "title": "New York City passes law to regulate Amazon deliveries in win for Mamdani",
+   "link": "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
+   "summary": "Legislation limits current practice of hiring outside delivery companies, providing stronger worker protections The New York City council approved legislation on Thursday aimed at overhauling Amazon’s delivery…",
+   "published": "2026-12-17T23:08:01.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
    "id": "dc6ntt",
    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
    "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -300,15 +399,6 @@
    "category": "crypto"
   },
   {
-   "id": "jw9rs9",
-   "title": "Japan’s megabanks near stablecoin trading approval: Report",
-   "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
-   "published": "2026-12-17T20:55:43.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "11b7i8s",
    "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the…",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
@@ -316,15 +406,6 @@
    "published": "2026-12-17T20:30:00.000Z",
    "source": "Federal Reserve",
    "category": "economy"
-  },
-  {
-   "id": "ukfe06",
-   "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-   "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
-   "published": "2026-12-17T20:05:06.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "16tbssu",
@@ -343,15 +424,6 @@
    "published": "2026-12-17T19:15:50.000Z",
    "source": "The Guardian Business",
    "category": "economy"
-  },
-  {
-   "id": "i4z68g",
-   "title": "Russia, Brazil move to close gaps in crypto regulation",
-   "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.",
-   "published": "2026-12-17T18:45:33.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "h6e5jr",
@@ -406,15 +478,6 @@
    "published": "2026-12-17T14:30:01.000Z",
    "source": "CNBC Finance",
    "category": "markets"
-  },
-  {
-   "id": "1e8mjp2",
-   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-   "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-   "published": "2026-12-17T14:04:59.000Z",
-   "source": "BBC Business",
-   "category": "economy"
   },
   {
    "id": "q7n04x",
@@ -552,15 +615,6 @@
    "category": "economy"
   },
   {
-   "id": "n8050z",
-   "title": "Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn",
-   "link": "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
-   "summary": "Lemme, which the reality TV star co-founded in 2022, is bought by German rival The Quality Group Business live – latest updates The reality TV star Kourtney Kardashian Barker has sold her Lemme vitamin and supplement…",
-   "published": "2026-12-16T12:25:49.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
    "id": "1e67ui2",
    "title": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
    "link": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
@@ -606,42 +660,6 @@
    "category": "markets"
   },
   {
-   "id": "15nfpat",
-   "title": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
-   "link": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-   "summary": "Strategy from new CEO Meg O’Neill seeks ‘almost double’ returns of existing investment to drive debt reduction plan BP has pushed back its forecast for the global decline in oil and gas demand to 2035 as it set out…",
-   "published": "2026-12-15T19:02:17.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "1m1hrwh",
-   "title": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
-   "link": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
-   "summary": "The president will be interviewed for seven hours ‘on the record’ over a two-day period next month After months of legal wrangling, attorney correspondence and court hearings, representatives for Donald Trump finally…",
-   "published": "2026-12-15T17:36:26.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "1v5zlnk",
-   "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-   "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-   "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
-   "published": "2026-12-15T03:30:00.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
-  },
-  {
-   "id": "1he5u9u",
-   "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
-   "link": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
-   "summary": "It comes after the Commodity Futures Trading Commission finalized a rule related to prediction markets earlier this month.",
-   "published": "2026-12-15T00:06:26.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
-  },
-  {
    "id": "18huj4z",
    "title": "ECB selects design for new euro banknotes",
    "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
@@ -660,15 +678,6 @@
    "category": "economy"
   },
   {
-   "id": "goihc9",
-   "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-   "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-   "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
-   "published": "2026-12-14T14:35:08.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
-  },
-  {
    "id": "1cqcn1f",
    "title": "Kristen Welker on prepping for Meet the Press, exhilarating interviews – and grilling Trump",
    "link": "https://www.theguardian.com/media/2026/dec/14/kristen-welker-meet-the-press-interview",
@@ -684,15 +693,6 @@
    "summary": "As food companies find new ways to cut costs, US bakers are finding that ingredient changes and shrinking packaging is wreaking havoc on beloved family recipes Bernie remembers when her favorite recipe for a chocolate…",
    "published": "2026-12-12T12:00:33.000Z",
    "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "xffaeh",
-   "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-   "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-   "published": "2026-12-11T16:00:00.000Z",
-   "source": "Federal Reserve",
    "category": "economy"
   }
  ]
