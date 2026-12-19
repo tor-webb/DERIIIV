@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:25:40.737Z",
+ "updated": "2026-12-19T15:59:32.802Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,15 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "oy1ksc",
+   "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+   "link": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+   "summary": "Predictions and forecasts are made by humans and companies looking to get a few clicks or advance their agendas A few weeks ago, a retired professor in Philadelphia was ticketed for interfering with a delivery robot on…",
+   "published": "2026-12-19T12:00:38.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
   {
    "id": "rk50cg",
    "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
@@ -683,15 +692,6 @@
    "link": "https://www.theguardian.com/media/2026/dec/14/kristen-welker-meet-the-press-interview",
    "summary": "‘Common Ground’ series, pairing Democrats and Republicans, has become important franchise for NBC After more than three years as moderator of television’s longest-running show, NBC’s Meet the Press, Kristen Welker has…",
    "published": "2026-12-14T11:00:21.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "tf118h",
-   "title": "What’s ruining grandma’s recipes? It’s probably Wall Street",
-   "link": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
-   "summary": "As food companies find new ways to cut costs, US bakers are finding that ingredient changes and shrinking packaging is wreaking havoc on beloved family recipes Bernie remembers when her favorite recipe for a chocolate…",
-   "published": "2026-12-12T12:00:33.000Z",
    "source": "The Guardian Business",
    "category": "economy"
   }
