@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:15:57.733Z",
+ "updated": "2026-12-19T00:47:33.679Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,78 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "rk50cg",
+   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+   "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+   "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+   "published": "2026-12-18T23:35:23.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "1p4wofz",
+   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+   "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+   "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+   "published": "2026-12-18T22:43:03.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "py3g1g",
+   "title": "Binance restricts KuCoin transactions following EU sanctions",
+   "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
+   "published": "2026-12-18T22:05:48.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "bgxsvj",
+   "title": "investingLive Americas market news wrap: Stocks continue the comeback, USD climbs",
+   "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-stocks-continue-the-comeback-usd-climbs/",
+   "summary": "Canada October retail sales -1.0% vs -1.5% expected Williams says policy needs to be more restrictive as demand becomes the \"new thing\" for inflation US UMich final December consumer sentiment 56.4 vs 55.7 expected If…",
+   "published": "2026-12-18T22:03:53.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1la066y",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-12-18T21:58:56.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1svsjr",
+   "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+   "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
+   "published": "2026-12-18T21:31:21.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "pqsn2e",
+   "title": "US stocks extend the rally. Nasdaq leads the way as buying broadens",
+   "link": "https://investinglive.com/stocks/us-stocks-extend-the-rally-nasdaq-leads-the-way-as-buying-broadens/",
+   "summary": "The major US stock indices are closing higher for the third consecutive day, extending the outsized gains from Thursday's trade, when both the Nasdaq Composite and Nasdaq 100 rose by more than 4%. The gains today were…",
+   "published": "2026-12-18T21:20:31.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1n56fhw",
+   "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+   "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
+   "published": "2026-12-18T21:09:22.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
   {
    "id": "dgp8qa",
    "title": "French Parliament passes 2027 budget without stablecoin swap tax",
@@ -93,15 +165,6 @@
    "category": "markets"
   },
   {
-   "id": "1p4wofz",
-   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-   "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-   "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-   "published": "2026-12-18T17:09:50.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
-  },
-  {
    "id": "1f3w0mj",
    "title": "European stocks close higher as US stocks extend their rebound into the weekend",
    "link": "https://investinglive.com/stocks/european-stocks-close-higher-as-us-stocks-extend-their-rebound-into-the-weekend/",
@@ -165,15 +228,6 @@
    "category": "forex"
   },
   {
-   "id": "1la066y",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-18T14:43:56.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "1lb56jt",
    "title": "Bitget secures Dubai license for spot and margin crypto trading",
    "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -181,24 +235,6 @@
    "published": "2026-12-18T14:35:31.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
-  },
-  {
-   "id": "ezsa66",
-   "title": "If the consumer is struggling, someone forgot to tell Carnival Cruise",
-   "link": "https://investinglive.com/stocks/if-the-consumer-is-struggling-someone-forgot-to-tell-carnival-cruise/",
-   "summary": "There are some encouraging signs for the American consumer in today's earnings report from Carnival Corporation. The cruise operator reported fourth-quarter adjusted earnings of $0.24 per share, beating its September…",
-   "published": "2026-12-18T14:29:08.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1y0momc",
-   "title": "Bitcoin technicals: Sellers remain in control, with the $40,000 and $50,000 areas defining the broader range",
-   "link": "https://investinglive.com/cryptocurrency/bitcoin-technicals-sellers-remain-in-control-with-the-40-000-and-50-000-areas-defining-the-broader-range/",
-   "summary": "The daily chart: The broader guardrails are defined The price of Bitcoin remains within a broader range but has kept a bearish bias in trading this week. Taking a look at the daily chart, there are two swing areas of…",
-   "published": "2026-12-18T14:14:59.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "9onc8b",
@@ -309,24 +345,6 @@
    "category": "economy"
   },
   {
-   "id": "va6yga",
-   "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-   "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
-   "published": "2026-12-18T07:24:15.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "yd5jyl",
-   "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-   "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
-   "published": "2026-12-18T04:43:46.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "1bwoft4",
    "title": "Crypto thefts soar past $9bn to new high, researchers say",
    "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
@@ -334,15 +352,6 @@
    "published": "2026-12-18T02:13:28.000Z",
    "source": "BBC Business",
    "category": "economy"
-  },
-  {
-   "id": "g022ef",
-   "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-   "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
-   "published": "2026-12-18T01:45:14.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "jsg14q",
@@ -640,15 +649,6 @@
    "published": "2026-12-16T10:00:00.000Z",
    "source": "Bank of England",
    "category": "economy"
-  },
-  {
-   "id": "1me3jyo",
-   "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-   "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
-   "published": "2026-12-15T20:34:26.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
   },
   {
    "id": "jp5ilc",
