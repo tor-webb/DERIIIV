@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:32:45.239Z",
+ "updated": "2026-12-20T14:01:38.329Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,78 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "1la066y",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-12-20T12:15:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1pxq64a",
+   "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+   "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.",
+   "published": "2026-12-20T11:53:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "tk8yv6",
+   "title": "Iran bans sale of GTA 6 over violence and nudity",
+   "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+   "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+   "published": "2026-12-20T09:37:08.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "nv7mgn",
+   "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+   "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
+   "published": "2026-12-20T09:05:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "acp34q",
+   "title": "How Prediction Market Prop Trading Works and What to Watch For",
+   "link": "https://investinglive.com/education/how-prediction-market-prop-trading-works-and-what-to-watch-for/",
+   "summary": "Prop trading in prediction markets A Fed rate cut trade could earn you $250 weeks before the decision. Hold out for the full payout and a temporary drop in the odds could cost you your prop account. Prediction market…",
+   "published": "2026-12-20T08:09:00.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1rmpgvv",
+   "title": "This trader passed a prop firm challenge and lost the funded account within two weeks. What went wrong?",
+   "link": "https://investinglive.com/education/this-trader-passed-a-prop-firm-challenge-and-lost-the-funded-account-within-two-weeks-what-went-wrong/",
+   "summary": "Getting funded can change the way you trade. And sometimes, the fear of losing your funded account can become one of the biggest obstacles to keeping it. Imagine spending weeks trying to pass a prop trading challenge.…",
+   "published": "2026-12-20T07:45:45.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "17o6yh8",
+   "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+   "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
+   "published": "2026-12-20T07:43:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1vffc77",
+   "title": "I asked an AI bot to make my phone calls. Here's what happened",
+   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+   "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+   "published": "2026-12-20T00:40:33.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
   {
    "id": "oy1ksc",
    "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
@@ -55,15 +127,6 @@
    "published": "2026-12-18T22:03:53.000Z",
    "source": "investingLive",
    "category": "forex"
-  },
-  {
-   "id": "1la066y",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-18T21:58:56.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "1svsjr",
@@ -219,24 +282,6 @@
    "category": "forex"
   },
   {
-   "id": "2ufxun",
-   "title": "Gold Technicals: The technical bias is lower for gold, but ups and downs still dominate",
-   "link": "https://investinglive.com/commodities/gold-technicals-the-technical-bias-is-lower-for-gold-but-ups-and-downs-still-dominate/",
-   "summary": "The price of gold has been trading in an up-and-down fashion this week, but with a distinct bearish tilt. The high for the week was reached on Monday at $3,747.68, while the low was reached on Wednesday at $3,613.41.…",
-   "published": "2026-12-18T15:00:26.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "nqf0bl",
-   "title": "US UMich final December consumer sentiment 56.4 vs 55.7 expected",
-   "link": "https://investinglive.com/news/us-umich-final-december-consumer-sentiment-vs-55-7-expected/",
-   "summary": "Prelim was 55.7 Final November was 51.5 Current conditions 52.9 vs 51.4 expected Expectations 58.7 vs 58.2 expected 1-year inflation 3.5% vs 3.5% prelim 5-year inflation 3.2% vs 3.2% prelim The reading jumped in…",
-   "published": "2026-12-18T15:00:08.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "1lb56jt",
    "title": "Bitget secures Dubai license for spot and margin crypto trading",
    "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -273,24 +318,6 @@
    "category": "economy"
   },
   {
-   "id": "der2i1",
-   "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-   "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
-   "published": "2026-12-18T12:00:07.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "f1p0vh",
-   "title": "OKX credits regulated derivatives for its European volume surge",
-   "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.",
-   "published": "2026-12-18T11:03:17.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "1ioey4g",
    "title": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
    "link": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
@@ -316,15 +343,6 @@
    "published": "2026-12-18T10:00:00.000Z",
    "source": "Bank of England",
    "category": "economy"
-  },
-  {
-   "id": "tqghjq",
-   "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
-   "published": "2026-12-18T09:54:19.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "3zvxc0",
@@ -399,15 +417,6 @@
    "category": "economy"
   },
   {
-   "id": "146bnln",
-   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-   "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-   "published": "2026-12-17T23:22:33.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "1w7q6qt",
    "title": "New York City passes law to regulate Amazon deliveries in win for Mamdani",
    "link": "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
@@ -468,15 +477,6 @@
    "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
    "published": "2026-12-17T16:00:00.000Z",
    "source": "Federal Reserve",
-   "category": "economy"
-  },
-  {
-   "id": "1xh7664",
-   "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-   "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
-   "published": "2026-12-17T15:34:08.000Z",
-   "source": "BBC Business",
    "category": "economy"
   },
   {
