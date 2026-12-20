@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:01:38.329Z",
+ "updated": "2026-12-20T18:41:49.271Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,42 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "19svcls",
+   "title": "Your $50,000 funded trading account may be smaller than you think",
+   "link": "https://investinglive.com/education/your-50-000-funded-trading-account-may-be-smaller-than-you-think/",
+   "summary": "A $250 loss looks like 0.5% of the account. On three prop trading accounts showing the same balance, it could eat up 12.5%, 25% or half of the room left before a breach. How much are you risking on a $50,000 prop…",
+   "published": "2026-12-20T15:33:05.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1gqs7p2",
+   "title": "Can a profitable trader still fail a prop firm challenge? Try these eight trades",
+   "link": "https://investinglive.com/education/can-a-profitable-trader-still-fail-a-prop-firm-challenge-try-these-eight-trades/",
+   "summary": "Yes, a profitable trader can fail a prop firm challenge. A monthly trading statement tells you how much you made. A prop firm can close your account the moment your equity hits a loss limit, even if the trades you take…",
+   "published": "2026-12-20T15:22:32.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1smb1ms",
+   "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+   "link": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+   "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop…",
+   "published": "2026-12-20T14:00:07.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
+   "id": "cmnz6l",
+   "title": "How the fight against financial crime is helping criminals",
+   "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
+   "published": "2026-12-20T14:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
   {
    "id": "1la066y",
    "title": "Here’s what happened in crypto today",
@@ -264,24 +300,6 @@
    "category": "forex"
   },
   {
-   "id": "1n10kfr",
-   "title": "Prop trading challenge: My accounts made $437.58 today. Why would another $20 be better earned on Monday?",
-   "link": "https://investinglive.com/education/prop-trading-challenge-my-accounts-made-437-58-today-why-would-another-20-be-better-earned-on-monday/",
-   "summary": "My two $5,000 accounts gained a combined $437.58 on Friday. On one of them, another $20 today would leave me short of passing Phase 1. The same $20 on Monday could get me through. Suppose I offered you a choice. You…",
-   "published": "2026-12-18T15:53:32.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1bpl38x",
-   "title": "Prop trading challenge Day 5: I made 198 trades, lost $6.23 and learned an expensive lesson about when to stop",
-   "link": "https://investinglive.com/education/prop-trading-challenge-day-5-i-made-198-trades-lost-6-23-and-learned-an-expensive-lesson-about-when-to-stop/",
-   "summary": "There is something slightly ridiculous about spending hours trading the financial markets, executing 198 trade tickets across two accounts and finishing the day with a combined loss of $6.23. Especially when doing…",
-   "published": "2026-12-18T15:32:05.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "1lb56jt",
    "title": "Bitget secures Dubai license for spot and margin crypto trading",
    "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -298,15 +316,6 @@
    "published": "2026-12-18T14:00:00.000Z",
    "source": "ECB",
    "category": "economy"
-  },
-  {
-   "id": "1wn6hz4",
-   "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-   "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE.",
-   "published": "2026-12-18T13:51:47.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "ulj567",
@@ -611,15 +620,6 @@
    "link": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
    "summary": "Ex-Fox News host is a defendant in ongoing lawsuit against network over its coverage of the 2020 presidential election Smartmatic, which sued Fox Corporation in early 2021 over Fox News Channel’s coverage of the voting…",
    "published": "2026-12-16T20:59:39.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "1wwwmf0",
-   "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
-   "link": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
-   "summary": "Investigators said the allegedly swiped trucks were loaded with merchandise and parked in truck yards Authorities in California have recovered an estimated $200m worth of stolen Nvidia computing chips after responding…",
-   "published": "2026-12-16T18:58:28.000Z",
    "source": "The Guardian Business",
    "category": "economy"
   },
