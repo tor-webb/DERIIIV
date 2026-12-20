@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:41:49.271Z",
+ "updated": "2026-12-20T22:06:01.484Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,51 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "12q1iw9",
+   "title": "SpaceX retries Starship double catch Monday after ground leak, result lands at US close",
+   "link": "https://investinglive.com/stocks/spacex-retries-starship-double-catch-monday-after-ground-leak-result-lands-at-us-close/",
+   "summary": "The delay matters for SpaceX shareholders mostly because of timing. The launch window opens at the US cash close, so any reaction will play out after hours and in Tuesday's session. A clean double catch would support…",
+   "published": "2026-12-20T21:54:58.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "18c6hy",
+   "title": "China signals bigger fiscal push for 2027 and gives a nod to a gradually stronger yuan",
+   "link": "https://investinglive.com/news/china-signals-bigger-fiscal-push-for-2027-and-gives-a-nod-to-a-gradually-stronger-yuan/",
+   "summary": "Explicit official comfort with a gradually stronger yuan is the headline that matters most for FX, and it may encourage yuan bulls in the offshore market. It also supports currencies that trade as China proxies,…",
+   "published": "2026-12-20T21:39:24.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "2sfq36",
+   "title": "US Senate clears China chip curbs package, House faces two-thirds vote Monday",
+   "link": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/",
+   "summary": "The package adds headline risk for Nvidia and the wider US chip sector, whose China business is already under scrutiny. It is also a risk for chipmaking equipment suppliers facing tighter limits on overseas sales.…",
+   "published": "2026-12-20T21:28:00.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1rgforz",
+   "title": "Monday open indicative forex prices 21 December 2026 - what matter for prop traders",
+   "link": "https://investinglive.com/education/monday-open-indicative-forex-prices-21-december-2026-what-matter-for-prop-traders/",
+   "summary": "Every week this post starts with the same line, and it goes right at the top: As is usual for a Monday morning, market liquidity is very thin until it improves as more Asian centres come online ... prices are liable to…",
+   "published": "2026-12-20T21:06:44.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "gluto6",
+   "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+   "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
+   "published": "2026-12-20T19:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
   {
    "id": "19svcls",
    "title": "Your $50,000 funded trading account may be smaller than you think",
@@ -237,24 +282,6 @@
    "category": "forex"
   },
   {
-   "id": "18rkkl5",
-   "title": "US stocks extend the rally as the S&P 500 climbs another 1.3%",
-   "link": "https://investinglive.com/stocks/us-stocks-extend-the-rally-as-the-s-p-500-climbs-another-1-3/",
-   "summary": "Yesterday I wrote that the first test of the rebound in equities would come with Micron earnings after the bell. Well, Micron is down 7% today and the Nasdaq is up another 1.4%. I think that tells you quite a bit about…",
-   "published": "2026-12-18T18:40:36.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "xdctme",
-   "title": "NZDUSD and AUDUSD are trying to rebound off the lows, but there is still work to do",
-   "link": "https://investinglive.com/technical-analysis/nzdusd-and-audusd-are-trying-to-rebound-off-the-lows-but-there-is-still-work-to-do/",
-   "summary": "The NZDUSD and AUDUSD have both been under pressure in 2026, with the declines from their respective highs for the year being even more pronounced. The NZDUSD ended 2025 near 0.5753 and is currently trading near…",
-   "published": "2026-12-18T18:05:39.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "d2qls2",
    "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -273,15 +300,6 @@
    "category": "markets"
   },
   {
-   "id": "1f3w0mj",
-   "title": "European stocks close higher as US stocks extend their rebound into the weekend",
-   "link": "https://investinglive.com/stocks/european-stocks-close-higher-as-us-stocks-extend-their-rebound-into-the-weekend/",
-   "summary": "As London and European traders head for the exits for the trading week, the major European stock indices are closing higher across the board. Germany's DAX led the way with a gain of 1.21%, followed by Italy's FTSE…",
-   "published": "2026-12-18T16:56:17.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "1f4vgmo",
    "title": "We have never seen this many cyber-attacks. This is why they're happening",
    "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
@@ -289,24 +307,6 @@
    "published": "2026-12-18T16:25:48.000Z",
    "source": "BBC Business",
    "category": "economy"
-  },
-  {
-   "id": "2mzj2b",
-   "title": "US stock indices extend gains. What has the rally done for the technical bias?",
-   "link": "https://investinglive.com/stocks/us-stock-indices-extend-gains-what-has-the-rally-done-for-the-technical-bias/",
-   "summary": "The broader US stock indices are extending yesterday's oversized gains, which saw both the Nasdaq Composite and Nasdaq 100 indices rise by more than 4%. Today's gains are more modest, but a positive week appears to be…",
-   "published": "2026-12-18T15:55:21.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1lb56jt",
-   "title": "Bitget secures Dubai license for spot and margin crypto trading",
-   "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
-   "published": "2026-12-18T14:35:31.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "9onc8b",
