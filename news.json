@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:26:43.929Z",
+ "updated": "2026-12-21T07:39:31.919Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -12,112 +12,166 @@
  },
  "items": [
   {
-   "id": "pm8618",
-   "title": "Anthropic joins Nasdaq-100 after doubling in 4 weeks, now above the median target",
-   "link": "https://investinglive.com/stocks/anthropic-joins-nasdaq-100-after-doubling-in-4-weeks-now-above-the-median-target/",
-   "summary": "Anthropic's entry adds a large new weight to the Nasdaq-100, so index-tracking funds have had to buy billions of dollars of its shares, partly funded by trimming other members. With the forced buying now done, the…",
-   "published": "2026-12-21T00:58:00.000Z",
+   "id": "wv5tcd",
+   "title": "Gold futures could fall another $37 and Santa's worried. Why prop traders should worry about the first $3",
+   "link": "https://investinglive.com/commodities/gold-futures-could-fall-another-37-and-santa-s-worried-why-prop-traders-should-worry-about-the-first-3/",
+   "summary": "Gold futures fall $46 from the overnight high. What would bring $3,638 into play? Gold buyers briefly reclaimed VWAP but lost ground over the next 90 minutes. For prop traders, the biggest risk may be selling too close…",
+   "published": "2026-12-21T06:57:10.000Z",
    "source": "investingLive",
    "category": "forex"
   },
   {
-   "id": "is7w7z",
-   "title": "Australian credit growth hits 8% despite five RBA hikes, as business lending surges",
-   "link": "https://investinglive.com/news/australian-credit-growth-hits-8-despite-five-rba-hikes-as-business-lending-surges/",
-   "summary": "Credit growing at its fastest pace in over a year gives the RBA little reason to signal early cuts, supporting the Australian dollar at the margin and keeping short-dated Australian bond yields firm. Markets leaning…",
-   "published": "2026-12-21T00:41:59.000Z",
+   "id": "10j0ksl",
+   "title": "Gold chart of the day: Buyers struggle to find their Christmas cheer",
+   "link": "https://investinglive.com/commodities/gold-chart-of-the-day-buyers-struggle-to-find-their-christmas-cheer/",
+   "summary": "But the very next day, you gave it away. Well, gold buyers can probably relate to that feeling this month. The precious metal enjoyed a fairly decent start to December, with buyers picking up the pieces after a rebound…",
+   "published": "2026-12-21T06:35:05.000Z",
    "source": "investingLive",
    "category": "forex"
   },
   {
-   "id": "185obb0",
-   "title": "PBOC is expected to set the USD/CNY reference rate at 6.7104 – Reuters estimate",
-   "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7104-reuters-estimate/",
-   "summary": "Earlier: China's stock backstop may get bigger and more open, a state-linked paper hints -- The People’s Bank of China is due to set the daily USD/CNY reference rate at around 0115 GMT (2115 US Eastern time), a fixing…",
-   "published": "2026-12-21T00:19:42.000Z",
+   "id": "1la066y",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-12-21T06:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1o004dc",
+   "title": "FX option expiries for 21 December 10am New York cut",
+   "link": "https://investinglive.com/orders/fx-option-expiries-for-21-december-10am-new-york-cut/",
+   "summary": "There is just arguably one key expiry level to take note of on the day, as highlighted in bold below. That being for EUR/GBP at the 0.8375 level (€1.2 billion), with the strike keeping within 15 pips of the spot price.…",
+   "published": "2026-12-21T05:59:46.000Z",
    "source": "investingLive",
    "category": "forex"
   },
   {
-   "id": "1w48i9v",
-   "title": "China's stock backstop may get bigger and more open, a state-linked paper hints",
-   "link": "https://investinglive.com/stock-market-update/china-s-stock-backstop-may-get-bigger-and-more-open-a-state-linked-paper-hints/",
-   "summary": "If the ideas become policy, a formal funding guarantee would make the national team a more credible floor under Chinese large caps. That could lower downside volatility in the CSI 300 and the big ETFs the team trades.…",
-   "published": "2026-12-20T23:58:27.000Z",
+   "id": "105v35e",
+   "title": "It's Christmas week in markets but will Santa show up on Wall Street?",
+   "link": "https://investinglive.com/education/it-s-christmas-week-in-markets-but-will-santa-show-up-on-wall-street/",
+   "summary": "It's beginning to look a lot like Christmas. And for broader markets in general, that means we're entering one of the quieter stretches of the trading calendar. With major markets either closing early or shutting down…",
+   "published": "2026-12-21T04:56:01.000Z",
    "source": "investingLive",
    "category": "forex"
   },
   {
-   "id": "l0dlik",
-   "title": "US envoys pitched Europe a Russian gas return and 30% cheaper prices, WSJ reports",
-   "link": "https://investinglive.com/commodities/us-envoys-pitched-europe-a-russian-gas-return-and-30-cheaper-prices-wsj-reports/",
-   "summary": "For European gas, the report adds a two-way risk. Any sign that a peace deal includes restarted Russian pipeline flows would weigh on prices, while Europe's firm resistance limits that risk for now. On oil products,…",
-   "published": "2026-12-20T23:33:50.000Z",
+   "id": "1au6hdq",
+   "title": "investingLive Asia-Pacific market news: Asian stocks rallied",
+   "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-rallied/",
+   "summary": "Gold, copper and power: 3 commodity calls from Goldman's desk as AI and the Fed collide RBA minutes preview: 5 things to watch as the debate turns from hikes to cuts RBA cuts as soon as May? PwC's Lomas drops hike call…",
+   "published": "2026-12-21T04:34:43.000Z",
    "source": "investingLive",
    "category": "forex"
   },
   {
-   "id": "1iqx8r2",
-   "title": "UBS says buy the gold dip before Fed tightening peaks in early 2027",
-   "link": "https://investinglive.com/commodities/ubs-says-buy-the-gold-dip-before-fed-tightening-peaks-in-early-2027/",
-   "summary": "The note gives dip-buyers a timetable: hold on until Fed tightening peaks in early 2027, when lower real yields could turn from a headwind into support. Until then, gold is likely to stay sensitive to US real yields…",
-   "published": "2026-12-20T23:02:24.000Z",
+   "id": "1w78tg1",
+   "title": "Citadel turns bullish on AI for the first time since summer as valuations halve",
+   "link": "https://investinglive.com/stocks/citadel-turns-bullish-on-ai-for-the-first-time-since-summer-as-valuations-halve/",
+   "summary": "A respected market maker dropping its caution adds weight to the argument that the AI sell-off has gone far enough, which could support AI infrastructure names, chipmakers and frontier AI developers into year-end. The…",
+   "published": "2026-12-21T04:20:09.000Z",
    "source": "investingLive",
    "category": "forex"
   },
   {
-   "id": "15lxum5",
-   "title": "5 ways to invest in an aging America, and why BofA is wary of consumer staples",
-   "link": "https://investinglive.com/stocks/5-ways-to-invest-in-an-aging-america-and-why-bofa-is-wary-of-consumer-staples/",
-   "summary": "The note from Bank of America shifts the demographic debate from whether US stocks can keep rising to which parts of the market are likely to lead. The $1.6 trillion outflow estimate matters most for index-heavy…",
-   "published": "2026-12-20T22:45:14.000Z",
+   "id": "7coxes",
+   "title": "RBA minutes preview: 5 things to watch as the debate turns from hikes to cuts",
+   "link": "https://investinglive.com/central-banks/rba-minutes-preview-5-things-to-watch-as-the-debate-turns-from-hikes-to-cuts/",
+   "summary": "The minutes are the last major RBA communication of 2026, so the Australian dollar and short-dated Australian bond yields could move on tone. Any detail on conditions for a further hike would challenge growing bets on…",
+   "published": "2026-12-21T04:12:13.000Z",
    "source": "investingLive",
    "category": "forex"
   },
   {
-   "id": "1yvqpmh",
-   "title": "US PCE preview: core inflation near a peak or still climbing, as Fed hike path is tested",
-   "link": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/",
-   "summary": "The main event of the week is this data. The year-on-year core figure is where the risk sits, because forecasts are split. A 3.4% print would back the Fed's hiking path and could lift the dollar and front-end yields,…",
-   "published": "2026-12-20T22:11:05.000Z",
+   "id": "1g4i87l",
+   "title": "Gold, copper and power: 3 commodity calls from Goldman's desk as AI and the Fed collide",
+   "link": "https://investinglive.com/commodities/gold-copper-and-power-3-commodity-calls-from-goldman-s-desk-as-ai-and-the-fed-collide/",
+   "summary": "For gold, the near-term driver remains the Fed: each hawkish surprise raises the cost of holding bullion, while steady central bank buying limits the downside. Copper's link to AI-equity sentiment means tech volatility…",
+   "published": "2026-12-21T03:56:57.000Z",
    "source": "investingLive",
    "category": "forex"
   },
   {
-   "id": "12q1iw9",
-   "title": "SpaceX retries Starship double catch Monday after ground leak, result lands at US close",
-   "link": "https://investinglive.com/stocks/spacex-retries-starship-double-catch-monday-after-ground-leak-result-lands-at-us-close/",
-   "summary": "The delay matters for SpaceX shareholders mostly because of timing. The launch window opens at the US cash close, so any reaction will play out after hours and in Tuesday's session. A clean double catch would support…",
-   "published": "2026-12-20T21:54:58.000Z",
+   "id": "gzeszk",
+   "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+   "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
+   "published": "2026-12-21T03:52:03.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "13prxof",
+   "title": "UBS sees copper at $15,500 by end-2027 as grid and AI demand outpace supply",
+   "link": "https://investinglive.com/commodities/ubs-sees-copper-at-15-500-by-end-2027-as-grid-and-ai-demand-outpace-supply/",
+   "summary": "UBS's target sits well above current levels after copper's slide since October, which gives longer-term buyers a reference point and may encourage dip-buying. Near term, copper is likely to keep trading as an…",
+   "published": "2026-12-21T03:27:41.000Z",
    "source": "investingLive",
    "category": "forex"
   },
   {
-   "id": "18c6hy",
-   "title": "China signals bigger fiscal push for 2027 and gives a nod to a gradually stronger yuan",
-   "link": "https://investinglive.com/news/china-signals-bigger-fiscal-push-for-2027-and-gives-a-nod-to-a-gradually-stronger-yuan/",
-   "summary": "Explicit official comfort with a gradually stronger yuan is the headline that matters most for FX, and it may encourage yuan bulls in the offshore market. It also supports currencies that trade as China proxies,…",
-   "published": "2026-12-20T21:39:24.000Z",
+   "id": "1otiywf",
+   "title": "RBA cuts as soon as May? PwC's Lomas drops hike call for a long pause, then easing",
+   "link": "https://investinglive.com/central-banks/rba-cuts-as-soon-as-may-pwc-s-lomas-drops-hike-call-for-a-long-pause-then-easing/",
+   "summary": "Earlier-cut talk from a prominent economist adds to a gradual repricing of the RBA path away from further hikes, which is mildly negative for the Australian dollar and supportive of front-end Australian bonds. The bar…",
+   "published": "2026-12-21T02:58:22.000Z",
    "source": "investingLive",
    "category": "forex"
   },
   {
-   "id": "2sfq36",
-   "title": "US Senate clears China chip curbs package, House faces two-thirds vote Monday",
-   "link": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/",
-   "summary": "The package adds headline risk for Nvidia and the wider US chip sector, whose China business is already under scrutiny. It is also a risk for chipmaking equipment suppliers facing tighter limits on overseas sales.…",
-   "published": "2026-12-20T21:28:00.000Z",
+   "id": "11s28rz",
+   "title": "BOJ's quarterly hiking path to continue: Goldman sees 1.75% in March, 2% by June",
+   "link": "https://investinglive.com/central-banks/boj-s-quarterly-hiking-path-to-continue-goldman-sees-1-75-in-march-2-by-june/",
+   "summary": "A steady quarterly BOJ path gives the yen limited near-term support, because the Fed is also tightening and the rate gap stays wide. Ruling out January removes one potential yen catalyst, which leaves USD/JPY sensitive…",
+   "published": "2026-12-21T02:32:55.000Z",
    "source": "investingLive",
    "category": "forex"
   },
   {
-   "id": "1rgforz",
-   "title": "Monday open indicative forex prices 21 December 2026 - what matter for prop traders",
-   "link": "https://investinglive.com/education/monday-open-indicative-forex-prices-21-december-2026-what-matter-for-prop-traders/",
-   "summary": "Every week this post starts with the same line, and it goes right at the top: As is usual for a Monday morning, market liquidity is very thin until it improves as more Asian centres come online ... prices are liable to…",
-   "published": "2026-12-20T21:06:44.000Z",
+   "id": "lgs7fd",
+   "title": "Oil's $30 slide may have gone too far as Goldman sees risks skewed higher into 2027",
+   "link": "https://investinglive.com/commodities/oil-s-30-slide-may-have-gone-too-far-as-goldman-sees-risks-skewed-higher-into-2027/",
+   "summary": "With Brent around $88 and below Goldman's fair-value estimate, the bar for further downside looks higher. Any stall in Iran peace efforts could quickly rebuild the risk premium. Physical buyers returning on dips would…",
+   "published": "2026-12-21T02:08:01.000Z",
    "source": "investingLive",
    "category": "forex"
+  },
+  {
+   "id": "eu9kj7",
+   "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+   "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
+   "published": "2026-12-21T01:32:03.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1xr5ova",
+   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+   "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+   "published": "2026-12-21T00:43:14.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1x44ghu",
+   "title": "We're optimistic about the new Spanish government",
+   "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+   "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+   "published": "2026-12-21T00:27:51.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "xmuefe",
+   "title": "'Dunesday' helps smash US box office record with $465m weekend",
+   "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+   "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+   "published": "2026-12-20T20:05:13.000Z",
+   "source": "BBC Business",
+   "category": "economy"
   },
   {
    "id": "gluto6",
@@ -143,15 +197,6 @@
    "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
    "published": "2026-12-20T14:00:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1la066y",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-20T12:15:00.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
   },
@@ -264,15 +309,6 @@
    "category": "crypto"
   },
   {
-   "id": "n4fyma",
-   "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-   "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
-   "published": "2026-12-18T20:42:03.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "osip60",
    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
    "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
@@ -280,15 +316,6 @@
    "published": "2026-12-18T19:54:20.000Z",
    "source": "CNBC Finance",
    "category": "markets"
-  },
-  {
-   "id": "d2qls2",
-   "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-   "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
-   "published": "2026-12-18T17:40:44.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "wdxxv",
@@ -372,24 +399,6 @@
    "category": "economy"
   },
   {
-   "id": "aah5q2",
-   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-   "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-   "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-   "published": "2026-12-18T07:48:21.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "1bwoft4",
-   "title": "Crypto thefts soar past $9bn to new high, researchers say",
-   "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-   "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-   "published": "2026-12-18T02:13:28.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "jsg14q",
    "title": "California passes historic ban on some artificial stone products amid lung disease crisis",
    "link": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
@@ -459,15 +468,6 @@
    "summary": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a…",
    "published": "2026-12-17T19:15:50.000Z",
    "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "h6e5jr",
-   "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-   "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-   "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
-   "published": "2026-12-17T17:26:57.000Z",
-   "source": "BBC Business",
    "category": "economy"
   },
   {
