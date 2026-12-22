@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:28:31.104Z",
+ "updated": "2026-12-22T20:30:11.616Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -12,6 +12,150 @@
  },
  "items": [
   {
+   "id": "1vp8y4f",
+   "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+   "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
+   "published": "2026-12-22T19:45:13.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "hobii1",
+   "title": "Crude oil surges 2.9% to its highest level since December 3",
+   "link": "https://investinglive.com/commodities/crude-oil-surges-2-7-to-its-highest-level-since-december-3/",
+   "summary": "The price of WTI crude oil is up 2.9% on the day and is trading above and below the $84 level after reaching an intraday high of $85.08. That is the highest level since December 3. Technically, the buyers have been…",
+   "published": "2026-12-22T19:27:17.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1fbcdo6",
+   "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+   "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
+   "published": "2026-12-22T19:22:24.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "u9xo9g",
+   "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+   "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
+   "published": "2026-12-22T19:09:44.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "w9urcf",
+   "title": "The US is paying for the AI boom. Two emerging markets own the bust",
+   "link": "https://investinglive.com/stocks/the-us-is-paying-for-the-ai-boom-two-emerging-markets-own-the-bust/",
+   "summary": "Merrill says about 75% of US investment in the AI buildout goes to foreign goods US goods deficit with Taiwan is up 77% this year, with South Korea up 73% A slower buildout would hit EM exports; the US risk runs…",
+   "published": "2026-12-22T19:02:56.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "14i5lro",
+   "title": "The US treasury auctions of $13B of 20 year bonds at a high yield of 5.440%",
+   "link": "https://investinglive.com/news/the-us-treasury-auctions-of-13b-of-20-year-bonds-at-a-high-yield-of-5-440/",
+   "summary": "Summary of the 20 year bond auction High yield: 5.440% WI level at the time of the auction: 5.439% Tail: 0.1 basis points vs the average of 0.5 basis points Bid to cover: 2.80X vs the average of 2.64X Directs: 32.2% vs…",
+   "published": "2026-12-22T18:05:10.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "hw466u",
+   "title": "Nvidia downgraded to AA- by S&P Global Ratings. Outlook negative.",
+   "link": "https://investinglive.com/news/nvidia-downgraded-to-aa-by-s-p-global-ratings-outlook-negative/",
+   "summary": "S&P Global Ratings has lowered its long-term credit rating on Nvidia to AA- from AA, with a negative outlook. The short-term credit and commercial paper ratings remain unchanged at A-1+. The downgrade adds another…",
+   "published": "2026-12-22T18:01:05.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "fwngsm",
+   "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+   "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
+   "published": "2026-12-22T17:15:35.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1cxig1s",
+   "title": "European stocks close higher as AI and chip stocks move lower in the US",
+   "link": "https://investinglive.com/stocks/european-stocks-close-higher-as-ai-and-chip-stocks-move-lower-in-the-us/",
+   "summary": "As London and European traders head for the exits on this Tuesday before Christmas, the major European stock indices are closing higher across the board. The gains are in contrast to the US markets, where another round…",
+   "published": "2026-12-22T17:09:26.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "pjzvef",
+   "title": "USDCAD Technicals: Sellers break below channel support but stretches to another key downside target",
+   "link": "https://investinglive.com/technical-analysis/usdcad-technicals-sellers-break-below-channel-support-but-stretches-to-another-key-downside-target/",
+   "summary": "The USDCAD extended its move to the downside in North American trading today, breaking below the lower trend line of a downward-sloping channel that has helped define the price action since last week's high. Earlier…",
+   "published": "2026-12-22T16:28:19.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "6u2s0l",
+   "title": "Nvidia shares fall as Congress tightens chip export controls. Key technical support is holding for now",
+   "link": "https://investinglive.com/education/nvidia-shares-fall-as-congress-tightens-chip-export-controls-key-technical-support-is-holding-for-now/",
+   "summary": "Congress takes aim at AI chip exports The US House of Representatives on Monday passed the Export Controls Modernization Act of 2026 by a unanimous 331-0 vote, following unanimous approval by the Senate over the…",
+   "published": "2026-12-22T15:44:56.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "12xbvqw",
+   "title": "Christmas tree indicator points to cautious consumer spending",
+   "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+   "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+   "published": "2026-12-22T15:27:35.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "4tp39a",
+   "title": "Festive 1p supermarket veg sale causes farmer fury",
+   "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+   "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+   "published": "2026-12-22T15:02:11.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "187biwm",
+   "title": "Richmond Fed December composite Index +4 vs +3 prior",
+   "link": "https://investinglive.com/news/richmond-fed-december-composite-index-vs-3-prior/",
+   "summary": "Prior was +3 Services index -8 vs -7 prior Manufacturing shipments +7 vs +2 prior Manufacturing Prior was +3 Shipments +7 vs +2 prior New orders -3 vs +2 prior Employment +10 vs +6 prior Backlog of orders -14 vs -6…",
+   "published": "2026-12-22T15:01:04.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "14m6a68",
+   "title": "US December consumer confidence 92.2 vs 102.0 expected",
+   "link": "https://investinglive.com/news/us-december-consumer-confidence-vs-102-0-expected/",
+   "summary": "Prior was 103.3 (revised to 102.4) Present situation 119.0 vs 132.8 prior Expectations 73.8 vs 83.6 prior This jumped after the election but it's now given it right back. That said, the correlation with consumer…",
+   "published": "2026-12-22T15:00:11.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "5vc9kk",
+   "title": "China and EU criticise US move to restrict AI chip exports",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+   "published": "2026-12-22T14:38:28.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
    "id": "1awxuef",
    "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
    "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -21,13 +165,13 @@
    "category": "crypto"
   },
   {
-   "id": "5vc9kk",
-   "title": "China and EU criticise US move to restrict AI chip exports",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-   "published": "2026-12-22T14:04:29.000Z",
-   "source": "BBC Business",
-   "category": "economy"
+   "id": "ou88qt",
+   "title": "Gold technicals: Sellers break below the floor. December low is the next key barometer.",
+   "link": "https://investinglive.com/commodities/gold-technicals-sellers-break-below-the-floor-december-low-is-the-next-key-barometer/",
+   "summary": "Gold is trading down $39 or 1.06% at $3,579 as sellers continue to exert control from a technical perspective. Looking at the hourly chart, the price of gold has not traded above the combination of its 100- and…",
+   "published": "2026-12-22T14:02:27.000Z",
+   "source": "investingLive",
+   "category": "forex"
   },
   {
    "id": "1m86m3n",
@@ -57,15 +201,6 @@
    "category": "crypto"
   },
   {
-   "id": "lzf3oe",
-   "title": "Oil prices jump as Houthis attack Saudi energy and Iran renews shipping attacks",
-   "link": "https://investinglive.com/commodities/oil-prices-jump-as-houthis-attack-saudi-energy-and-iran-renews-shipping-attacks/",
-   "summary": "Oil prices are jumping today after Yemen's Houthis claimed three attacks: Saudi Aramco in Riyadh The Saudi Jazan port The Uthmaniyah gas plant in eastern Saudi Arabia At around the same time, Iran's IRGC said four…",
-   "published": "2026-12-22T13:23:24.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "1c21ryl",
    "title": "Morning Kickstart: Nasdaq futures tumble as Congress passes tighter chip export controls",
    "link": "https://investinglive.com/technical-analysis/morning-kickstart-nasdaq-futures-tumble-as-congress-passes-tighter-chip-export-controls/",
@@ -73,15 +208,6 @@
    "published": "2026-12-22T13:18:46.000Z",
    "source": "investingLive",
    "category": "forex"
-  },
-  {
-   "id": "12xbvqw",
-   "title": "Christmas tree indicator points to cautious consumer spending",
-   "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
-   "published": "2026-12-22T13:02:22.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
   },
   {
    "id": "1xt0r8p",
@@ -111,6 +237,15 @@
    "category": "crypto"
   },
   {
+   "id": "1ppona7",
+   "title": "Gold poised for worst year since 2013 and first annual fall in four years",
+   "link": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+   "summary": "Often regarded as safe haven against inflation and political turmoil, the metal is down almost 17% since 1 January Gold is poised to suffer its worst year since 2013 after a bruising 12 months for the precious metal.…",
+   "published": "2026-12-22T12:00:04.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
    "id": "gqcrfl",
    "title": "Roblox sued for 'empty promises' over child safety",
    "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
@@ -127,6 +262,15 @@
    "published": "2026-12-22T11:40:44.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
+  },
+  {
+   "id": "1t7rmkm",
+   "title": "Rachel Maddow on fan Q&As, a bad back and optimism for 2027: ‘I remain fundamentally bored by Trump’",
+   "link": "https://www.theguardian.com/media/2026/dec/22/rachel-maddow-ms-now-blue-wave-interview",
+   "summary": "Veteran broadcaster said Trump’s lame duck period will be a critical time for the country and for her work on MS Now Is Rachel Maddow feeling optimistic about the future of the country after November’s “blue wave”…",
+   "published": "2026-12-22T11:00:02.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
   },
   {
    "id": "193s39y",
@@ -147,15 +291,6 @@
    "category": "economy"
   },
   {
-   "id": "312lm",
-   "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-   "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
-   "published": "2026-12-22T10:14:15.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "vxhal6",
    "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
    "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
@@ -163,33 +298,6 @@
    "published": "2026-12-22T10:12:07.000Z",
    "source": "BBC Business",
    "category": "economy"
-  },
-  {
-   "id": "12ds5j6",
-   "title": "Market playbook: What traders need to know about year-end window dressing",
-   "link": "https://investinglive.com/education/market-playbook-what-traders-need-to-know-about-year-end-window-dressing/",
-   "summary": "Deck the halls with boughs of holly. It is that time of the year when everyone wants to decorate things to look a little prettier. And Wall Street is no exception. Just image a stock that has gone up from $50 to $70…",
-   "published": "2026-12-22T09:35:37.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "res6dh",
-   "title": "Gold futures analysis today: Why a bearish market could still trap prop traders near $3,605",
-   "link": "https://investinglive.com/commodities/gold-futures-analysis-today-why-a-bearish-market-could-still-trap-prop-traders-near-3-605/",
-   "summary": "Gold futures have closed below VWAP 11 times in a row. So why am I hesitant to short gold at $3,605? Gold sellers have twice struggled to hold the overnight lows. Today's gold technical analysis looks at what would…",
-   "published": "2026-12-22T09:28:27.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1852u77",
-   "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
-   "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
-   "published": "2026-12-22T09:27:56.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "1tvjcrq",
@@ -201,33 +309,6 @@
    "category": "economy"
   },
   {
-   "id": "17shvb9",
-   "title": "European stock market open: Guileful gains in Europe as US futures come under pressure",
-   "link": "https://investinglive.com/stocks/european-stock-market-open-guileful-gains-in-europe-as-us-futures-come-under-pressure/",
-   "summary": "Eurostoxx +0.6% Germany DAX +0.9% France CAC 40 +1.1% UK FTSE +0.5% Spain IBEX +1.1% Italy FTSE MIB +1.0% The cold never bothered me anyway.. European stocks are seemingly unfazed by the chill in US futures, with…",
-   "published": "2026-12-22T08:29:41.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "yhrmjc",
-   "title": "Ondo founder’s mother plans to hire new CEO after court victory",
-   "link": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control.",
-   "published": "2026-12-22T07:55:40.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "fwn4rh",
-   "title": "Gold chart of the day: Is $3,500 calling again as buyers lose their grip?",
-   "link": "https://investinglive.com/commodities/gold-chart-of-the-day-is-3-500-calling-again-as-buyers-lose-their-grip/",
-   "summary": "What a bright time, it's the right time.. But not if you're a gold buyer this week, I guess. The precious metal is losing some of its Christmas sparkle, with price now slipping to three-week lows as buyers struggle to…",
-   "published": "2026-12-22T07:46:48.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "1qh88yf",
    "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
    "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
@@ -237,33 +318,6 @@
    "category": "economy"
   },
   {
-   "id": "1fxiujy",
-   "title": "UK Q3 GDP revised lower but services resilience keeps growth on track",
-   "link": "https://investinglive.com/news/uk-q3-gdp-revised-lower-but-services-resilience-keeps-growth-on-track/",
-   "summary": "UK Q3 final GDP +0.6% vs +0.7% q/q prelim Prior +0.5% UK Q3 final GDP +1.8% vs +1.9% y/y prelim Prior +1.4% Despite the slight revision lower, the UK economy still arguably held up relatively well in Q3. Of note,…",
-   "published": "2026-12-22T07:00:10.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1xnwluu",
-   "title": "Intel eyes a major breakthrough in China's AI chip market as Nvidia stumbles",
-   "link": "https://investinglive.com/news/intel-eyes-a-major-breakthrough-in-china-s-ai-chip-market-as-nvidia-stumbles/",
-   "summary": "Well, it seems that Intel might finally be catching a break in the AI race. The latest report from Reuters is that the US chipmaker has secured purchase commitments for more than two million of its Crescent Island AI…",
-   "published": "2026-12-22T06:46:22.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1cdke5d",
-   "title": "FX option expiries for 22 December 10am New York cut",
-   "link": "https://investinglive.com/orders/fx-option-expiries-for-22-december-10am-new-york-cut/",
-   "summary": "There aren't any major expiries to really take note of on the day, with the full list seen below. The ones for EUR/USD at 1.0700 are at least close to the current spot price, but aren't particularly sizeable to be much…",
-   "published": "2026-12-22T06:01:54.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "k0p5qa",
    "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
@@ -271,33 +325,6 @@
    "published": "2026-12-22T05:53:00.000Z",
    "source": "CNBC Finance",
    "category": "markets"
-  },
-  {
-   "id": "1wwz4aj",
-   "title": "UK GDP the only item on the menu today as European markets wind down for Christmas",
-   "link": "https://investinglive.com/news/uk-gdp-the-only-item-on-the-menu-today-as-european-markets-wind-down-for-christmas/",
-   "summary": "Do you want to build a snowman? Looking at the economic calendar in Europe today, you might just have the time to do so. It's another quiet one in European morning trade, with the UK Q3 final GDP report being the only…",
-   "published": "2026-12-22T05:08:28.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1dneat5",
-   "title": "The \"just one more trade\" trap in prop trading",
-   "link": "https://investinglive.com/education/the-just-one-more-trade-trap-in-prop-trading/",
-   "summary": "We've all been there. At some point in your trading journey, you find that you're having a good day after having pocketed a few wins and you're just about to take the rest of the day off. But then, there's a little…",
-   "published": "2026-12-22T04:51:27.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1vqqev0",
-   "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
-   "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.",
-   "published": "2026-12-22T03:36:21.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "6epqcf",
@@ -432,15 +459,6 @@
    "summary": "",
    "published": "2026-12-21T00:00:00.000Z",
    "source": "ECB",
-   "category": "economy"
-  },
-  {
-   "id": "xmuefe",
-   "title": "'Dunesday' helps smash US box office record with $465m weekend",
-   "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-   "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-   "published": "2026-12-20T20:05:13.000Z",
-   "source": "BBC Business",
    "category": "economy"
   },
   {
@@ -696,30 +714,12 @@
    "category": "markets"
   },
   {
-   "id": "1c5ztt2",
-   "title": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
-   "link": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
-   "summary": "Ex-Fox News host is a defendant in ongoing lawsuit against network over its coverage of the 2020 presidential election Smartmatic, which sued Fox Corporation in early 2021 over Fox News Channel’s coverage of the voting…",
-   "published": "2026-12-16T20:59:39.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
    "id": "m17spq",
    "title": "Index-linked Treasury Stock",
    "link": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
    "summary": "Index-linked treasury stocks are gilts issued by the UK Government. They pay out twice a year, with the amount indexed to the Retail Prices Index.",
    "published": "2026-12-16T14:30:00.000Z",
    "source": "Bank of England",
-   "category": "economy"
-  },
-  {
-   "id": "1e67ui2",
-   "title": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
-   "link": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
-   "summary": "Healthcare workers and medical facilities begin to feel impacts of Trump’s cuts to Medicaid and Medicare Angel Hendrickson works in home care in LaPorte, Indiana, caring for clients with debilitating illnesses. In…",
-   "published": "2026-12-16T12:00:37.000Z",
-   "source": "The Guardian Business",
    "category": "economy"
   },
   {
