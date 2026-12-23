@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:37:38.204Z",
+ "updated": "2026-12-23T20:25:16.665Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -12,6 +12,186 @@
  },
  "items": [
   {
+   "id": "14o3bbi",
+   "title": "Crude oil settles down 3.62%. Sellers regain the upper hand below the 100-hour MA.",
+   "link": "https://investinglive.com/commodities/crude-oil-settles-down-3-62-sellers-regain-the-upper-hand-below-the-100-hour-ma/",
+   "summary": "The price of the February WTI crude oil futures contract is settling at $81.29, down $3.05 or 3.62% on the day. The decline gives back yesterday's gains after the rally stalled near the swing high from December 7.…",
+   "published": "2026-12-23T20:00:07.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1ggvucs",
+   "title": "Atlanta Fed GDPNow estimate for Q4 growth falls sharply to 0.8% from 1.5%",
+   "link": "https://investinglive.com/central-banks/atlanta-fed-gdpnow-estimate-for-q4-growth-falls-sharply-to-0-8-from-1-5/",
+   "summary": "The Atlanta Fed's GDPNow model is now projecting fourth-quarter 2026 real GDP growth of 0.8% (seasonally adjusted annual rate), down from 1.5% on December 17. The sharp downward revision follows this morning's economic…",
+   "published": "2026-12-23T19:02:21.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "gqmflp",
+   "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+   "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
+   "published": "2026-12-23T19:00:13.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "2d8x91",
+   "title": "Bank of Canada deliberations: Less economic slack and inflation risks prompted rate hike to 2.75%",
+   "link": "https://investinglive.com/central-banks/bank-of-canada-deliberations-less-economic-slack-and-inflation-risks-prompted-rate-hike-to-2-75/",
+   "summary": "The key takeaways from the Bank of Canada's December 9 monetary policy deliberations released today: Governing Council reached a clear consensus to raise the policy rate by 25 basis points to 2.75%. Discussions…",
+   "published": "2026-12-23T18:44:05.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "7co8gh",
+   "title": "Deutsche Bank's 2027 outlook: Get ready for a year of \"narrative contagion\"",
+   "link": "https://investinglive.com/stocks/deutsche-bank-s-2027-outlook-get-ready-for-a-year-of-narrative-contagion/",
+   "summary": "Deutsche Bank is out with its big-picture themes for 2027 and the message is that the market never finished dealing with the shocks of the 2020s. The bank counts six of them: covid, Russia's invasion of Ukraine, the…",
+   "published": "2026-12-23T18:18:15.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1xmvo43",
+   "title": "US Treasury sells $24 billion of 5-year TIPS at a high yield of 2.712%",
+   "link": "https://investinglive.com/news/us-treasury-sells-24-billion-of-5-year-tips-at-a-high-yield-of-2-712/",
+   "summary": "High yield: 2.712% vs the previous 2.367%. WI level at the time of the auction: 2.725% (implied). Stop-through: 1.3 basis points vs an average of 0.0 basis points. Bid to cover: 2.62X vs the average of 2.54X. Directs:…",
+   "published": "2026-12-23T18:13:09.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "pnqlvx",
+   "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+   "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
+   "published": "2026-12-23T18:08:28.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "2feemx",
+   "title": "European stocks rally ahead of Christmas. Crude oil gives back yesterday's gains",
+   "link": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/",
+   "summary": "As London and European traders head for the exits for the day, the major European stock indices are closing solidly higher ahead of the Christmas holiday. The German DAX led the way with a gain of 1.41%, with all five…",
+   "published": "2026-12-23T17:54:03.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1ys0buo",
+   "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+   "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
+   "published": "2026-12-23T17:40:18.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1lh0zs",
+   "title": "Nasdaq 100 moves higher. Can buyers reclaim the key 27,734 swing level?",
+   "link": "https://investinglive.com/stocks/nasdaq-100-moves-higher-can-buyers-reclaim-the-key-27-734-swing-level/",
+   "summary": "The Nasdaq 100 is trading higher today and is back up testing a key swing level at 27,734.69. The high today has reached just short of that at 27,714.88. The index is trading near 27,660 as I type, with the buyers…",
+   "published": "2026-12-23T17:31:40.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "5hercu",
+   "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+   "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
+   "published": "2026-12-23T17:14:51.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1c9fs44",
+   "title": "EURUSD tests its lowest levels since March 2025. Sellers remain in control.",
+   "link": "https://investinglive.com/education/eurusd-tests-its-lowest-levels-since-march-2025-sellers-remain-in-control/",
+   "summary": "The EURUSD is back down testing the lows from the last week of trading near the 1.0662 level. That is the lowest level going back to March 2025. The price is trading near 1.06674 as I type. Looking at the hourly chart,…",
+   "published": "2026-12-23T15:57:12.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1rs64op",
+   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+   "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+   "published": "2026-12-23T15:55:45.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "vw33st",
+   "title": "USDCHF climbs back above key hourly MAs",
+   "link": "https://investinglive.com/education/usdchf-climbs-back-above-key-hourly-mas/",
+   "summary": "The USDCHF moved lower yesterday, breaking below both its 100- and 200-hour moving averages (blue and green lines in the chart below). However, the sellers could not sustain the downside momentum. The price tested a…",
+   "published": "2026-12-23T15:41:41.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "176qmv",
+   "title": "Pet owners given more information on vet costs as reforms kick in",
+   "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+   "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+   "published": "2026-12-23T15:14:00.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "59b14g",
+   "title": "US November new home sales 562K vs 650K expected",
+   "link": "https://investinglive.com/news/us-november-new-home-sales-562k-vs-650k-expected/",
+   "summary": "Prior was 701K (revised to 632K) New home sales change -11.1% vs +14.2% prior The commentary from home builders lately has been dire and shares of Lennar last week briefly fell 10% after cutting guidance. Home-related…",
+   "published": "2026-12-23T15:00:18.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1atv9th",
+   "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+   "link": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+   "summary": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or…",
+   "published": "2026-12-23T14:38:20.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
+   "id": "fgwzxx",
+   "title": "Bitcoin retraces yesterday's gains. Can buyers hold the break points?",
+   "link": "https://investinglive.com/cryptocurrency/bitcoin-retraces-yesterday-s-gains-can-buyers-hold-the-break-points/",
+   "summary": "Bitcoin surged higher yesterday, breaking above a topside trend line and extending above the high from earlier this week at $47,444. The momentum took the price to $49,537, where sellers leaned against the $50,000…",
+   "published": "2026-12-23T14:24:30.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1idvboe",
+   "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+   "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+   "summary": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and…",
+   "published": "2026-12-23T14:22:17.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
+   "id": "c4h55q",
+   "title": "My Christmas gold price analysis for swing traders: Why $3,631 could be the turning point (video)",
+   "link": "https://investinglive.com/commodities/2-my-christmas-gold-price-analysis-for-swing-traders-why-3-631-could-be-the-turning-point-video/",
+   "summary": "Gold futures could bounce $30 from $3,600 and still leave bears in control Three days of lower highs have given gold swing traders a line to watch before Christmas. I want to see whether buyers can hold a breakout into…",
+   "published": "2026-12-23T14:06:48.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
    "id": "120cmsf",
    "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
    "link": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
@@ -21,49 +201,13 @@
    "category": "economy"
   },
   {
-   "id": "elmxms",
-   "title": "US November core PCE price index 3.4% y/y vs 3.4% expected",
-   "link": "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/",
-   "summary": "Prior was +3.3% Core PCE +0.2% m/m vs +0.2% expected Prior core m/m +0.3% Headline PCE +3.8% y/y vs +3.7% expected Prior headline y/y +3.8% (revised to +3.9%) Headline PCE +0.1% m/m vs 0.1% expected Prior headline m/m…",
-   "published": "2026-12-23T13:32:52.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1gv84t2",
-   "title": "Canada October GDP +0.2% vs +0.2% expected",
-   "link": "https://investinglive.com/news/canada-october-gdp-0-2-vs-0-2-expected/",
-   "summary": "StatCan's flash estimate was +0.2% Prior was -0.3% (unrevised) August revised to +0.1% from 0.0% November advance estimate -0.1% GDP +1.9% y/y Goods-producing industries +1.2% vs -1.1% prior Services-producing…",
-   "published": "2026-12-23T13:32:32.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1sucuek",
-   "title": "US Durable Goods for the month of November -1.6% vs -0.6% estimate",
-   "link": "https://investinglive.com/news/us-durable-goods-for-the-month-of-november-0-6-vs-0-6-estimate/",
-   "summary": "Prior month +0.1% The US Census Bureau released its November advance durable goods orders report today. Durable goods orders MoM: -1.6%. Prior revised to +0.1% from +0.2%. Durable goods orders ex transportation: -0.2%.…",
-   "published": "2026-12-23T13:32:01.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "19p865x",
-   "title": "US Initial jobless claims 181K vs 190K estimate",
-   "link": "https://investinglive.com/news/us-initial-jobless-claims-190k-vs-190k-estimate/",
-   "summary": "Initial jobless claims: 181K. Prior 181K. 4-week moving average of initial claims: 184.5K vs 187K prior. Continuing claims: 1.652M. Prior revised to 1.671M from 1.683M. 4-week moving average of continuing claims:…",
-   "published": "2026-12-23T13:30:14.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1qr2wne",
-   "title": "Morning Kickstart: USD strengthens as stocks rebound ahead of a holiday-week data dump",
-   "link": "https://investinglive.com/technical-analysis/morning-kickstart-usd-strengthens-as-stocks-rebound-ahead-of-a-holiday-week-data-dump/",
-   "summary": "Not so fast. Before traders head off for the Christmas holiday, they have one more big batch of economic data to digest this morning. The USD is higher across the board, US yields are moving higher, European stocks are…",
-   "published": "2026-12-23T13:17:06.000Z",
-   "source": "investingLive",
-   "category": "forex"
+   "id": "13dm8qu",
+   "title": "Family values: Trump sons’ business dealings in Democrats’ sights in 2027",
+   "link": "https://www.theguardian.com/us-news/2026/dec/23/don-jr-eric-trump-investigations-democrats",
+   "summary": "Don Jr and Eric Trump have been warned that they face congressional investigations over their booming wealth Top Democrats readying new investigations in Congress have Donald Trump’s sons Don Jr and Eric in their…",
+   "published": "2026-12-23T13:00:32.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
   },
   {
    "id": "ccr73g",
@@ -73,15 +217,6 @@
    "published": "2026-12-23T12:54:54.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
-  },
-  {
-   "id": "5ijvof",
-   "title": "investingLive European session wrap: All eyes on the final US inflation test before Christmas",
-   "link": "https://investinglive.com/news/investinglive-european-session-wrap-all-eyes-on-the-final-us-inflation-test-before-christmas/",
-   "summary": "Headlines: US PCE inflation is the final data hurdle before markets call it a year European stock market open: A little more Christmas cheer for European equities S&P 500 futures analysis today: Sellers are losing…",
-   "published": "2026-12-23T12:37:12.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "1ra2fbx",
@@ -147,33 +282,6 @@
    "category": "crypto"
   },
   {
-   "id": "nlpczt",
-   "title": "FX chart of the day: How long can USD/JPY buyers keep tempting fate near 162?",
-   "link": "https://investinglive.com/technical-analysis/fx-chart-of-the-day-how-long-can-usd-jpy-buyers-keep-tempting-fate-near-162/",
-   "summary": "You better watch out, you better not cry. In the case of USD/JPY buyers, it's not Santa Claus that they should be worried about coming to town. It is instead Japan's Ministry of Finance. The currency pair has recovered…",
-   "published": "2026-12-23T10:40:17.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "176qmv",
-   "title": "Pet owners given more information on vet costs as reforms kick in",
-   "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-   "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-   "published": "2026-12-23T10:39:00.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "1fcvxw5",
-   "title": "How 2026 changed the markets: a year in review by Elev8 broker",
-   "link": "https://investinglive.com/education/how-2026-changed-the-markets-a-year-in-review-by-elev8-broker/",
-   "summary": "Key takeaways Best-performing currency: the U.S. dollar (Dollar Index up 8.0%, not bad for a currency many wrote off in January). Worst-performing currency: the Turkish lira (down 16.5%, slowly and calmly).…",
-   "published": "2026-12-23T09:58:11.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "x1j16e",
    "title": "Why new US chip controls will be all but impossible to enforce",
    "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
@@ -201,51 +309,6 @@
    "category": "crypto"
   },
   {
-   "id": "1r2g528",
-   "title": "China weighs rare earth export curbs as US-China chip war threatens to escalate",
-   "link": "https://investinglive.com/news/china-weighs-rare-earth-export-curbs-as-us-china-chip-war-threatens-to-escalate/",
-   "summary": "The US might be trying to make it harder for China to manufacture advanced chips, but Beijing might just make it harder for the rest of the world to manufacture them too. Reuters is now reporting that China is…",
-   "published": "2026-12-23T08:52:11.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "180dbkm",
-   "title": "European stock market open: A little more Christmas cheer for European equities",
-   "link": "https://investinglive.com/stocks/european-stock-market-open-a-little-more-christmas-cheer-for-european-equities/",
-   "summary": "Eurostoxx +0.6% Germany DAX +0.7% France CAC 40 +0.4% UK FTSE +0.4% Spain IBEX +0.6% Italy FTSE MIB +0.7% Let it snow, let it snow, let it snow. It's more green than white on European trading screens today, with…",
-   "published": "2026-12-23T08:33:57.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1tdy94s",
-   "title": "Spain Q3 GDP revised higher as economy continues to outpace the euro area",
-   "link": "https://investinglive.com/news/spain-q3-gdp-revised-higher-as-economy-continues-to-outpace-the-euro-area/",
-   "summary": "Spain Q3 final GDP +0.7% vs +0.6% q/q prelim Prior +0.7% Spain Q3 final GDP +2.7% vs +2.7% y/y prelim Prior +2.6% A slight upwards revision and one that continues to highlight the relative resilience of the Spanish…",
-   "published": "2026-12-23T08:00:13.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "172os4w",
-   "title": "Oil chart of the day: WTI crude gets a Christmas lift but can buyers make it stick?",
-   "link": "https://investinglive.com/commodities/oil-chart-of-the-day-wti-crude-gets-a-christmas-lift-but-can-buyers-make-it-stick/",
-   "summary": "Do you hear what I hear? That's the sound of geopolitical risk creeping back into the oil market just before Christmas. WTI crude has enjoyed a rather encouraging rebound to start this week, gaining over 3% on Tuesday.…",
-   "published": "2026-12-23T07:44:44.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1la066y",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-23T05:57:22.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "4xkox4",
    "title": "Governments take services offline as AI hackers threaten Christmas",
    "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -264,15 +327,6 @@
    "category": "economy"
   },
   {
-   "id": "102ikqm",
-   "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-   "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
-   "published": "2026-12-23T00:55:18.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "1g0iyaw",
    "title": "Why TV prices are beating inflation",
    "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
@@ -280,24 +334,6 @@
    "published": "2026-12-23T00:01:37.000Z",
    "source": "BBC Business",
    "category": "economy"
-  },
-  {
-   "id": "6o5xlp",
-   "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
-   "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses.",
-   "published": "2026-12-22T23:02:28.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1xf9lr2",
-   "title": "Gemini expands prediction market business as crypto trading slows",
-   "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
-   "published": "2026-12-22T20:29:20.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "12xbvqw",
@@ -570,24 +606,6 @@
    "category": "economy"
   },
   {
-   "id": "jsg14q",
-   "title": "California passes historic ban on some artificial stone products amid lung disease crisis",
-   "link": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
-   "summary": "State grappling with dramatic increase in cases of silicosis among mostly Latino workers installing countertops California occupational health officials have approved a first-in-the-nation ban on the fabrication of…",
-   "published": "2026-12-18T01:28:32.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "1w7q6qt",
-   "title": "New York City passes law to regulate Amazon deliveries in win for Mamdani",
-   "link": "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
-   "summary": "Legislation limits current practice of hiring outside delivery companies, providing stronger worker protections The New York City council approved legislation on Thursday aimed at overhauling Amazon’s delivery…",
-   "published": "2026-12-17T23:08:01.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
    "id": "11b7i8s",
    "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the…",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
@@ -657,24 +675,6 @@
    "summary": "",
    "published": "2026-12-17T14:00:00.000Z",
    "source": "ECB",
-   "category": "economy"
-  },
-  {
-   "id": "1rs64op",
-   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
-   "published": "2026-12-17T13:51:23.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
-  },
-  {
-   "id": "1a11u69",
-   "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-   "link": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-   "summary": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the…",
-   "published": "2026-12-17T13:16:11.000Z",
-   "source": "The Guardian Business",
    "category": "economy"
   },
   {
