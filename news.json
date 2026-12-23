@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:51:33.509Z",
+ "updated": "2026-12-23T14:37:38.204Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -12,6 +12,231 @@
  },
  "items": [
   {
+   "id": "120cmsf",
+   "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+   "link": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
+   "summary": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has…",
+   "published": "2026-12-23T14:00:00.000Z",
+   "source": "Bank of England",
+   "category": "economy"
+  },
+  {
+   "id": "elmxms",
+   "title": "US November core PCE price index 3.4% y/y vs 3.4% expected",
+   "link": "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/",
+   "summary": "Prior was +3.3% Core PCE +0.2% m/m vs +0.2% expected Prior core m/m +0.3% Headline PCE +3.8% y/y vs +3.7% expected Prior headline y/y +3.8% (revised to +3.9%) Headline PCE +0.1% m/m vs 0.1% expected Prior headline m/m…",
+   "published": "2026-12-23T13:32:52.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1gv84t2",
+   "title": "Canada October GDP +0.2% vs +0.2% expected",
+   "link": "https://investinglive.com/news/canada-october-gdp-0-2-vs-0-2-expected/",
+   "summary": "StatCan's flash estimate was +0.2% Prior was -0.3% (unrevised) August revised to +0.1% from 0.0% November advance estimate -0.1% GDP +1.9% y/y Goods-producing industries +1.2% vs -1.1% prior Services-producing…",
+   "published": "2026-12-23T13:32:32.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1sucuek",
+   "title": "US Durable Goods for the month of November -1.6% vs -0.6% estimate",
+   "link": "https://investinglive.com/news/us-durable-goods-for-the-month-of-november-0-6-vs-0-6-estimate/",
+   "summary": "Prior month +0.1% The US Census Bureau released its November advance durable goods orders report today. Durable goods orders MoM: -1.6%. Prior revised to +0.1% from +0.2%. Durable goods orders ex transportation: -0.2%.…",
+   "published": "2026-12-23T13:32:01.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "19p865x",
+   "title": "US Initial jobless claims 181K vs 190K estimate",
+   "link": "https://investinglive.com/news/us-initial-jobless-claims-190k-vs-190k-estimate/",
+   "summary": "Initial jobless claims: 181K. Prior 181K. 4-week moving average of initial claims: 184.5K vs 187K prior. Continuing claims: 1.652M. Prior revised to 1.671M from 1.683M. 4-week moving average of continuing claims:…",
+   "published": "2026-12-23T13:30:14.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1qr2wne",
+   "title": "Morning Kickstart: USD strengthens as stocks rebound ahead of a holiday-week data dump",
+   "link": "https://investinglive.com/technical-analysis/morning-kickstart-usd-strengthens-as-stocks-rebound-ahead-of-a-holiday-week-data-dump/",
+   "summary": "Not so fast. Before traders head off for the Christmas holiday, they have one more big batch of economic data to digest this morning. The USD is higher across the board, US yields are moving higher, European stocks are…",
+   "published": "2026-12-23T13:17:06.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "ccr73g",
+   "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+   "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.",
+   "published": "2026-12-23T12:54:54.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "5ijvof",
+   "title": "investingLive European session wrap: All eyes on the final US inflation test before Christmas",
+   "link": "https://investinglive.com/news/investinglive-european-session-wrap-all-eyes-on-the-final-us-inflation-test-before-christmas/",
+   "summary": "Headlines: US PCE inflation is the final data hurdle before markets call it a year European stock market open: A little more Christmas cheer for European equities S&P 500 futures analysis today: Sellers are losing…",
+   "published": "2026-12-23T12:37:12.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1ra2fbx",
+   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+   "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+   "published": "2026-12-23T12:36:17.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1s0s7dn",
+   "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+   "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
+   "published": "2026-12-23T12:30:44.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "11kjx3f",
+   "title": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
+   "link": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
+   "summary": "Income inequality is rising, but everyone is still shopping – some on luxuries, some on necessities. How long can it last? If there’s any place to escape the gloominess of today’s economy, it would be here: on Madison…",
+   "published": "2026-12-23T12:30:32.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
+   "id": "1fbe7rt",
+   "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+   "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
+   "published": "2026-12-23T11:46:08.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1k4feg0",
+   "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
+   "link": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+   "summary": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit In 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a…",
+   "published": "2026-12-23T11:00:31.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
+   "id": "10heh3",
+   "title": "How to survive a merry little crypto interrogation this Christmas",
+   "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
+   "published": "2026-12-23T11:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "goq5k4",
+   "title": "French working group wants Paris to become a tokenized stock hub by 2030",
+   "link": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain.",
+   "published": "2026-12-23T10:44:56.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "nlpczt",
+   "title": "FX chart of the day: How long can USD/JPY buyers keep tempting fate near 162?",
+   "link": "https://investinglive.com/technical-analysis/fx-chart-of-the-day-how-long-can-usd-jpy-buyers-keep-tempting-fate-near-162/",
+   "summary": "You better watch out, you better not cry. In the case of USD/JPY buyers, it's not Santa Claus that they should be worried about coming to town. It is instead Japan's Ministry of Finance. The currency pair has recovered…",
+   "published": "2026-12-23T10:40:17.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "176qmv",
+   "title": "Pet owners given more information on vet costs as reforms kick in",
+   "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+   "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+   "published": "2026-12-23T10:39:00.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1fcvxw5",
+   "title": "How 2026 changed the markets: a year in review by Elev8 broker",
+   "link": "https://investinglive.com/education/how-2026-changed-the-markets-a-year-in-review-by-elev8-broker/",
+   "summary": "Key takeaways Best-performing currency: the U.S. dollar (Dollar Index up 8.0%, not bad for a currency many wrote off in January). Worst-performing currency: the Turkish lira (down 16.5%, slowly and calmly).…",
+   "published": "2026-12-23T09:58:11.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "x1j16e",
+   "title": "Why new US chip controls will be all but impossible to enforce",
+   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+   "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+   "published": "2026-12-23T09:57:01.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "o9xspq",
+   "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+   "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
+   "published": "2026-12-23T09:38:14.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "317weq",
+   "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+   "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
+   "published": "2026-12-23T09:00:17.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1r2g528",
+   "title": "China weighs rare earth export curbs as US-China chip war threatens to escalate",
+   "link": "https://investinglive.com/news/china-weighs-rare-earth-export-curbs-as-us-china-chip-war-threatens-to-escalate/",
+   "summary": "The US might be trying to make it harder for China to manufacture advanced chips, but Beijing might just make it harder for the rest of the world to manufacture them too. Reuters is now reporting that China is…",
+   "published": "2026-12-23T08:52:11.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "180dbkm",
+   "title": "European stock market open: A little more Christmas cheer for European equities",
+   "link": "https://investinglive.com/stocks/european-stock-market-open-a-little-more-christmas-cheer-for-european-equities/",
+   "summary": "Eurostoxx +0.6% Germany DAX +0.7% France CAC 40 +0.4% UK FTSE +0.4% Spain IBEX +0.6% Italy FTSE MIB +0.7% Let it snow, let it snow, let it snow. It's more green than white on European trading screens today, with…",
+   "published": "2026-12-23T08:33:57.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1tdy94s",
+   "title": "Spain Q3 GDP revised higher as economy continues to outpace the euro area",
+   "link": "https://investinglive.com/news/spain-q3-gdp-revised-higher-as-economy-continues-to-outpace-the-euro-area/",
+   "summary": "Spain Q3 final GDP +0.7% vs +0.6% q/q prelim Prior +0.7% Spain Q3 final GDP +2.7% vs +2.7% y/y prelim Prior +2.6% A slight upwards revision and one that continues to highlight the relative resilience of the Spanish…",
+   "published": "2026-12-23T08:00:13.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "172os4w",
+   "title": "Oil chart of the day: WTI crude gets a Christmas lift but can buyers make it stick?",
+   "link": "https://investinglive.com/commodities/oil-chart-of-the-day-wti-crude-gets-a-christmas-lift-but-can-buyers-make-it-stick/",
+   "summary": "Do you hear what I hear? That's the sound of geopolitical risk creeping back into the oil market just before Christmas. WTI crude has enjoyed a rather encouraging rebound to start this week, gaining over 3% on Tuesday.…",
+   "published": "2026-12-23T07:44:44.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
    "id": "1la066y",
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -19,42 +244,6 @@
    "published": "2026-12-23T05:57:22.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
-  },
-  {
-   "id": "mzihf9",
-   "title": "Silver chart of the day: A break below $40 could spell trouble for gold too",
-   "link": "https://investinglive.com/commodities/silver-chart-of-the-day-a-break-below-40-could-spell-trouble-for-gold-too/",
-   "summary": "Do you hear what I hear? There's a bit of a warning coming from the silver market heading into Christmas and I reckon gold traders should also be paying close attention. Silver sellers have largely been in control over…",
-   "published": "2026-12-23T05:46:13.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1gmdeol",
-   "title": "US PCE inflation is the final data hurdle before markets call it a year",
-   "link": "https://investinglive.com/news/us-pce-inflation-is-the-final-data-hurdle-before-markets-call-it-a-year/",
-   "summary": "Presents, what a beautiful sight. Although I'm not quite sure traders are all too keen on unwrapping one more US inflation report just before Christmas. But whether they want to or not, we still have one final hurdle…",
-   "published": "2026-12-23T04:49:41.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1yd224",
-   "title": "S&P 500 futures analysis today: Sellers are losing momentum, but can buyers regain control?",
-   "link": "https://investinglive.com/technical-analysis/s-p-500-futures-analysis-today-sellers-are-losing-momentum-but-can-buyers-regain-control/",
-   "summary": "S&P 500 futures rose 7.75 points despite aggressive selling. Was the decline losing steam? The rebound recovered just over a quarter of a 29.75-point slide. For prop traders, the next test was whether buyers could hold…",
-   "published": "2026-12-23T04:48:40.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "cpwsow",
-   "title": "investingLive Asia-Pacific market news: Trump eases Iran and chip fears",
-   "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-trump-eases-iran-and-chip-fears/",
-   "summary": "World Liberty wallet report puts token-sale fine print under scrutiny Nvidia wants to be a landlord: why Huang's plan to rent out AI chips matters Japan finds 3.5 trillion yen down the back of the sofa, but may have to…",
-   "published": "2026-12-23T04:12:49.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "4xkox4",
@@ -66,24 +255,6 @@
    "category": "crypto"
   },
   {
-   "id": "f72blj",
-   "title": "World Liberty wallet report puts token-sale fine print under scrutiny",
-   "link": "https://investinglive.com/education/world-liberty-wallet-report-puts-token-sale-fine-print-under-scrutiny/",
-   "summary": "WLFI showed no obvious negative reaction to the report, trading around 0.64 US cents on Wednesday morning in Asia, up about 7% in 24 hours. That followed a record low just under 0.6 cents on Tuesday and leaves the…",
-   "published": "2026-12-23T03:43:51.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1uvpocs",
-   "title": "Nvidia wants to be a landlord: why Huang's plan to rent out AI chips matters",
-   "link": "https://investinglive.com/stocks/nvidia-wants-to-be-a-landlord-why-huang-s-plan-to-rent-out-ai-chips-matters/",
-   "summary": "Renting could make Nvidia harder to value, at least at first, because lower upfront sales might look like weaker demand. Smaller AI cloud providers would be the clearest winners, since they could expand with less…",
-   "published": "2026-12-23T03:26:49.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "kkvicy",
    "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
    "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
@@ -91,60 +262,6 @@
    "published": "2026-12-23T03:03:02.000Z",
    "source": "BBC Business",
    "category": "economy"
-  },
-  {
-   "id": "wd5yv4",
-   "title": "Japan finds 3.5 trillion yen down the back of the sofa, but may have to put it back",
-   "link": "https://investinglive.com/news/japan-finds-3-5-trillion-yen-down-the-back-of-the-sofa-but-may-have-to-put-it-back/",
-   "summary": "The immediate effect on markets should be small, as the outline of the budget is already widely known. For Japanese government bonds, the money helps by reducing pressure to borrow more next year, but temporary funding…",
-   "published": "2026-12-23T02:59:27.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "wn516e",
-   "title": "US PCE preview: 0.2% or 0.3%? Banks' core inflation forecasts sit on a knife edge",
-   "link": "https://investinglive.com/stocks/us-pce-preview-0-2-or-0-3-banks-core-inflation-forecasts-sit-on-a-knife-edge/",
-   "summary": "The risks look uneven. With a January hike mostly priced in, a 0.2% core reading would probably bring modest relief for Treasuries, gold and rate-sensitive shares, rather than a full rethink. A 0.3% result would shift…",
-   "published": "2026-12-23T02:19:38.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1j95yg7",
-   "title": "Hormuz oil flows look weak, but Gulf exports are holding up, Goldman Sachs data shows",
-   "link": "https://investinglive.com/commodities/hormuz-oil-flows-look-weak-but-gulf-exports-are-holding-up-goldman-sachs-data-shows/",
-   "summary": "Oil remains exposed to every new attack. Brent settled at $93.90 on Tuesday, up 3.6% and its highest close in almost three weeks. If Gulf exports stay near recent levels, some of that rise could fade once the headlines…",
-   "published": "2026-12-23T01:54:03.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "s2ebxp",
-   "title": "Intel's $20 billion China AI chip opening comes with three locks on it",
-   "link": "https://investinglive.com/stocks/intel-s-20-billion-china-ai-chip-opening-comes-with-three-locks-on-it/",
-   "summary": "Intel's share price suggests investors are giving export risk more weight than the potential sales. The next obvious catalyst is President Trump's decision on the chip bill, which could move Intel, Nvidia and AMD…",
-   "published": "2026-12-23T01:32:56.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "kous2g",
-   "title": "BOJ rate hikes won't stop at 1.75%, says Daiwa: March next, then 2%",
-   "link": "https://investinglive.com/central-banks/boj-rate-hikes-won-t-stop-at-1-75-says-daiwa-march-next-then-2/",
-   "summary": "Investors positioned for the BOJ to finish at 1.75% look most exposed, particularly in short- and medium-dated Japanese government bonds. The yen may gain only limited help from the prospect of slow, well-signalled…",
-   "published": "2026-12-23T01:16:56.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "6x2ux0",
-   "title": "PBOC sets USD/ CNY mid-point today at 6.7081 (vs. estimate at 6.7071)",
-   "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-mid-point-today-at-6-7081-vs-estimate-at-6-7071/",
-   "summary": "The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. More here . PBOC injects 117 billion yuan of overnight reverse repurchase operations, rate 1.25% 247 billion yuan of overnight…",
-   "published": "2026-12-23T01:15:46.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "102ikqm",
@@ -168,7 +285,7 @@
    "id": "6o5xlp",
    "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
    "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.",
+   "summary": "Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses.",
    "published": "2026-12-22T23:02:28.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
@@ -179,42 +296,6 @@
    "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
    "published": "2026-12-22T20:29:20.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1vp8y4f",
-   "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-   "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
-   "published": "2026-12-22T19:45:13.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1fbcdo6",
-   "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-   "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
-   "published": "2026-12-22T19:22:24.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "u9xo9g",
-   "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-   "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
-   "published": "2026-12-22T19:09:44.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "fwngsm",
-   "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-   "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
-   "published": "2026-12-22T17:15:35.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
   },
@@ -244,33 +325,6 @@
    "published": "2026-12-22T14:38:28.000Z",
    "source": "BBC Business",
    "category": "economy"
-  },
-  {
-   "id": "1awxuef",
-   "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-   "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.",
-   "published": "2026-12-22T14:04:58.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1hkdjs1",
-   "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
-   "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals.",
-   "published": "2026-12-22T13:32:19.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1xt0r8p",
-   "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
-   "link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
-   "published": "2026-12-22T13:00:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "1ppona7",
@@ -345,24 +399,6 @@
    "category": "markets"
   },
   {
-   "id": "6epqcf",
-   "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-   "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-   "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-   "published": "2026-12-22T03:30:59.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "1oho02",
-   "title": "US passes bill to ban prediction market bets on death and war",
-   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-   "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-   "published": "2026-12-22T02:55:57.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "1xb7x9o",
    "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
    "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
@@ -396,15 +432,6 @@
    "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement…",
    "published": "2026-12-21T21:00:00.000Z",
    "source": "Federal Reserve",
-   "category": "economy"
-  },
-  {
-   "id": "11byq7",
-   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-   "published": "2026-12-21T20:46:23.000Z",
-   "source": "BBC Business",
    "category": "economy"
   },
   {
@@ -522,15 +549,6 @@
    "summary": "",
    "published": "2026-12-18T14:00:00.000Z",
    "source": "ECB",
-   "category": "economy"
-  },
-  {
-   "id": "1ioey4g",
-   "title": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
-   "link": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
-   "summary": "The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the US Ever since the midterm elections, Lina Khan has been fielding calls from…",
-   "published": "2026-12-18T11:00:05.000Z",
-   "source": "The Guardian Business",
    "category": "economy"
   },
   {
@@ -669,15 +687,6 @@
    "category": "economy"
   },
   {
-   "id": "c23v0u",
-   "title": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
-   "link": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
-   "summary": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay together Former Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the…",
-   "published": "2026-12-17T12:00:38.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
    "id": "1urf40p",
    "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
    "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
@@ -712,24 +721,6 @@
    "published": "2026-12-16T22:11:21.000Z",
    "source": "CNBC Finance",
    "category": "markets"
-  },
-  {
-   "id": "m17spq",
-   "title": "Index-linked Treasury Stock",
-   "link": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
-   "summary": "Index-linked treasury stocks are gilts issued by the UK Government. They pay out twice a year, with the amount indexed to the Retail Prices Index.",
-   "published": "2026-12-16T14:30:00.000Z",
-   "source": "Bank of England",
-   "category": "economy"
-  },
-  {
-   "id": "1sl0szn",
-   "title": "Announcement of the publication of the Governor's interview transcript",
-   "link": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
-   "summary": "Statement from the Bank of England",
-   "published": "2026-12-16T10:00:00.000Z",
-   "source": "Bank of England",
-   "category": "economy"
   }
  ]
 }
