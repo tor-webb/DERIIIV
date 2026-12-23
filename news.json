@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:41:04.164Z",
+ "updated": "2026-12-23T06:51:33.509Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -12,6 +12,150 @@
  },
  "items": [
   {
+   "id": "1la066y",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-12-23T05:57:22.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "mzihf9",
+   "title": "Silver chart of the day: A break below $40 could spell trouble for gold too",
+   "link": "https://investinglive.com/commodities/silver-chart-of-the-day-a-break-below-40-could-spell-trouble-for-gold-too/",
+   "summary": "Do you hear what I hear? There's a bit of a warning coming from the silver market heading into Christmas and I reckon gold traders should also be paying close attention. Silver sellers have largely been in control over…",
+   "published": "2026-12-23T05:46:13.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1gmdeol",
+   "title": "US PCE inflation is the final data hurdle before markets call it a year",
+   "link": "https://investinglive.com/news/us-pce-inflation-is-the-final-data-hurdle-before-markets-call-it-a-year/",
+   "summary": "Presents, what a beautiful sight. Although I'm not quite sure traders are all too keen on unwrapping one more US inflation report just before Christmas. But whether they want to or not, we still have one final hurdle…",
+   "published": "2026-12-23T04:49:41.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1yd224",
+   "title": "S&P 500 futures analysis today: Sellers are losing momentum, but can buyers regain control?",
+   "link": "https://investinglive.com/technical-analysis/s-p-500-futures-analysis-today-sellers-are-losing-momentum-but-can-buyers-regain-control/",
+   "summary": "S&P 500 futures rose 7.75 points despite aggressive selling. Was the decline losing steam? The rebound recovered just over a quarter of a 29.75-point slide. For prop traders, the next test was whether buyers could hold…",
+   "published": "2026-12-23T04:48:40.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "cpwsow",
+   "title": "investingLive Asia-Pacific market news: Trump eases Iran and chip fears",
+   "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-trump-eases-iran-and-chip-fears/",
+   "summary": "World Liberty wallet report puts token-sale fine print under scrutiny Nvidia wants to be a landlord: why Huang's plan to rent out AI chips matters Japan finds 3.5 trillion yen down the back of the sofa, but may have to…",
+   "published": "2026-12-23T04:12:49.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "4xkox4",
+   "title": "Governments take services offline as AI hackers threaten Christmas",
+   "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
+   "published": "2026-12-23T04:07:23.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "f72blj",
+   "title": "World Liberty wallet report puts token-sale fine print under scrutiny",
+   "link": "https://investinglive.com/education/world-liberty-wallet-report-puts-token-sale-fine-print-under-scrutiny/",
+   "summary": "WLFI showed no obvious negative reaction to the report, trading around 0.64 US cents on Wednesday morning in Asia, up about 7% in 24 hours. That followed a record low just under 0.6 cents on Tuesday and leaves the…",
+   "published": "2026-12-23T03:43:51.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1uvpocs",
+   "title": "Nvidia wants to be a landlord: why Huang's plan to rent out AI chips matters",
+   "link": "https://investinglive.com/stocks/nvidia-wants-to-be-a-landlord-why-huang-s-plan-to-rent-out-ai-chips-matters/",
+   "summary": "Renting could make Nvidia harder to value, at least at first, because lower upfront sales might look like weaker demand. Smaller AI cloud providers would be the clearest winners, since they could expand with less…",
+   "published": "2026-12-23T03:26:49.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "kkvicy",
+   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+   "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+   "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+   "published": "2026-12-23T03:03:02.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "wd5yv4",
+   "title": "Japan finds 3.5 trillion yen down the back of the sofa, but may have to put it back",
+   "link": "https://investinglive.com/news/japan-finds-3-5-trillion-yen-down-the-back-of-the-sofa-but-may-have-to-put-it-back/",
+   "summary": "The immediate effect on markets should be small, as the outline of the budget is already widely known. For Japanese government bonds, the money helps by reducing pressure to borrow more next year, but temporary funding…",
+   "published": "2026-12-23T02:59:27.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "wn516e",
+   "title": "US PCE preview: 0.2% or 0.3%? Banks' core inflation forecasts sit on a knife edge",
+   "link": "https://investinglive.com/stocks/us-pce-preview-0-2-or-0-3-banks-core-inflation-forecasts-sit-on-a-knife-edge/",
+   "summary": "The risks look uneven. With a January hike mostly priced in, a 0.2% core reading would probably bring modest relief for Treasuries, gold and rate-sensitive shares, rather than a full rethink. A 0.3% result would shift…",
+   "published": "2026-12-23T02:19:38.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1j95yg7",
+   "title": "Hormuz oil flows look weak, but Gulf exports are holding up, Goldman Sachs data shows",
+   "link": "https://investinglive.com/commodities/hormuz-oil-flows-look-weak-but-gulf-exports-are-holding-up-goldman-sachs-data-shows/",
+   "summary": "Oil remains exposed to every new attack. Brent settled at $93.90 on Tuesday, up 3.6% and its highest close in almost three weeks. If Gulf exports stay near recent levels, some of that rise could fade once the headlines…",
+   "published": "2026-12-23T01:54:03.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "s2ebxp",
+   "title": "Intel's $20 billion China AI chip opening comes with three locks on it",
+   "link": "https://investinglive.com/stocks/intel-s-20-billion-china-ai-chip-opening-comes-with-three-locks-on-it/",
+   "summary": "Intel's share price suggests investors are giving export risk more weight than the potential sales. The next obvious catalyst is President Trump's decision on the chip bill, which could move Intel, Nvidia and AMD…",
+   "published": "2026-12-23T01:32:56.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "kous2g",
+   "title": "BOJ rate hikes won't stop at 1.75%, says Daiwa: March next, then 2%",
+   "link": "https://investinglive.com/central-banks/boj-rate-hikes-won-t-stop-at-1-75-says-daiwa-march-next-then-2/",
+   "summary": "Investors positioned for the BOJ to finish at 1.75% look most exposed, particularly in short- and medium-dated Japanese government bonds. The yen may gain only limited help from the prospect of slow, well-signalled…",
+   "published": "2026-12-23T01:16:56.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "6x2ux0",
+   "title": "PBOC sets USD/ CNY mid-point today at 6.7081 (vs. estimate at 6.7071)",
+   "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-mid-point-today-at-6-7081-vs-estimate-at-6-7071/",
+   "summary": "The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. More here . PBOC injects 117 billion yuan of overnight reverse repurchase operations, rate 1.25% 247 billion yuan of overnight…",
+   "published": "2026-12-23T01:15:46.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "102ikqm",
+   "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+   "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
+   "published": "2026-12-23T00:55:18.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
    "id": "1g0iyaw",
    "title": "Why TV prices are beating inflation",
    "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
@@ -21,130 +165,13 @@
    "category": "economy"
   },
   {
-   "id": "18t4185",
-   "title": "BOJ minutes: board united on more rate hikes in October, but split on how fast to go",
-   "link": "https://investinglive.com/central-banks/boj-minutes-board-united-on-more-rate-hikes-in-october-but-split-on-how-fast-to-go/",
-   "summary": "There is little here to reprice the yen or Japanese government bonds, as the October debate has already been overtaken by a hike. The more lasting signal is for longer-dated yields: if the board cannot agree where…",
-   "published": "2026-12-22T23:53:14.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "w8do1p",
-   "title": "Why is Bitcoin rising today? Inside the $4,000 rally ahead of a $12 billion options expiry",
-   "link": "https://investinglive.com/cryptocurrency/why-is-bitcoin-rising-today-inside-the-4-000-rally-ahead-of-a-12-billion-options-expiry/",
-   "summary": "Bitcoin jumps 9% in under three hours, but buyers lose their edge near $49,500 Trading volume rose as Bitcoin rallied, yet the gap between aggressive buying and selling narrowed by 88%. The next pullback could tell…",
-   "published": "2026-12-22T23:42:25.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1nv6eye",
-   "title": "Is AI making markets more fragile? UBS thinks so, but the evidence is mixed",
-   "link": "https://investinglive.com/education/is-ai-making-markets-more-fragile-ubs-thinks-so-but-the-evidence-is-mixed/",
-   "summary": "There is no trade to make on this theory alone, but it matters for managing risk. If large investors are more crowded than they look, a sell-off in the biggest shares could spread quickly and make diversification less…",
-   "published": "2026-12-22T23:32:45.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1p5za3y",
-   "title": "China chip group urges sanctions over US export bill, then removes its statement",
-   "link": "https://investinglive.com/stocks/china-chip-group-urges-sanctions-over-us-export-bill-then-removes-its-statement/",
-   "summary": "Chip equipment makers carry the clearest risk, squeezed between lost Chinese sales and possible penalties from Beijing. US-listed shares fell sharply on Tuesday as the bill headed to the White House, with Lam Research…",
-   "published": "2026-12-22T23:21:46.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "zikg8o",
-   "title": "Bitcoin tops $48,000 after AI quantum notes, but the threat has not been fixed",
-   "link": "https://investinglive.com/cryptocurrency/bitcoin-tops-48-000-after-ai-quantum-notes-but-the-threat-has-not-been-fixed/",
-   "summary": "The rebound looks specific to crypto: the Nasdaq Composite fell around 1.3% on Tuesday and the US 10-year yield held near 5%. ETF demand was split before the jump, with spot Bitcoin funds losing about $217 million on…",
-   "published": "2026-12-22T23:02:29.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "6o5xlp",
-   "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+   "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
    "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.",
    "published": "2026-12-22T23:02:28.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
-  },
-  {
-   "id": "1la066y",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-22T22:41:22.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "ex89kz",
-   "title": "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
-   "link": "https://investinglive.com/central-banks/bank-of-england-could-still-raise-rates-in-february-goldman-sachs-asset-management-says/",
-   "summary": "Markets already see a February increase as likely, so the bigger surprise would be another hold. That would probably weigh on the pound and pull down short-dated UK government bond yields, as happened at first in…",
-   "published": "2026-12-22T22:25:03.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1wdh76c",
-   "title": "Private survey of oil inventories shows a headline crude oil build vs. small draw expected",
-   "link": "https://investinglive.com/commodities/private-survey-of-oil-inventories-shows-a-headline-crude-oil-build-vs-small-draw-expected/",
-   "summary": "Headline crude showed a build of 2.5mn barrels Distillates a build 3.8mn bbls Gasoline +4.1 mn bbls --- Expectations I had seen centred on: Headline crude -0.3mn barrels Distillates +0.6 mn bbls Gasoline +1.8 mn ---…",
-   "published": "2026-12-22T22:16:47.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1tfr0v3",
-   "title": "investingLive Americas FX news wrap 22 Dec: It's a Wrap: AI stocks slide as Bitcoin and oil surge",
-   "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-22-dec-it-s-a-wrap-ai-stocks-slide-as-bitcoin-and-oil-surge/",
-   "summary": "US stocks fall as AI and chip stocks take another hit Crude oil surges 2.9% to its highest level since December 3 The US is paying for the AI boom. Two emerging markets own the bust The US treasury auctions of $13B of…",
-   "published": "2026-12-22T22:10:36.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "v8x1kg",
-   "title": "ICYMI: S&P cuts Nvidia's credit rating, why it matters for $118 billion of AI guarantees",
-   "link": "https://investinglive.com/stocks/icymi-s-p-cuts-nvidia-s-credit-rating-why-it-matters-for-118-billion-of-ai-guarantees/",
-   "summary": "Nvidia closed about 4.5% lower, but was already falling before S&P's announcement as chip stocks sold off on new US export-control legislation , which now awaits President Trump's decision. The bond market offers a…",
-   "published": "2026-12-22T21:49:53.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "185e19r",
-   "title": "US stocks fall as AI and chip stocks take another hit",
-   "link": "https://investinglive.com/stocks/us-stocks-fall-as-ai-and-chip-stocks-take-another-hit/",
-   "summary": "The major US stock indices closed lower, with the tech-heavy Nasdaq indices leading the way to the downside. The selling comes after the House of Representatives unanimously passed legislation tightening export…",
-   "published": "2026-12-22T21:36:29.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "g1e1jk",
-   "title": "BOJ minutes preview: three clues on how soon Japan's next rate hike could come",
-   "link": "https://investinglive.com/central-banks/boj-minutes-preview-three-clues-on-how-soon-japan-s-next-rate-hike-could-come/",
-   "summary": "The bar for a yen reaction looks high. USD/JPY is trading in the high 161s, not far below last week's peak just above 162, its highest since July's intervention, and one-week option volatility has dropped to its low…",
-   "published": "2026-12-22T21:22:21.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "c93vyb",
-   "title": "AUDUSD buyers make a play above 0.6500. Can the momentum continue?",
-   "link": "https://investinglive.com/technical-analysis/audusd-buyers-make-a-play-above-0-6500-can-the-momentum-continue/",
-   "summary": "The AUDUSD is trading higher for the fourth consecutive day after bottoming last Wednesday near 0.6375. The price is currently trading at 0.65026, as the buyers continue to chip away at the bearish bias that has…",
-   "published": "2026-12-22T20:47:10.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "1xf9lr2",
@@ -242,24 +269,6 @@
    "link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
    "published": "2026-12-22T13:00:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1852ecr",
-   "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
-   "link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense.",
-   "published": "2026-12-22T12:21:50.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1cj2yse",
-   "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-   "link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.",
-   "published": "2026-12-22T12:01:57.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
   },
@@ -368,15 +377,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
    "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
    "published": "2026-12-22T00:01:13.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "18d1slz",
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-   "published": "2026-12-21T22:46:57.000Z",
    "source": "BBC Business",
    "category": "economy"
   },
