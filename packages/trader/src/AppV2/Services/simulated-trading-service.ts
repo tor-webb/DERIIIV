@@ -67,9 +67,17 @@ export const getControlledSimulatedPayout = (
     if (contractType === 'DIGITMATCH') multiplier = 9;
     else if (contractType === 'DIGITDIFF') multiplier = 1.1;
     else if (contractType === 'DIGITOVER' && barrier !== undefined && barrier !== null) {
-        multiplier = Number((9.5 / Math.max(1, 9 - barrier)).toFixed(2));
+        const winningDigits = 9 - barrier;
+        if (!Number.isInteger(barrier) || barrier < 0 || barrier > 8 || winningDigits <= 0) {
+            throw new Error('DIGITOVER requires a digit barrier from 0 to 8.');
+        }
+        multiplier = Number((9.5 / winningDigits).toFixed(2));
     } else if (contractType === 'DIGITUNDER' && barrier !== undefined && barrier !== null) {
-        multiplier = Number((9.5 / Math.max(1, barrier)).toFixed(2));
+        const winningDigits = barrier;
+        if (!Number.isInteger(barrier) || barrier < 1 || barrier > 9 || winningDigits <= 0) {
+            throw new Error('DIGITUNDER requires a digit barrier from 1 to 9.');
+        }
+        multiplier = Number((9.5 / winningDigits).toFixed(2));
     }
     return Number((stake * multiplier).toFixed(2));
 };
