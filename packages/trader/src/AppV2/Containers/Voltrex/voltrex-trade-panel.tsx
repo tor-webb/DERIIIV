@@ -9,7 +9,6 @@ import type { useVoltrexTrader } from './use-voltrex-trader';
 import type { TStrategyId } from './voltrex-analysis';
 import { CATEGORIES, TCategoryId } from './voltrex-config';
 import { defaultDuration, TDurationUnit, TRiseFallSpec, validateDuration } from './voltrex-contracts';
-import type { TDigitStats } from './voltrex-digits';
 import { DEFAULT_ENTRY_SETTINGS } from './voltrex-entries';
 import { PRODUCT_IDS, productLabel, TProductId } from './voltrex-products';
 import { checkOrder, LIMITS, TRiskSettings, validateRisk } from './voltrex-risk';
@@ -24,8 +23,6 @@ type TProps = {
     onSelect: (symbol: string) => void;
     trader: TTrader;
     is_logged_in: boolean;
-    /** Digit statistics for a market, when they are being followed. */
-    getStats?: (symbol: string) => TDigitStats | null;
 };
 
 const money = (value: number, currency: string) => `${value.toFixed(2)} ${currency}`;
