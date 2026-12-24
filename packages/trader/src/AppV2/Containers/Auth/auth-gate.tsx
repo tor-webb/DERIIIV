@@ -113,7 +113,7 @@ const AuthGate = ({ children }: React.PropsWithChildren) => {
                     </div>
                 </div>
                 <div className='capital-simulation-global-notice' role='note'>
-                    <strong>Controlled simulation:</strong> live Deriv quotes are displayed, but wins and losses are influenced by an administrator-configured probability. Outcomes are not determined solely by market movements and are not genuine Deriv trading performance.
+                    <strong>Controlled simulation rollout:</strong> Live Bulk Trader now uses the Supabase Options Wallet and administrator-configured win probability with live Deriv quotes. Other trading modules have not yet been migrated and still use their existing Deriv execution path; do not place trades in those modules until their migration is complete.
                 </div>
                 <WalletActions session={session} onRefresh={refreshAccount} />
                 {account.isAdmin && <AdminDashboard session={session} />}
