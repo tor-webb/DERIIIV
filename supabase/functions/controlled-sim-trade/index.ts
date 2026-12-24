@@ -12,7 +12,7 @@ const DERIV_APP_ID = Deno.env.get("DERIV_APP_ID") ?? "16929";
 
 const DISCLOSURE_VERSION = "controlled-sim-v1";
 const ALLOWED_CONTRACTS = new Set([
-  "DIGITEVEN", "DIGITODD", "DIGITOVER", "DIGITUNDER", "DIGITMATCH", "DIGITDIFF",
+  "CALL", "PUT", "DIGITEVEN", "DIGITODD", "DIGITOVER", "DIGITUNDER", "DIGITMATCH", "DIGITDIFF",
 ]);
 const MAX_STAKE = 100000;
 const MAX_DURATION_TICKS = 100;
@@ -208,6 +208,9 @@ Deno.serve(async request => {
     if (["DIGITOVER", "DIGITUNDER", "DIGITMATCH", "DIGITDIFF"].includes(contract_type) &&
         (!Number.isInteger(barrierValue) || barrierValue! < 0 || barrierValue! > 9)) {
       return reply(request, 400, { error: "This contract requires a whole-number digit barrier from 0 to 9." });
+    }
+    if (["CALL", "PUT"].includes(contract_type) && barrierValue !== null) {
+      return reply(request, 400, { error: "Rise/Fall contracts do not use a digit barrier." });
     }
     if (typeof external_reference !== "string" || !/^[A-Za-z0-9_-]{12,80}$/.test(external_reference)) {
       return reply(request, 400, { error: "A valid unique trade reference is required." });
