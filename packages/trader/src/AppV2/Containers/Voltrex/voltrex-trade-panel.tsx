@@ -356,7 +356,7 @@ const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in, getStats 
 // ---------- auto trading ----------
 
 const AutoTrade = ({ rows, trader }: TProps) => {
-    const { snapshot, risk, is_virtual, updateAuto } = trader;
+    const { snapshot, risk, updateAuto } = trader;
     const [strategy, setStrategy] = React.useState<TStrategyId>('confluence');
     const [stake_text, setStakeText] = React.useState('1');
     const [categories, setCategories] = React.useState<TCategoryId[]>(['volatility']);
