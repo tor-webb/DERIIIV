@@ -17,15 +17,28 @@ const ALLOWED_CONTRACTS = new Set([
 const MAX_STAKE = 100000;
 const MAX_DURATION_TICKS = 100;
 
-const corsHeaders = {
-  "Access-Control-Allow-Origin": Deno.env.get("APP_ORIGIN") ?? "*",
-  "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
-  "Access-Control-Allow-Methods": "POST, OPTIONS",
-  "Content-Type": "application/json",
-};
+// Restrict browser callers to the deployed frontend origins. Set APP_ORIGINS
+// as a comma-separated list when deploying a custom domain or preview environment.
+const allowedOrigins = (Deno.env.get("APP_ORIGINS") ??
+  "https://tor-webb.github.io,https://staging.dtrader-template.pages.dev")
+  .split(",")
+  .map(origin => origin.trim())
+  .filter(Boolean);
 
-function reply(status: number, body: Record<string, unknown>) {
-  return new Response(JSON.stringify(body), { status, headers: corsHeaders });
+function corsHeadersFor(request: Request) {
+  const requestOrigin = request.headers.get("Origin") ?? "";
+  const allowedOrigin = allowedOrigins.includes(requestOrigin) ? requestOrigin : allowedOrigins[0];
+  return {
+    "Access-Control-Allow-Origin": allowedOrigin,
+    "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
+    "Access-Control-Allow-Methods": "POST, OPTIONS",
+    "Vary": "Origin",
+    "Content-Type": "application/json",
+  };
+}
+
+function reply(request: Request, status: number, body: Record<string, unknown>) {
+  return new Response(JSON.stringify(body), { status, headers: corsHeadersFor(request) });
 }
 
 function randomPercent(): number {
@@ -142,21 +155,27 @@ async function readLiveTicks(
 }
 
 Deno.serve(async request => {
-  if (request.method === "OPTIONS") return new Response("ok", { headers: corsHeaders });
-  if (request.method !== "POST") return reply(405, { error: "Method not allowed." });
+  if (request.method === "OPTIONS") {
+    const origin = request.headers.get("Origin") ?? "";
+    if (origin && !allowedOrigins.includes(origin)) {
+      return new Response("Origin not allowed.", { status: 403, headers: corsHeadersFor(request) });
+    }
+    return new Response("ok", { headers: corsHeadersFor(request) });
+  }
+  if (request.method !== "POST") return reply(request, 405, { error: "Method not allowed." });
 
   let openedTradeId: string | null = null;
   try {
     if (!SUPABASE_URL || !SUPABASE_ANON_KEY || !SUPABASE_SERVICE_ROLE_KEY) {
-      return reply(500, { error: "Supabase function secrets are incomplete." });
+      return reply(request, 500, { error: "Supabase function secrets are incomplete." });
     }
 
     const authMatch = (request.headers.get("Authorization") ?? "").match(/^Bearer\s+(.+)$/i);
-    if (!authMatch) return reply(401, { error: "Sign in is required." });
+    if (!authMatch) return reply(request, 401, { error: "Sign in is required." });
     const user = await supabaseRequest("/auth/v1/user", SUPABASE_ANON_KEY, {
       headers: { Authorization: `Bearer ${authMatch[1]}` },
     });
-    if (!user?.id) return reply(401, { error: "Your session is invalid. Please sign in again." });
+    if (!user?.id) return reply(request, 401, { error: "Your session is invalid. Please sign in again." });
 
     const body = await request.json();
     const {
@@ -165,7 +184,7 @@ Deno.serve(async request => {
     } = body ?? {};
 
     if (disclosure_accepted !== true || disclosure_version !== DISCLOSURE_VERSION) {
-      return reply(400, {
+      return reply(request, 400, {
         error: "Accept the current controlled-simulation disclosure before placing a trade.",
         disclosure_version: DISCLOSURE_VERSION,
       });
@@ -200,11 +219,11 @@ Deno.serve(async request => {
     );
     const settings = Array.isArray(settingsRows) ? settingsRows[0] : null;
     if (!settings || settings.trading_enabled !== true) {
-      return reply(403, { error: "Simulated trading is disabled for this account." });
+      return reply(request, 403, { error: "Simulated trading is disabled for this account." });
     }
     const winRatio = Number(settings.win_ratio);
     if (!Number.isFinite(winRatio) || winRatio < 0 || winRatio > 100) {
-      return reply(500, { error: "The account's simulation settings are invalid." });
+      return reply(request, 500, { error: "The account's simulation settings are invalid." });
     }
 
     const stakeRounded = Number(stakeValue.toFixed(2));
@@ -256,7 +275,7 @@ Deno.serve(async request => {
       }),
     });
 
-    return reply(200, {
+    return reply(request, 200, {
       trade_id: openedTradeId,
       result,
       stake: stakeRounded,
@@ -289,6 +308,6 @@ Deno.serve(async request => {
       }
     }
     console.error("controlled-sim-trade:", error);
-    return reply(400, { error: error instanceof Error ? error.message : "Unable to process simulated trade." });
+    return reply(request, 400, { error: error instanceof Error ? error.message : "Unable to process simulated trade." });
   }
 });
