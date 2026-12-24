@@ -30,7 +30,7 @@ export type TExecutorOptions = {
     max_resubscribes?: number;
     /** Sell at the market price after this long. Off when not set. */
     max_hold_ms?: number;
-    onBought: (info: { contract_id: number; buy_price: number; payout: number }) => void;
+    onBought: (info: { contract_id: number; buy_price: number; payout: number; is_simulated?: boolean }) => void;
     onProgress?: (info: { profit: number; bid_price: number; entry_spot: string }) => void;
     onEnd: (end: TExecutorEnd) => void;
     onLog: (level: 'info' | 'success' | 'warn' | 'error', message: string) => void;
