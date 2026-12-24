@@ -112,6 +112,9 @@ const AuthGate = ({ children }: React.PropsWithChildren) => {
                         <button type='button' onClick={() => void logout()}>Sign out</button>
                     </div>
                 </div>
+                <div className='capital-simulation-global-notice' role='note'>
+                    <strong>Controlled simulation:</strong> live Deriv quotes are displayed, but wins and losses are influenced by an administrator-configured probability. Outcomes are not determined solely by market movements and are not genuine Deriv trading performance.
+                </div>
                 <WalletActions session={session} onRefresh={refreshAccount} />
                 {account.isAdmin && <AdminDashboard session={session} />}
                 {children}
