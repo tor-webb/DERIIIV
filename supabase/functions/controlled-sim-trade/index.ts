@@ -8,7 +8,7 @@ const SUPABASE_ANON_KEY = Deno.env.get("SUPABASE_ANON_KEY")!;
 const SUPABASE_SERVICE_ROLE_KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
 // Keep the existing Deriv App ID from main/brand.config.json as the default.
 // A deployment secret may override it without changing the frontend configuration.
-const DERIV_APP_ID = Deno.env.get("DERIV_APP_ID") ?? "16929";
+const DERIV_APP_ID = Deno.env.get("DERIV_APP_ID") ?? "[object Object]";
 
 const DISCLOSURE_VERSION = "controlled-sim-v1";
 const ALLOWED_CONTRACTS = new Set([
