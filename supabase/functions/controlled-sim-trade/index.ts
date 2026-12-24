@@ -190,27 +190,27 @@ Deno.serve(async request => {
       });
     }
     if (typeof market_symbol !== "string" || !/^[A-Za-z0-9_]{2,32}$/.test(market_symbol)) {
-      return reply(400, { error: "Invalid market symbol." });
+      return reply(request, 400, { error: "Invalid market symbol." });
     }
     if (typeof contract_type !== "string" || !ALLOWED_CONTRACTS.has(contract_type)) {
-      return reply(400, { error: "Unsupported simulated contract type." });
+      return reply(request, 400, { error: "Unsupported simulated contract type." });
     }
 
     const stakeValue = Number(stake);
     const duration = Number(duration_ticks);
     const barrierValue = barrier === null || barrier === undefined || barrier === "" ? null : Number(barrier);
     if (!Number.isFinite(stakeValue) || stakeValue <= 0 || stakeValue > MAX_STAKE) {
-      return reply(400, { error: `Stake must be greater than zero and no more than ${MAX_STAKE}.` });
+      return reply(request, 400, { error: `Stake must be greater than zero and no more than ${MAX_STAKE}.` });
     }
     if (!Number.isInteger(duration) || duration < 1 || duration > MAX_DURATION_TICKS) {
-      return reply(400, { error: `Duration must be between 1 and ${MAX_DURATION_TICKS} ticks.` });
+      return reply(request, 400, { error: `Duration must be between 1 and ${MAX_DURATION_TICKS} ticks.` });
     }
     if (["DIGITOVER", "DIGITUNDER", "DIGITMATCH", "DIGITDIFF"].includes(contract_type) &&
         (!Number.isInteger(barrierValue) || barrierValue! < 0 || barrierValue! > 9)) {
-      return reply(400, { error: "This contract requires a whole-number digit barrier from 0 to 9." });
+      return reply(request, 400, { error: "This contract requires a whole-number digit barrier from 0 to 9." });
     }
     if (typeof external_reference !== "string" || !/^[A-Za-z0-9_-]{12,80}$/.test(external_reference)) {
-      return reply(400, { error: "A valid unique trade reference is required." });
+      return reply(request, 400, { error: "A valid unique trade reference is required." });
     }
 
     const settingsRows = await supabaseRequest(
