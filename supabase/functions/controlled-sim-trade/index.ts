@@ -52,10 +52,12 @@ function payoutFor(contract: string, stake: number, barrier: number | null): num
   if (contract === "DIGITMATCH") multiplier = 9;
   else if (contract === "DIGITDIFF") multiplier = 1.1;
   else if (contract === "DIGITOVER" && barrier !== null) {
-    const winningDigits = Math.max(1, 9 - barrier);
+    const winningDigits = 9 - barrier;
+    if (winningDigits <= 0) throw new Error("DIGITOVER barrier 9 has no possible winning digit.");
     multiplier = Number((9.5 / winningDigits).toFixed(2));
   } else if (contract === "DIGITUNDER" && barrier !== null) {
-    const winningDigits = Math.max(1, barrier);
+    const winningDigits = barrier;
+    if (winningDigits <= 0) throw new Error("DIGITUNDER barrier 0 has no possible winning digit.");
     multiplier = Number((9.5 / winningDigits).toFixed(2));
   }
   return Number((stake * multiplier).toFixed(2));
@@ -165,6 +167,7 @@ Deno.serve(async request => {
   if (request.method !== "POST") return reply(request, 405, { error: "Method not allowed." });
 
   let openedTradeId: string | null = null;
+  let duplicateTrade: any = null;
   try {
     if (!SUPABASE_URL || !SUPABASE_ANON_KEY || !SUPABASE_SERVICE_ROLE_KEY) {
       return reply(request, 500, { error: "Supabase function secrets are incomplete." });
@@ -231,9 +234,8 @@ Deno.serve(async request => {
 
     const stakeRounded = Number(stakeValue.toFixed(2));
     const potentialPayout = payoutFor(contract_type, stakeRounded, barrierValue);
-    const isWin = randomPercent() < winRatio;
     const tradeTicks = await readLiveTicks(market_symbol, duration, async entryPrice => {
-      const opened = await supabaseRequest("/rest/v1/rpc/open_simulated_trade", SUPABASE_SERVICE_ROLE_KEY, {
+      const opened = await supabaseRequest("/rest/v1/rpc/open_controlled_simulated_trade", SUPABASE_SERVICE_ROLE_KEY, {
         method: "POST",
         body: JSON.stringify({
           p_user_id: user.id,
@@ -254,10 +256,17 @@ Deno.serve(async request => {
           },
         }),
       });
-      if (typeof opened !== "string") throw new Error("Could not create the simulated trade.");
-      openedTradeId = opened;
+      if (!opened || typeof opened.trade_id !== "string" || typeof opened.created !== "boolean") {
+        throw new Error("Could not create or identify the simulated trade.");
+      }
+      if (!opened.created) {
+        duplicateTrade = opened;
+        throw new Error("This trade reference has already been used.");
+      }
+      openedTradeId = opened.trade_id;
     });
 
+    const isWin = randomPercent() < winRatio;
     const result = isWin ? "won" : "lost";
     const payout = isWin ? potentialPayout : 0;
     const balance = await supabaseRequest("/rest/v1/rpc/settle_simulated_trade", SUPABASE_SERVICE_ROLE_KEY, {
@@ -294,6 +303,46 @@ Deno.serve(async request => {
       notice: "This outcome was determined by the configured simulation probability, not solely by market movement.",
     });
   } catch (error) {
+    // A repeated reference must never be treated as a new trade. Return the
+    // original settled result, or tell the caller the original is still pending.
+    if (duplicateTrade) {
+      const originalResult = String(duplicateTrade.result ?? "");
+      if (originalResult === "pending" || originalResult === "open") {
+        return reply(request, 409, {
+          error: "A trade with this reference is already in progress.",
+          trade_id: duplicateTrade.trade_id,
+          result: originalResult,
+          idempotent_replay: true,
+        });
+      }
+      if (["won", "lost", "cancelled"].includes(originalResult)) {
+        const walletRows = await supabaseRequest(
+          `/rest/v1/user_wallets?user_id=eq.${encodeURIComponent(user.id)}&wallet_type=eq.options&select=balance&limit=1`,
+          SUPABASE_SERVICE_ROLE_KEY,
+        );
+        const currentBalance = Array.isArray(walletRows) && walletRows.length
+          ? Number(walletRows[0].balance)
+          : null;
+        const originalPayout = Number(duplicateTrade.payout ?? 0);
+        const originalStake = Number(duplicateTrade.stake ?? 0);
+        return reply(request, 200, {
+          trade_id: duplicateTrade.trade_id,
+          result: originalResult,
+          stake: originalStake,
+          payout: originalPayout,
+          profit: originalResult === "cancelled" ? 0 : Number((originalPayout - originalStake).toFixed(2)),
+          entry_price: duplicateTrade.entry_price === null ? null : Number(duplicateTrade.entry_price),
+          exit_price: duplicateTrade.exit_price === null ? null : Number(duplicateTrade.exit_price),
+          duration_ticks: Number(duplicateTrade.duration_ticks),
+          configured_win_ratio: duplicateTrade.metadata?.configured_win_ratio ?? null,
+          options_wallet_balance: currentBalance,
+          simulation_mode: "controlled_probability",
+          disclosure_version: duplicateTrade.metadata?.disclosure_version ?? DISCLOSURE_VERSION,
+          idempotent_replay: true,
+          notice: "This is the original trade result. No new trade or wallet debit was created.",
+        });
+      }
+    }
     if (openedTradeId) {
       try {
         await supabaseRequest("/rest/v1/rpc/settle_simulated_trade", SUPABASE_SERVICE_ROLE_KEY, {
