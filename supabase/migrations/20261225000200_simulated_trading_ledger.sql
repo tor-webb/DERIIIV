@@ -71,7 +71,7 @@ begin
         raise exception 'Invalid stake, entry price or duration';
     end if;
 
-    if p_contract_type not in (
+    if p_contract_type is null or p_contract_type not in (
         'DIGITEVEN', 'DIGITODD', 'DIGITOVER', 'DIGITUNDER',
         'DIGITMATCH', 'DIGITDIFF'
     ) then
@@ -238,6 +238,10 @@ begin
         settled_at = now(),
         metadata = coalesce(metadata, '{}'::jsonb) || coalesce(p_metadata, '{}'::jsonb)
     where id = v_trade.id;
+
+    select balance into v_balance
+    from public.user_wallets
+    where user_id = v_trade.user_id and wallet_type = 'options';
 
     return v_balance;
 end;
