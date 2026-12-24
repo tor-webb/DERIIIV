@@ -48,3 +48,12 @@
     strong { margin-left: 6px; color: #fff; }
     button { border: 1px solid #555b66; border-radius: 6px; padding: 6px 10px; background: transparent; color: white; cursor: pointer; }
 }
+
+.capital-wallet-actions { display: flex; justify-content: flex-end; gap: 12px; align-items: flex-start; padding: 10px 18px; background: #121722; border-bottom: 1px solid #303744; color: #e5e7eb; }
+.capital-wallet-actions form { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; margin: 0; }
+.capital-wallet-actions label { display: grid; gap: 4px; color: #b9bec8; font-size: 11px; }
+.capital-wallet-actions input, .capital-wallet-actions select { min-height: 34px; padding: 6px 8px; border: 1px solid #424958; border-radius: 5px; background: #0b0f15; color: white; }
+.capital-wallet-actions button { min-height: 34px; padding: 6px 12px; border: 0; border-radius: 5px; background: #d5ad64; color: #17130c; font-weight: 700; }
+.capital-wallet-actions p { margin: 5px 0; color: #a9e3b7; font-size: 11px; }
+.capital-wallet-actions__pair { display: flex; gap: 8px; }
+@media (max-width: 700px) { .capital-wallet-actions { justify-content: flex-start; flex-direction: column; } .capital-wallet-actions form { align-items: stretch; flex-direction: column; width: 100%; } .capital-wallet-actions form > label { width: 100%; } }
