@@ -131,7 +131,7 @@ Deno.serve(async request => {
       return reply(500, { error: "Supabase function secrets are incomplete." });
     }
 
-    const authMatch = (request.headers.get("Authorization") ?? "").match(/^Bearer\\s+(.+)$/i);
+    const authMatch = (request.headers.get("Authorization") ?? "").match(/^Bearer\s+(.+)$/i);
     if (!authMatch) return reply(401, { error: "Sign in is required." });
     const user = await supabaseRequest("/auth/v1/user", SUPABASE_ANON_KEY, {
       headers: { Authorization: `Bearer ${authMatch[1]}` },
