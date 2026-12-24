@@ -113,7 +113,7 @@ const AuthGate = ({ children }: React.PropsWithChildren) => {
                     </div>
                 </div>
                 <WalletActions session={session} onRefresh={refreshAccount} />
-                {account.isAdmin && <AdminDashboard session={session} />
+                {account.isAdmin && <AdminDashboard session={session} />}
                 {children}
             </>
         );
