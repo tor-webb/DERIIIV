@@ -139,7 +139,10 @@ export const useLiveTrader = (disclosureAccepted: boolean) => {
                     setTradingEnabled(account.tradingEnabled === true);
                 }
             } catch {
-                if (alive) setOptionsBalance(0);
+                if (alive) {
+                    setOptionsBalance(0);
+                    setTradingEnabled(false);
+                }
             }
         };
         void refreshBalance();
