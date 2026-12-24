@@ -71,6 +71,7 @@ const createControlledExecutor = (
                         contract_id: contractId,
                         buy_price: result.stake,
                         payout: result.payout,
+                        is_simulated: true,
                     });
                     options.onProgress?.({
                         profit: result.profit,
