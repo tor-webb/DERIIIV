@@ -165,7 +165,7 @@ export const useLiveTrader = (disclosureAccepted: boolean) => {
                 getBalance: () => balance.current,
                 onChange: setSnapshot,
                 createExecutor: opts =>
-                    createControlledExecutor(opts, disclosureAccepted, setOptionsBalance),
+                    createControlledExecutor(opts, disclosureAcceptedRef.current, setOptionsBalance),
             });
         }
         return trader.current;
