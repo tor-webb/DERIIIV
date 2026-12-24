@@ -53,7 +53,8 @@ const AppShell = observer(() => {
         isMobile &&
         (location.pathname === routes.index || MOBILE_NAV_ROUTES.some(route => location.pathname.startsWith(route)));
 
-    return (\n        <AuthGate>
+    return (
+        <AuthGate>
         <div
             className={classNames('app-shell', {
                 'app-shell--has-top-nav': !isMobile,
