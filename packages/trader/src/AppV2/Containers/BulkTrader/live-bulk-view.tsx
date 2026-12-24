@@ -104,22 +104,10 @@ const LiveBulkView = observer(() => {
         });
     };
 
-    /** The rules of the chosen contract, in the words of the digit that is picked. */
-    const modeRule = () => {
-        if (mode === 'even_odd') {
-            return localize(
-                'Even wins if the last digit of the final tick is 0, 2, 4, 6 or 8. Odd wins on 1, 3, 5, 7 or 9.'
-            );
-        }
-        if (mode === 'over_under') {
-            return localize(
-                'Over wins if the last digit of the final tick is higher than your digit, Under if it is lower. Your digit itself wins for neither side.'
-            );
-        }
-        return localize(
-            'Matches wins if the last digit of the final tick is your digit. Differs wins if it is any other digit.'
-        );
-    };
+    /** Explains that live digit patterns are informational, not the simulated outcome trigger. */
+    const modeRule = () => localize(
+        'Live market digits are shown for reference only. In this controlled simulation, wins and losses are determined by your administrator-configured probability, not by whether the displayed digit matches this selection.'
+    );
 
     /** Why the buttons are off for a reason the user can fix or wait out (a demo-account problem has its own banner). */
     const blockedReason = (): string | null => {
@@ -385,7 +373,7 @@ const LiveBulkView = observer(() => {
                                 <span className='live-bulk__action-odds' data-testid={`dt_live_wins_${index}`}>
                                     {side_problems[index]
                                         ? localize('Not offered for this digit')
-                                        : localize('Wins on {{digits}}', {
+                                        : localize('Market reference digits: {{digits}}', {
                                               digits: winningDigits(side.contract_type, barrier_value).join(' '),
                                           })}
                                 </span>
@@ -398,7 +386,7 @@ const LiveBulkView = observer(() => {
                                     })}
                                 </span>
                                 <span className='live-bulk__action-share' data-testid={`dt_live_share_${index}`}>
-                                    {shares[index].toFixed(2)}%
+                                    {localize('Recent market share: {{share}}%', { share: shares[index].toFixed(2) })}
                                 </span>
                             </button>
                         ))}
