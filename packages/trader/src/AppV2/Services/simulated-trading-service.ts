@@ -56,3 +56,20 @@ export const placeControlledSimulatedTrade = async (
     if (!response.ok) throw new Error(data?.error || data?.message || 'The simulated trade could not be completed.');
     return data as TControlledTradeResult;
 };
+
+/** Display-only payout estimate. The Edge Function repeats this calculation authoritatively. */
+export const getControlledSimulatedPayout = (
+    contractType: TControlledTradeRequest['contract_type'],
+    stake: number,
+    barrier?: number | null
+): number => {
+    let multiplier = 1.95;
+    if (contractType === 'DIGITMATCH') multiplier = 9;
+    else if (contractType === 'DIGITDIFF') multiplier = 1.1;
+    else if (contractType === 'DIGITOVER' && barrier !== undefined && barrier !== null) {
+        multiplier = Number((9.5 / Math.max(1, 9 - barrier)).toFixed(2));
+    } else if (contractType === 'DIGITUNDER' && barrier !== undefined && barrier !== null) {
+        multiplier = Number((9.5 / Math.max(1, barrier)).toFixed(2));
+    }
+    return Number((stake * multiplier).toFixed(2));
+};
