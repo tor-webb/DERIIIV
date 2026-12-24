@@ -109,21 +109,23 @@ const createControlledExecutor = (
 /** Gives the page a Supabase-backed simulated trader for the signed-in Capital FX account. */
 export const useLiveTrader = (disclosureAccepted: boolean) => {
     const { client } = useStore();
-    const session = getSession();
-    const loginid = session?.user.id ?? '';
+    const loginid = getSession()?.user.id ?? '';
     const currency = client.currency || 'USD';
-    const is_virtual = !!session;
+    const is_virtual = !!loginid;
 
     const [optionsBalance, setOptionsBalance] = React.useState(0);
     const [winRatio, setWinRatio] = React.useState(80);
     const [tradingEnabled, setTradingEnabled] = React.useState(false);
     const balance = React.useRef(optionsBalance);
     balance.current = optionsBalance;
+    const disclosureAcceptedRef = React.useRef(disclosureAccepted);
+    disclosureAcceptedRef.current = disclosureAccepted;
 
     React.useEffect(() => {
         let alive = true;
         const refreshBalance = async () => {
-            if (!session) {
+            const activeSession = getSession();
+            if (!activeSession || activeSession.user.id !== loginid) {
                 if (alive) {
                     setOptionsBalance(0);
                     setTradingEnabled(false);
@@ -131,7 +133,7 @@ export const useLiveTrader = (disclosureAccepted: boolean) => {
                 return;
             }
             try {
-                const account = await loadAccount(session);
+                const account = await loadAccount(activeSession);
                 const optionsWallet = account.wallets.find(wallet => wallet.wallet_type === 'options');
                 if (alive) {
                     setOptionsBalance(Number(optionsWallet?.balance ?? 0));
@@ -167,7 +169,7 @@ export const useLiveTrader = (disclosureAccepted: boolean) => {
             });
         }
         return trader.current;
-    }, [currency, is_virtual, disclosureAccepted]);
+    }, [currency, is_virtual]);
 
     React.useEffect(
         () => () => {
@@ -175,7 +177,7 @@ export const useLiveTrader = (disclosureAccepted: boolean) => {
             trader.current = null;
             setSnapshot(EMPTY);
         },
-        [loginid, is_virtual, currency, disclosureAccepted]
+        [loginid, is_virtual, currency]
     );
 
     const place = React.useCallback((order: TLiveOrder): TPlaceResult => ensure().place(order), [ensure]);
