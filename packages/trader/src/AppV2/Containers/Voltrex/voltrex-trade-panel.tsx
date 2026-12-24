@@ -11,10 +11,8 @@ import { CATEGORIES, TCategoryId } from './voltrex-config';
 import { defaultDuration, TDurationUnit, TRiseFallSpec, validateDuration } from './voltrex-contracts';
 import type { TDigitStats } from './voltrex-digits';
 import { DEFAULT_ENTRY_SETTINGS } from './voltrex-entries';
-import VoltrexProductTrade from './voltrex-product-trade';
 import { PRODUCT_IDS, productLabel, TProductId } from './voltrex-products';
 import { checkOrder, LIMITS, TRiskSettings, validateRisk } from './voltrex-risk';
-import { EMPTY_SPECS } from './voltrex-specs';
 import ControlledSimulationDisclosure from '../Auth/controlled-simulation-disclosure';
 import { placeControlledSimulatedTrade } from '../../Services/simulated-trading-service';
 
@@ -90,7 +88,7 @@ const EmergencyBar = ({ trader }: { trader: TTrader }) => {
 // ---------- manual trade ----------
 
 const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in, getStats }: TProps) => {
-    const { snapshot, risk, currency, is_virtual, getSpec } = trader;
+    const { snapshot, risk, currency, getSpec } = trader;
     const [product, setProduct] = React.useState<TProductId>('rise_fall');
     const [stake_text, setStakeText] = React.useState('1');
     const [unit, setUnit] = React.useState<TDurationUnit>('t');
@@ -132,7 +130,6 @@ const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in, getStats 
     const duration_problem = spec ? validateDuration(spec, unit, duration) : null;
     const risk_problem = checkOrder(risk, snapshot.risk, { stake, source: 'manual' });
 
-    const last_manual = snapshot.trades.find(trade => trade.source === 'manual');
     const ready = is_logged_in && disclosureAccepted && !!row && !!spec && unit === 't' && duration >= 1 && duration <= 100 && !duration_problem && !risk_problem && !snapshot.risk.emergency_stop && row.is_open;
 
     const confirm = async () => {
@@ -217,13 +214,9 @@ const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in, getStats 
             </label>
 
             {product !== 'rise_fall' && (
-                <VoltrexProductTrade
-                    product={product}
-                    row={row}
-                    trader={trader}
-                    is_logged_in={is_logged_in}
-                    stats={selected && getStats ? getStats(selected) : null}
-                />
+                <p className='voltrex__alert' data-testid='voltrex-product-unavailable'>
+                    {localize('This contract type is not yet connected to the controlled-simulation wallet. It is disabled here to prevent an unintended Deriv purchase.')}
+                </p>
             )}
 
             {product === 'rise_fall' && (
@@ -355,14 +348,7 @@ const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in, getStats 
                     )}
                 </>
             )}
-            {last_manual && (
-                <p className='voltrex__muted' data-testid='voltrex-manual-status'>
-                    {localize('Latest manual trade: {{name}}, {{status}}', {
-                        name: last_manual.name,
-                        status: last_manual.status,
-                    })}
-                </p>
-            )}
+
         </div>
     );
 };
@@ -425,7 +411,7 @@ const AutoTrade = ({ rows, trader }: TProps) => {
                     {state === 'paused' && localize('PAUSED')}
                 </span>
             </h3>
-            {!is_virtual && (
+            {(
                 <p className='voltrex__alert' data-testid='voltrex-auto-demo-only'>
                     {localize(
                         'Voltrex auto-trading is temporarily disabled while its execution adapter is migrated to the controlled-simulation backend. No automatic orders will be sent.'
