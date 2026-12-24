@@ -1,10 +1,8 @@
 import React from 'react';
 import classNames from 'classnames';
 
-import { WS } from '@deriv/shared';
 import { localize } from '@deriv-com/translations';
 
-import { createWsBotApi } from '../BotBuilder/Engine/ws-adapter';
 
 import type { TScanRow } from './use-voltrex-scanner';
 import type { useVoltrexTrader } from './use-voltrex-trader';
@@ -91,72 +89,6 @@ const EmergencyBar = ({ trader }: { trader: TTrader }) => {
 
 // ---------- manual trade ----------
 
-type TQuote = { status: 'idle' | 'loading' | 'ready' | 'error'; ask_price?: number; payout?: number; message?: string };
-
-const useQuote = (
-    symbol: string | null,
-    side: 'CALL' | 'PUT',
-    stake: number,
-    unit: TDurationUnit,
-    duration: number,
-    currency: string,
-    enabled: boolean
-): TQuote => {
-    const [quote, setQuote] = React.useState<TQuote>({ status: 'idle' });
-    React.useEffect(() => {
-        if (!enabled || !symbol || !(stake > 0) || !Number.isInteger(duration)) {
-            setQuote({ status: 'idle' });
-            return undefined;
-        }
-        setQuote({ status: 'loading' });
-        let subscription: { unsubscribe: () => void } | null = null;
-        let active = true;
-        // a short wait, so typing a stake does not send a request for every key press
-        const timer = setTimeout(() => {
-            try {
-                subscription = createWsBotApi(WS).subscribeProposal(
-                    {
-                        amount: stake,
-                        basis: 'stake',
-                        contract_type: side,
-                        currency,
-                        underlying_symbol: symbol,
-                        duration,
-                        duration_unit: unit,
-                    },
-                    response => {
-                        if (!active) return;
-                        if (response?.error || !response?.proposal) {
-                            setQuote({
-                                status: 'error',
-                                message: response?.error?.message ?? localize('No price was returned.'),
-                            });
-                            return;
-                        }
-                        setQuote({
-                            status: 'ready',
-                            ask_price: Number(response.proposal.ask_price),
-                            payout: Number(response.proposal.payout),
-                        });
-                    }
-                );
-            } catch {
-                if (active) setQuote({ status: 'error', message: localize('The price could not be requested.') });
-            }
-        }, 500);
-        return () => {
-            active = false;
-            clearTimeout(timer);
-            try {
-                subscription?.unsubscribe();
-            } catch {
-                // already closed
-            }
-        };
-    }, [symbol, side, stake, unit, duration, currency, enabled]);
-    return quote;
-};
-
 const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in, getStats }: TProps) => {
     const { snapshot, risk, currency, is_virtual, getSpec } = trader;
     const [product, setProduct] = React.useState<TProductId>('rise_fall');
@@ -199,9 +131,6 @@ const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in, getStats 
 
     const duration_problem = spec ? validateDuration(spec, unit, duration) : null;
     const risk_problem = checkOrder(risk, snapshot.risk, { stake, source: 'manual' });
-    const can_quote = !!spec && !duration_problem && stake > 0 && stake <= risk.max_stake && !!row?.is_open;
-    const rise = useQuote(selected, 'CALL', stake, unit, duration, currency, can_quote && unit === 't');
-    const fall = useQuote(selected, 'PUT', stake, unit, duration, currency, can_quote && unit === 't');
 
     const last_manual = snapshot.trades.find(trade => trade.source === 'manual');
     const ready = is_logged_in && disclosureAccepted && !!row && !!spec && unit === 't' && duration >= 1 && duration <= 100 && !duration_problem && !risk_problem && !snapshot.risk.emergency_stop && row.is_open;
@@ -242,14 +171,6 @@ const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in, getStats 
             setBusy(false);
             setConfirming(null);
         }
-    };
-
-    const quote_text = (quote: TQuote) => {
-        if (quote.status === 'ready' && quote.payout !== undefined) {
-            return localize('Payout {{payout}}', { payout: money(quote.payout, currency) });
-        }
-        if (quote.status === 'loading') return localize('Getting price…');
-        return quote.status === 'error' ? quote.message : '';
     };
 
     return (
