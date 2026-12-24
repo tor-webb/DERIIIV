@@ -17,7 +17,7 @@ export type TControlledTradeResult = {
     payout: number;
     profit: number;
     entry_price: number;
-    exit_price: number;
+    exit_price: number | null;
     duration_ticks: number;
     configured_win_ratio: number;
     options_wallet_balance: number;
