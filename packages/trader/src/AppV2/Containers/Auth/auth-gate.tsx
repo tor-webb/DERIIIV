@@ -11,6 +11,7 @@ import {
 } from 'AppV2/Services/auth-service';
 
 import AdminDashboard from './admin-dashboard';
+import WalletActions from './wallet-actions';
 
 import './auth-gate.scss';
 
@@ -81,7 +82,7 @@ const AuthGate = ({ children }: React.PropsWithChildren) => {
         }
     };
 
-    const logout = async () => {
+    const refreshAccount = React.useCallback(async () => {\n        if (!session) return;\n        setAccount(await loadAccount(session));\n    }, [session]);\n\n    const logout = async () => {
         await signOut();
         setSession(null);
         setAccount(null);
@@ -106,7 +107,7 @@ const AuthGate = ({ children }: React.PropsWithChildren) => {
                         <button type='button' onClick={() => void logout()}>Sign out</button>
                     </div>
                 </div>
-                {account.isAdmin && <AdminDashboard session={session} />}
+                <WalletActions session={session} onRefresh={refreshAccount} />\n                {account.isAdmin && <AdminDashboard session={session} />
                 {children}
             </>
         );
