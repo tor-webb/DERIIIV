@@ -12,7 +12,7 @@ The endpoint supports:
 - Atomic Options Wallet stake reservation, payout and cancellation refund.
 - Mandatory `controlled-sim-v1` disclosure acceptance.
 
-The existing Deriv App ID is read from the same `brand.config.json` configuration used by `main`. Set `DERIV_APP_ID` as a Supabase secret only if you want deployment configuration to override the repository fallback.
+The existing Deriv App ID is `16929`, matching `brand.config.json` in `main`. The Edge Function uses that numeric fallback; set `DERIV_APP_ID` as a Supabase secret only if you want deployment configuration to override it.
 
 ## Apply the next database migration
 
@@ -30,11 +30,11 @@ Supabase provides its standard project URL and keys to Edge Functions. Confirm t
 
 Never put the service-role key in frontend code.
 
-## Not yet complete
+## Voltrex frontend status
 
-Backend acceptance of CALL/PUT does not mean the Voltrex UI has been migrated. Voltrex manual and automatic order execution still use the existing Deriv purchase engine. Do not advertise Voltrex as controlled simulation or enable it for wallet-funded simulated trading until its UI, manual orders, auto runner, history and disclosure are all wired to the Supabase service.
+The Voltrex manual Rise/Fall panel now calls the controlled-simulation service directly for tick durations (1–100 ticks), requires explicit disclosure acceptance, and reports the configured probability and Options Wallet balance returned by Supabase. It no longer sends a Deriv purchase for those manual Rise/Fall orders. The Deriv proposal-price subscription was removed from this path; Deriv supplies live ticks to the Edge Function only.
 
-Touch/No Touch, Accumulators and Multipliers are also not supported by the controlled endpoint yet.
+Voltrex auto-trading is deliberately disabled until its scanner/runner can execute through the same Supabase ledger. Other Voltrex products are blocked in the panel rather than falling through to the legacy Deriv purchase engine. Touch/No Touch, Accumulators and Multipliers are not supported by the controlled endpoint yet. The wider Voltrex history/activity and balance display still need integration with the Supabase ledger before the entire page can be described as migrated.
 
 ## Validation required before production
 
