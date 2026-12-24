@@ -1,22 +1,19 @@
 import React from 'react';
 import classNames from 'classnames';
 
-import { WS } from '@deriv/shared';
 import { localize } from '@deriv-com/translations';
 
-import { createWsBotApi } from '../BotBuilder/Engine/ws-adapter';
 
 import type { TScanRow } from './use-voltrex-scanner';
 import type { useVoltrexTrader } from './use-voltrex-trader';
 import type { TStrategyId } from './voltrex-analysis';
 import { CATEGORIES, TCategoryId } from './voltrex-config';
 import { defaultDuration, TDurationUnit, TRiseFallSpec, validateDuration } from './voltrex-contracts';
-import type { TDigitStats } from './voltrex-digits';
 import { DEFAULT_ENTRY_SETTINGS } from './voltrex-entries';
-import VoltrexProductTrade from './voltrex-product-trade';
 import { PRODUCT_IDS, productLabel, TProductId } from './voltrex-products';
 import { checkOrder, LIMITS, TRiskSettings, validateRisk } from './voltrex-risk';
-import { EMPTY_SPECS } from './voltrex-specs';
+import ControlledSimulationDisclosure from '../Auth/controlled-simulation-disclosure';
+import { placeControlledSimulatedTrade } from '../../Services/simulated-trading-service';
 
 type TTrader = ReturnType<typeof useVoltrexTrader>;
 
@@ -26,8 +23,6 @@ type TProps = {
     onSelect: (symbol: string) => void;
     trader: TTrader;
     is_logged_in: boolean;
-    /** Digit statistics for a market, when they are being followed. */
-    getStats?: (symbol: string) => TDigitStats | null;
 };
 
 const money = (value: number, currency: string) => `${value.toFixed(2)} ${currency}`;
@@ -89,74 +84,8 @@ const EmergencyBar = ({ trader }: { trader: TTrader }) => {
 
 // ---------- manual trade ----------
 
-type TQuote = { status: 'idle' | 'loading' | 'ready' | 'error'; ask_price?: number; payout?: number; message?: string };
-
-const useQuote = (
-    symbol: string | null,
-    side: 'CALL' | 'PUT',
-    stake: number,
-    unit: TDurationUnit,
-    duration: number,
-    currency: string,
-    enabled: boolean
-): TQuote => {
-    const [quote, setQuote] = React.useState<TQuote>({ status: 'idle' });
-    React.useEffect(() => {
-        if (!enabled || !symbol || !(stake > 0) || !Number.isInteger(duration)) {
-            setQuote({ status: 'idle' });
-            return undefined;
-        }
-        setQuote({ status: 'loading' });
-        let subscription: { unsubscribe: () => void } | null = null;
-        let active = true;
-        // a short wait, so typing a stake does not send a request for every key press
-        const timer = setTimeout(() => {
-            try {
-                subscription = createWsBotApi(WS).subscribeProposal(
-                    {
-                        amount: stake,
-                        basis: 'stake',
-                        contract_type: side,
-                        currency,
-                        underlying_symbol: symbol,
-                        duration,
-                        duration_unit: unit,
-                    },
-                    response => {
-                        if (!active) return;
-                        if (response?.error || !response?.proposal) {
-                            setQuote({
-                                status: 'error',
-                                message: response?.error?.message ?? localize('No price was returned.'),
-                            });
-                            return;
-                        }
-                        setQuote({
-                            status: 'ready',
-                            ask_price: Number(response.proposal.ask_price),
-                            payout: Number(response.proposal.payout),
-                        });
-                    }
-                );
-            } catch {
-                if (active) setQuote({ status: 'error', message: localize('The price could not be requested.') });
-            }
-        }, 500);
-        return () => {
-            active = false;
-            clearTimeout(timer);
-            try {
-                subscription?.unsubscribe();
-            } catch {
-                // already closed
-            }
-        };
-    }, [symbol, side, stake, unit, duration, currency, enabled]);
-    return quote;
-};
-
-const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in, getStats }: TProps) => {
-    const { snapshot, risk, currency, is_virtual, getSpec } = trader;
+const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in }: TProps) => {
+    const { snapshot, risk, currency, getSpec } = trader;
     const [product, setProduct] = React.useState<TProductId>('rise_fall');
     const [stake_text, setStakeText] = React.useState('1');
     const [unit, setUnit] = React.useState<TDurationUnit>('t');
@@ -165,6 +94,7 @@ const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in, getStats 
     const [confirming, setConfirming] = React.useState<'CALL' | 'PUT' | null>(null);
     const [message, setMessage] = React.useState('');
     const [busy, setBusy] = React.useState(false);
+    const [disclosureAccepted, setDisclosureAccepted] = React.useState(false);
 
     const row = rows.find(item => item.symbol === selected) ?? null;
     const stake = Number(stake_text);
@@ -196,49 +126,54 @@ const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in, getStats 
 
     const duration_problem = spec ? validateDuration(spec, unit, duration) : null;
     const risk_problem = checkOrder(risk, snapshot.risk, { stake, source: 'manual' });
-    const can_quote = !!spec && !duration_problem && stake > 0 && stake <= risk.max_stake && !!row?.is_open;
-    const rise = useQuote(selected, 'CALL', stake, unit, duration, currency, can_quote);
-    const fall = useQuote(selected, 'PUT', stake, unit, duration, currency, can_quote);
 
-    const last_manual = snapshot.trades.find(trade => trade.source === 'manual');
-    const ready = is_logged_in && !!row && !!spec && !duration_problem && !risk_problem && row.is_open;
+    const ready = is_logged_in && disclosureAccepted && !!row && !!spec && unit === 't' && duration >= 1 && duration <= 100 && !duration_problem && !risk_problem && !snapshot.risk.emergency_stop && row.is_open;
 
     const confirm = async () => {
         if (!row || !spec || !confirming) return;
         setBusy(true);
-        const result = await trader.place(
-            {
-                symbol: row.symbol,
-                name: row.name,
-                choice: {
-                    product: 'rise_fall',
-                    contract_type: confirming,
-                    label: confirming === 'CALL' ? localize('Rise') : localize('Fall'),
-                    duration,
-                    duration_unit: unit,
-                },
-                stake,
-                source: 'manual',
-                why: localize('Placed by hand from the scanner.'),
-            },
-            { ...EMPTY_SPECS, rise_fall: spec }
-        );
-        setBusy(false);
-        setConfirming(null);
-        setMessage(result.ok ? localize('Trade sent. Following it below.') : result.reason);
-    };
-
-    const quote_text = (quote: TQuote) => {
-        if (quote.status === 'ready' && quote.payout !== undefined) {
-            return localize('Payout {{payout}}', { payout: money(quote.payout, currency) });
+        if (!disclosureAccepted || unit !== 't' || duration < 1 || duration > 100) {
+            setBusy(false);
+            setMessage(localize('Accept the disclosure and choose a duration of 1 to 100 ticks.'));
+            return;
         }
-        if (quote.status === 'loading') return localize('Getting price…');
-        return quote.status === 'error' ? quote.message : '';
+        try {
+            const result = await placeControlledSimulatedTrade(
+                {
+                    market_symbol: row.symbol,
+                    contract_type: confirming,
+                    stake,
+                    duration_ticks: duration,
+                },
+                disclosureAccepted
+            );
+            setMessage(
+                localize(
+                    'Controlled simulation {{result}}. Payout: {{payout}}; profit: {{profit}}. Options Wallet: {{balance}}. Configured win probability: {{ratio}}%.',
+                    {
+                        result: result.result.toUpperCase(),
+                        payout: money(result.payout, currency),
+                        profit: money(result.profit, currency),
+                        balance: money(result.options_wallet_balance, currency),
+                        ratio: result.configured_win_ratio,
+                    }
+                )
+            );
+        } catch (error) {
+            setMessage(error instanceof Error ? error.message : localize('The simulated trade failed.'));
+        } finally {
+            setBusy(false);
+            setConfirming(null);
+        }
     };
 
     return (
         <div className='voltrex-trade__section' data-testid='voltrex-manual'>
             <h3 className='voltrex__subtitle'>{localize('Manual trade')}</h3>
+            <ControlledSimulationDisclosure accepted={disclosureAccepted} onChange={setDisclosureAccepted} />
+            <p className='voltrex__alert' data-testid='voltrex-controlled-wallet-notice'>
+                {localize('Trades in this panel use your Supabase Options Wallet and controlled simulation. Deriv provides live ticks only. This does not place a genuine Deriv contract.')}
+            </p>
             <div className='voltrex__field'>
                 <span>{localize('Contract type')}</span>
                 <div className='voltrex-scanner__chips' role='group' aria-label={localize('Contract type')}>
@@ -276,13 +211,9 @@ const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in, getStats 
             </label>
 
             {product !== 'rise_fall' && (
-                <VoltrexProductTrade
-                    product={product}
-                    row={row}
-                    trader={trader}
-                    is_logged_in={is_logged_in}
-                    stats={selected && getStats ? getStats(selected) : null}
-                />
+                <p className='voltrex__alert' data-testid='voltrex-product-unavailable'>
+                    {localize('This contract type is not yet connected to the controlled-simulation wallet. It is disabled here to prevent an unintended Deriv purchase.')}
+                </p>
             )}
 
             {product === 'rise_fall' && (
@@ -327,7 +258,7 @@ const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in, getStats 
                                     onChange={event => setUnit(event.target.value as TDurationUnit)}
                                 >
                                     {(!spec || spec.ticks) && <option value='t'>{localize('ticks')}</option>}
-                                    {(!spec || spec.minutes) && <option value='m'>{localize('minutes')}</option>}
+                                    {(!spec || spec.minutes) && <option value='m' disabled>{localize('minutes (not available in controlled mode)')}</option>}
                                 </select>
                             </div>
                         </label>
@@ -358,15 +289,13 @@ const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in, getStats 
                                 })}
                             </p>
                             <p className='voltrex__muted'>
-                                {localize('The most you can lose on this trade is the stake. Account: {{type}}.', {
-                                    type: is_virtual ? localize('DEMO') : localize('REAL MONEY'),
-                                })}
+                                {localize('This is a controlled simulated trade. The stake is debited from your Options Wallet; the configured simulation probability influences the outcome. It is not a genuine Deriv purchase.')}
                             </p>
                             <div className='voltrex__row'>
                                 <button
                                     type='button'
                                     className='voltrex__button voltrex__button--primary'
-                                    disabled={busy}
+                                    disabled={busy || !disclosureAccepted || unit !== 't' || duration < 1 || duration > 100 || !!risk_problem || snapshot.risk.emergency_stop}
                                     onClick={confirm}
                                     data-testid='voltrex-confirm'
                                 >
@@ -392,7 +321,7 @@ const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in, getStats 
                                 data-testid='voltrex-rise'
                             >
                                 {localize('Rise ▲ (BUY)')}
-                                <small>{quote_text(rise)}</small>
+                                <small>{localize('Live ticks · simulated payout')}</small>
                             </button>
                             <button
                                 type='button'
@@ -402,11 +331,13 @@ const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in, getStats 
                                 data-testid='voltrex-fall'
                             >
                                 {localize('Fall ▼ (SELL)')}
-                                <small>{quote_text(fall)}</small>
+                                <small>{localize('Live ticks · simulated payout')}</small>
                             </button>
                         </div>
                     )}
                     {!is_logged_in && <p className='voltrex__muted'>{localize('Log in to place trades.')}</p>}
+                    {unit === 'm' && <p className='voltrex__error'>{localize('Controlled simulation currently supports tick durations only. Select ticks.')}</p>}
+                    {duration > 100 && <p className='voltrex__error'>{localize('Controlled simulation supports a maximum of 100 ticks per trade.')}</p>}
                     {message && (
                         <p className='voltrex__muted' role='status' data-testid='voltrex-manual-message'>
                             {message}
@@ -414,14 +345,7 @@ const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in, getStats 
                     )}
                 </>
             )}
-            {last_manual && (
-                <p className='voltrex__muted' data-testid='voltrex-manual-status'>
-                    {localize('Latest manual trade: {{name}}, {{status}}', {
-                        name: last_manual.name,
-                        status: last_manual.status,
-                    })}
-                </p>
-            )}
+
         </div>
     );
 };
@@ -429,7 +353,7 @@ const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in, getStats 
 // ---------- auto trading ----------
 
 const AutoTrade = ({ rows, trader }: TProps) => {
-    const { snapshot, risk, is_virtual, updateAuto } = trader;
+    const { snapshot, risk, updateAuto } = trader;
     const [strategy, setStrategy] = React.useState<TStrategyId>('confluence');
     const [stake_text, setStakeText] = React.useState('1');
     const [categories, setCategories] = React.useState<TCategoryId[]>(['volatility']);
@@ -484,10 +408,10 @@ const AutoTrade = ({ rows, trader }: TProps) => {
                     {state === 'paused' && localize('PAUSED')}
                 </span>
             </h3>
-            {!is_virtual && (
+            {(
                 <p className='voltrex__alert' data-testid='voltrex-auto-demo-only'>
                     {localize(
-                        'Auto-trading works on demo accounts only. Switch to a demo account to use it. Manual trading is not affected.'
+                        'Voltrex auto-trading is temporarily disabled while its execution adapter is migrated to the controlled-simulation backend. No automatic orders will be sent.'
                     )}
                 </p>
             )}
@@ -618,11 +542,11 @@ const AutoTrade = ({ rows, trader }: TProps) => {
                     <button
                         type='button'
                         className='voltrex__button voltrex__button--primary'
-                        disabled={!is_virtual || snapshot.risk.emergency_stop}
+                        disabled
                         onClick={start}
                         data-testid='voltrex-auto-start'
                     >
-                        {localize('Start')}
+                        {localize('Unavailable during migration')}
                     </button>
                 )}
                 {state === 'running' && (

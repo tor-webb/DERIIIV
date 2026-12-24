@@ -126,7 +126,9 @@ async function readLiveTicks(
       let message: any;
       try { message = JSON.parse(String(event.data)); } catch { return; }
       if (message.error) {
-        finish(new Error(message.error.message ?? "Deriv rejected the market subscription."));
+        // The reservation RPC may still be in flight. Defer failure until it
+        // returns so a successful debit can be refunded by the outer handler.
+        failOrDefer(new Error(message.error.message ?? "Deriv rejected the market subscription."));
         return;
       }
       const quote = Number(message.tick?.quote);
@@ -216,6 +218,9 @@ Deno.serve(async request => {
     }
     if (["CALL", "PUT"].includes(contract_type) && barrierValue !== null) {
       return reply(request, 400, { error: "Rise/Fall contracts do not use a digit barrier." });
+    }
+    if (["DIGITEVEN", "DIGITODD"].includes(contract_type) && barrierValue !== null) {
+      return reply(request, 400, { error: "Even/Odd contracts do not use a digit barrier." });
     }
     if (typeof external_reference !== "string" || !/^[A-Za-z0-9_-]{12,80}$/.test(external_reference)) {
       return reply(request, 400, { error: "A valid unique trade reference is required." });

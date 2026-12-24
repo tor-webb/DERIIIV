@@ -240,7 +240,6 @@ const Voltrex = observer(() => {
                         onSelect={setSelected}
                         trader={trader}
                         is_logged_in={client.is_logged_in}
-                        getStats={digits.getStats}
                     />
                 </div>
             </div>

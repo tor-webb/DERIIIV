@@ -1,0 +1,84 @@
+.capital-auth {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: radial-gradient(circle at 15% 10%, rgba(196, 151, 72, 0.16), transparent 34%), #090b10;
+    color: #f5f5f5;
+
+    &__panel {
+        width: min(100%, 440px);
+        padding: 36px;
+        border: 1px solid rgba(215, 175, 99, 0.28);
+        border-radius: 18px;
+        background: rgba(19, 22, 29, 0.96);
+        box-shadow: 0 24px 80px rgba(0, 0, 0, 0.4);
+    }
+
+    &__eyebrow { color: #d5ad64; font-size: 11px; letter-spacing: 0.18em; font-weight: 700; }
+    h1 { margin: 14px 0 8px; font-size: 30px; }
+    p, small { color: #a7abb4; line-height: 1.55; }
+    form { display: grid; gap: 16px; margin-top: 24px; }
+    label { display: grid; gap: 7px; color: #d7d9df; font-size: 13px; }
+    input { width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid #343a46; border-radius: 8px; background: #0d1016; color: white; }
+    input:focus { outline: 1px solid #d5ad64; border-color: #d5ad64; }
+    form button { min-height: 46px; border: 0; border-radius: 8px; background: #d5ad64; color: #17130c; font-weight: 800; cursor: pointer; }
+    form button:disabled { opacity: 0.6; cursor: wait; }
+    &__switch { width: 100%; margin: 18px 0; border: 0; background: transparent; color: #e0bd7c; cursor: pointer; }
+    &__message { padding: 10px 12px; border-radius: 7px; background: rgba(70, 130, 90, 0.16); color: #a7e1b6; font-size: 13px; }
+    &__message--error { background: rgba(180, 55, 55, 0.16); color: #ffaaaa; }
+    small { display: block; font-size: 11px; }
+}
+
+.capital-account-strip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 18px;
+    background: #10131a;
+    border-bottom: 1px solid rgba(213, 173, 100, 0.22);
+    color: #d8dbe2;
+    font-size: 12px;
+
+    &__identity, &__wallets { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+    &__brand { color: #d5ad64; font-weight: 900; letter-spacing: 0.12em; }
+    &__admin { padding: 3px 7px; border-radius: 4px; background: rgba(213, 173, 100, 0.15); color: #e4c17e; font-weight: 800; }
+    strong { margin-left: 6px; color: #fff; }
+    button { border: 1px solid #555b66; border-radius: 6px; padding: 6px 10px; background: transparent; color: white; cursor: pointer; }
+}
+
+.capital-wallet-actions { display: flex; justify-content: flex-end; gap: 12px; align-items: flex-start; padding: 10px 18px; background: #121722; border-bottom: 1px solid #303744; color: #e5e7eb; }
+.capital-wallet-actions form { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; margin: 0; }
+.capital-wallet-actions label { display: grid; gap: 4px; color: #b9bec8; font-size: 11px; }
+.capital-wallet-actions input, .capital-wallet-actions select { min-height: 34px; padding: 6px 8px; border: 1px solid #424958; border-radius: 5px; background: #0b0f15; color: white; }
+.capital-wallet-actions button { min-height: 34px; padding: 6px 12px; border: 0; border-radius: 5px; background: #d5ad64; color: #17130c; font-weight: 700; }
+.capital-wallet-actions p { margin: 5px 0; color: #a9e3b7; font-size: 11px; }
+.capital-wallet-actions__pair { display: flex; gap: 8px; }
+@media (max-width: 700px) { .capital-wallet-actions { justify-content: flex-start; flex-direction: column; } .capital-wallet-actions form { align-items: stretch; flex-direction: column; width: 100%; } .capital-wallet-actions form > label { width: 100%; } }
+
+.capital-simulation-global-notice {
+    padding: 10px 18px;
+    border-bottom: 1px solid rgba(213, 173, 100, 0.28);
+    background: rgba(124, 83, 28, 0.16);
+    color: #e8d4ad;
+    font-size: 12px;
+    line-height: 1.5;
+    strong { color: #f1c978; }
+}
+
+.capital-simulation-disclosure {
+    margin: 12px 0;
+    padding: 12px 14px;
+    border: 1px solid rgba(213, 173, 100, 0.4);
+    border-radius: 8px;
+    background: rgba(124, 83, 28, 0.12);
+    color: #e8d4ad;
+    font-size: 12px;
+    line-height: 1.5;
+    strong { color: #f1c978; }
+    p { margin: 6px 0 10px; }
+    label { display: flex; align-items: flex-start; gap: 8px; cursor: pointer; }
+    input { width: 16px; min-height: 16px; margin: 2px 0 0; accent-color: #d5ad64; }
+}
