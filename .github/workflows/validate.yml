@@ -1,0 +1,47 @@
+name: Validate application
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PUBLIC_BASE: DERIIIV/app
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --strict-peer-deps
+
+      - name: Run style, lint and unit tests
+        run: npm run test:ci
+
+      - name: Build application workspaces
+        env:
+          NODE_ENV: production
+          REF_NAME: ${{ github.head_ref || github.ref_name }}
+          TRANSLATIONS_CDN_URL: ${{ vars.TRANSLATIONS_CDN_URL }}
+          OAUTH_CLIENT_ID: ${{ secrets.OAUTH_CLIENT_ID || '34LokBezOF2aG5dSubeIL' }}
+        run: |
+          npm run build --workspace=@deriv/components
+          npm run build --workspace=@deriv/reports -- "$PUBLIC_BASE"
+          npm run build --workspace=@deriv/trader -- "$PUBLIC_BASE"
+          npm run build --workspace=@deriv/core -- "$PUBLIC_BASE"
