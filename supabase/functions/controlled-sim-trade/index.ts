@@ -20,7 +20,7 @@ const MAX_DURATION_TICKS = 100;
 // Restrict browser callers to the deployed frontend origins. Set APP_ORIGINS
 // as a comma-separated list when deploying a custom domain or preview environment.
 const allowedOrigins = (Deno.env.get("APP_ORIGINS") ??
-  "https://tor-webb.github.io,https://staging.dtrader-template.pages.dev")
+  "https://capitalfx.trade,https://www.capitalfx.trade,https://tor-webb.github.io,https://staging.dtrader-template.pages.dev")
   .split(",")
   .map(origin => origin.trim())
   .filter(Boolean);
