@@ -85,7 +85,9 @@ const AuthGate = ({ children }: React.PropsWithChildren) => {
     const refreshAccount = React.useCallback(async () => {
         if (!session) return;
         setAccount(await loadAccount(session));
-    }, [session]);\n\n    const logout = async () => {
+    }, [session]);
+
+    const logout = async () => {
         await signOut();
         setSession(null);
         setAccount(null);
@@ -110,7 +112,8 @@ const AuthGate = ({ children }: React.PropsWithChildren) => {
                         <button type='button' onClick={() => void logout()}>Sign out</button>
                     </div>
                 </div>
-                <WalletActions session={session} onRefresh={refreshAccount} />\n                {account.isAdmin && <AdminDashboard session={session} />
+                <WalletActions session={session} onRefresh={refreshAccount} />
+                {account.isAdmin && <AdminDashboard session={session} />
                 {children}
             </>
         );
