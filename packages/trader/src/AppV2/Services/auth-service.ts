@@ -112,3 +112,112 @@ export const loadAccount = async (session: TAuthSession) => {
         isAdmin: admin === true,
     };
 };
+
+export type TAdminUser = {
+    user_id: string;
+    full_name: string | null;
+    email: string | null;
+    created_at: string;
+};
+
+export const adminListUsers = async (session: TAuthSession) =>
+    request<TAdminUser[]>(
+        '/rest/v1/user_profiles?select=user_id,full_name,email,created_at&order=created_at.desc',
+        {},
+        session.access_token
+    );
+
+export const adminSetUserSimulation = async (
+    session: TAuthSession,
+    userId: string,
+    winRatio: number,
+    tradingEnabled: boolean
+) =>
+    request('/rest/v1/rpc/admin_set_sim_settings', {
+        method: 'POST',
+        body: JSON.stringify({
+            p_user_id: userId,
+            p_win_ratio: winRatio,
+            p_trading_enabled: tradingEnabled,
+        }),
+    }, session.access_token);
+
+export const adminAdjustUserWallet = async (
+    session: TAuthSession,
+    userId: string,
+    walletType: 'main' | 'options',
+    amount: number,
+    description: string
+) =>
+    request<number>('/rest/v1/rpc/admin_adjust_wallet', {
+        method: 'POST',
+        body: JSON.stringify({
+            p_user_id: userId,
+            p_wallet_type: walletType,
+            p_amount: amount,
+            p_description: description,
+        }),
+    }, session.access_token);
+
+export type TWalletRequest = {
+    id: string;
+    user_id: string;
+    request_type: 'deposit' | 'withdrawal';
+    amount: number;
+    payment_method: string | null;
+    payment_reference: string | null;
+    status: 'pending' | 'approved' | 'rejected';
+    created_at: string;
+};
+
+export const adminListWalletRequests = async (session: TAuthSession) =>
+    request<TWalletRequest[]>(
+        '/rest/v1/wallet_requests?select=*&order=created_at.desc&limit=100',
+        {},
+        session.access_token
+    );
+
+export const adminReviewWalletRequest = async (
+    session: TAuthSession,
+    requestId: string,
+    approve: boolean,
+    note: string
+) =>
+    request('/rest/v1/rpc/admin_review_wallet_request', {
+        method: 'POST',
+        body: JSON.stringify({
+            p_request_id: requestId,
+            p_approve: approve,
+            p_admin_note: note,
+        }),
+    }, session.access_token);
+
+export const transferBetweenWallets = async (
+    session: TAuthSession,
+    from: 'main' | 'options',
+    to: 'main' | 'options',
+    amount: number
+) =>
+    request('/rest/v1/rpc/transfer_wallet', {
+        method: 'POST',
+        body: JSON.stringify({ p_from: from, p_to: to, p_amount: amount }),
+    }, session.access_token);
+
+export const createWalletRequest = async (
+    session: TAuthSession,
+    type: 'deposit' | 'withdrawal',
+    amount: number,
+    paymentMethod: string,
+    paymentReference: string,
+    paymentDetails: Record<string, unknown> = {}
+) =>
+    request<string>('/rest/v1/rpc/request_wallet_action', {
+        method: 'POST',
+        body: JSON.stringify({
+            p_request_type: type,
+            p_amount: amount,
+            p_payment_method: paymentMethod || null,
+            p_payment_reference: paymentReference || null,
+            p_payment_details: paymentDetails,
+        }),
+    }, session.access_token);
