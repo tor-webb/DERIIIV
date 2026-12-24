@@ -178,7 +178,7 @@ const LiveBulkPanel = ({ snapshot, currency, onStop, onResume, onReset }: TLiveB
                                                         data-testid='dt_live_detail_text'
                                                     >
                                                         {row.symbol_name}
-                                                        {row.contract_id !== undefined && ` #${row.contract_id}`}
+                                                        {row.contract_id !== undefined && ` ${row.is_simulated ? 'SIM' : ''}#${row.contract_id}`}
                                                         {` ${new Date(row.opened_at).toLocaleTimeString()}`}
                                                     </span>
                                                 )}
