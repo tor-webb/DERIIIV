@@ -57,3 +57,28 @@
 .capital-wallet-actions p { margin: 5px 0; color: #a9e3b7; font-size: 11px; }
 .capital-wallet-actions__pair { display: flex; gap: 8px; }
 @media (max-width: 700px) { .capital-wallet-actions { justify-content: flex-start; flex-direction: column; } .capital-wallet-actions form { align-items: stretch; flex-direction: column; width: 100%; } .capital-wallet-actions form > label { width: 100%; } }
+
+.capital-simulation-global-notice {
+    padding: 10px 18px;
+    border-bottom: 1px solid rgba(213, 173, 100, 0.28);
+    background: rgba(124, 83, 28, 0.16);
+    color: #e8d4ad;
+    font-size: 12px;
+    line-height: 1.5;
+    strong { color: #f1c978; }
+}
+
+.capital-simulation-disclosure {
+    margin: 12px 0;
+    padding: 12px 14px;
+    border: 1px solid rgba(213, 173, 100, 0.4);
+    border-radius: 8px;
+    background: rgba(124, 83, 28, 0.12);
+    color: #e8d4ad;
+    font-size: 12px;
+    line-height: 1.5;
+    strong { color: #f1c978; }
+    p { margin: 6px 0 10px; }
+    label { display: flex; align-items: flex-start; gap: 8px; cursor: pointer; }
+    input { width: 16px; min-height: 16px; margin: 2px 0 0; accent-color: #d5ad64; }
+}
