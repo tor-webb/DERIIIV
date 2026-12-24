@@ -10,6 +10,8 @@ import {
     TAuthSession,
 } from 'AppV2/Services/auth-service';
 
+import AdminDashboard from './admin-dashboard';
+
 import './auth-gate.scss';
 
 type TAccount = Awaited<ReturnType<typeof loadAccount>>;
@@ -104,7 +106,7 @@ const AuthGate = ({ children }: React.PropsWithChildren) => {
                         <button type='button' onClick={() => void logout()}>Sign out</button>
                     </div>
                 </div>
-                {children}
+                {account.isAdmin && <AdminDashboard session={session} />}\n                {children}
             </>
         );
     }
