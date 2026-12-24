@@ -168,6 +168,7 @@ Deno.serve(async request => {
 
   let openedTradeId: string | null = null;
   let duplicateTrade: any = null;
+  let authenticatedUserId: string | null = null;
   try {
     if (!SUPABASE_URL || !SUPABASE_ANON_KEY || !SUPABASE_SERVICE_ROLE_KEY) {
       return reply(request, 500, { error: "Supabase function secrets are incomplete." });
@@ -179,6 +180,7 @@ Deno.serve(async request => {
       headers: { Authorization: `Bearer ${authMatch[1]}` },
     });
     if (!user?.id) return reply(request, 401, { error: "Your session is invalid. Please sign in again." });
+    authenticatedUserId = String(user.id);
 
     const body = await request.json();
     const {
@@ -317,7 +319,7 @@ Deno.serve(async request => {
       }
       if (["won", "lost", "cancelled"].includes(originalResult)) {
         const walletRows = await supabaseRequest(
-          `/rest/v1/user_wallets?user_id=eq.${encodeURIComponent(user.id)}&wallet_type=eq.options&select=balance&limit=1`,
+          `/rest/v1/user_wallets?user_id=eq.${encodeURIComponent(authenticatedUserId ?? "")}&wallet_type=eq.options&select=balance&limit=1`,
           SUPABASE_SERVICE_ROLE_KEY,
         );
         const currentBalance = Array.isArray(walletRows) && walletRows.length
