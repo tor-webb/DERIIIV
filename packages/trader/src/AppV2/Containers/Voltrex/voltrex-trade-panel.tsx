@@ -87,7 +87,7 @@ const EmergencyBar = ({ trader }: { trader: TTrader }) => {
 
 // ---------- manual trade ----------
 
-const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in, getStats }: TProps) => {
+const ManualTrade = ({ rows, selected, onSelect, trader, is_logged_in }: TProps) => {
     const { snapshot, risk, currency, getSpec } = trader;
     const [product, setProduct] = React.useState<TProductId>('rise_fall');
     const [stake_text, setStakeText] = React.useState('1');
