@@ -106,7 +106,8 @@ const AuthGate = ({ children }: React.PropsWithChildren) => {
                         <button type='button' onClick={() => void logout()}>Sign out</button>
                     </div>
                 </div>
-                {account.isAdmin && <AdminDashboard session={session} />}\n                {children}
+                {account.isAdmin && <AdminDashboard session={session} />}
+                {children}
             </>
         );
     }
