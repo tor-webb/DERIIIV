@@ -14,13 +14,17 @@ The endpoint supports:
 
 The existing Deriv App ID is `16929`, matching `brand.config.json` in `main`. The Edge Function uses that numeric fallback; set `DERIV_APP_ID` as a Supabase secret only if you want deployment configuration to override it.
 
-## Apply the next database migration
+## Database migrations
 
-The earlier trade-ledger migration (`20261225000200_simulated_trading_ledger.sql`) was already applied in the project. Apply this new migration in Supabase SQL Editor:
+The earlier trade-ledger migration (`20261225000200_simulated_trading_ledger.sql`) was applied in the project. The live nine-argument `open_simulated_trade` RPC was subsequently corrected to accept `CALL` and `PUT`, with service-role-only execution verified.
 
-`supabase/migrations/20261225000300_add_rise_fall_simulation.sql`
+Before deploying the latest Edge Function, apply this new migration in Supabase SQL Editor:
 
-It updates the trusted `open_simulated_trade` RPC allowlist to accept `CALL` and `PUT`. It does not change wallet balances or existing trade rows.
+`supabase/migrations/20261225000400_idempotent_trade_opening.sql`
+
+It creates `open_controlled_simulated_trade`, a service-role-only RPC that serializes requests by external reference and reports whether it created a new trade or found an existing one. It does not alter wallet balances or existing trade rows. The Edge Function now uses this RPC instead of the older open function.
+
+The endpoint and frontend also reject impossible digit payout boundaries: DIGITOVER barriers must be 0–8, and DIGITUNDER barriers must be 1–9.
 
 ## Supabase Edge Function secrets
 
@@ -41,5 +45,7 @@ Voltrex auto-trading is deliberately disabled until its scanner/runner can execu
 - Run the repository's Jest, ESLint, Stylelint and production build commands.
 - Apply the migration in a non-production Supabase environment first if available.
 - Deploy the Edge Function and test with a low-value test account.
-- Verify insufficient balance, disabled trading, disclosure rejection, cancellation refund, duplicate request and both CALL/PUT outcomes.
+- Verify insufficient balance, disabled trading, disclosure rejection, cancellation refund, duplicate request replay, and both CALL/PUT outcomes.
+- Verify DIGITOVER barriers 0 and 8 are accepted while 9 is rejected; verify DIGITUNDER barriers 1 and 9 are accepted while 0 is rejected.
 - Verify that displayed wallet balance and trade history match Supabase after settlement.
+- Confirm two concurrent requests with the same external reference create only one trade and debit the stake only once.
