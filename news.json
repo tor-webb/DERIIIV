@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:45:57.527Z",
+ "updated": "2026-12-24T20:26:51.611Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,114 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "rm9kde",
+   "title": "US stocks close early on Christmas Eve but not without a few gifts for the bulls",
+   "link": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/",
+   "summary": "That's a wrap on Christmas week in US equities. American markets closed early today at 1 pm ET and the mood was decidedly festive with all 11 sectors of the S&P 500 finishing in positive territory. There was some good…",
+   "published": "2026-12-24T19:56:08.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "i40vif",
+   "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+   "published": "2026-12-24T19:16:27.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "13ad4kl",
+   "title": "US stocks close higher as the Santa Claus rally gets off to a positive start",
+   "link": "https://investinglive.com/stocks/us-stocks-close-higher-as-the-santa-claus-rally-gets-off-to-a-positive-start/",
+   "summary": "The Santa Claus rally is off and running. The major US stock indices closed solidly higher in the holiday-shortened Christmas Eve trading session, building on yesterday's gains. The Dow industrial average led the way…",
+   "published": "2026-12-24T18:10:05.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1ktcixy",
+   "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+   "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
+   "published": "2026-12-24T18:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "b43df7",
+   "title": "Trump says he will sign sweeping chip export controls. US stocks move lower",
+   "link": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/",
+   "summary": "US President Donald Trump told NBC News that he intends to sign the sweeping new export controls legislation that passed unanimously through Congress earlier this week. The president said: “I think it’s a bill that can…",
+   "published": "2026-12-24T17:58:00.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "osqsp",
+   "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+   "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
+   "published": "2026-12-24T17:31:54.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "19bnlj",
+   "title": "Santa Claus rally gets off to a running start, but key technical hurdles remain",
+   "link": "https://investinglive.com/stocks/santa-claus-rally-gets-off-to-a-running-start-but-key-technical-hurdles-remain/",
+   "summary": "Santa Claus is off and running in the US stock market today. The three major indices in focus are higher by around 0.70% to 0.80% as the market kicks off the traditional Santa Claus rally period — the last five trading…",
+   "published": "2026-12-24T16:44:50.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "x641iz",
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+   "published": "2026-12-24T16:40:54.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1l1k2ys",
+   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+   "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+   "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+   "published": "2026-12-24T16:34:28.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "1e18xrj",
+   "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+   "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+   "published": "2026-12-24T16:26:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "4xe4cu",
+   "title": "Trump 1.0 vs. Biden vs. Trump 2.0 — How do GDP growth and inflation stack up?",
+   "link": "https://investinglive.com/news/trump-1-0-vs-biden-vs-trump-2-0-how-do-gdp-growth-and-inflation-stack-up/",
+   "summary": "The US economy grew at a 4.3% annualized pace in the third quarter. Recall, the US (and some other countries), take the quarter on quarter GDP and annualize it. So 4.3% is really something like 1.07% for the quarter.…",
+   "published": "2026-12-24T15:35:28.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1r2muz7",
+   "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+   "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+   "published": "2026-12-24T15:28:06.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
   {
    "id": "f4futy",
    "title": "US and China agree to extend trade truce by six months",
@@ -48,15 +156,6 @@
    "category": "crypto"
   },
   {
-   "id": "x641iz",
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-   "published": "2026-12-24T12:32:00.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "j1io6g",
    "title": "Russia’s largest bank Sberbank rolls out crypto trading",
    "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -64,15 +163,6 @@
    "published": "2026-12-24T12:24:16.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
-  },
-  {
-   "id": "1r2muz7",
-   "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-   "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-   "published": "2026-12-24T11:59:46.000Z",
-   "source": "BBC Business",
-   "category": "economy"
   },
   {
    "id": "12iy8yi",
@@ -165,51 +255,6 @@
    "category": "economy"
   },
   {
-   "id": "q72d2x",
-   "title": "Market playbook: When doing nothing is actually a trading strategy",
-   "link": "https://investinglive.com/education/market-playbook-when-doing-nothing-is-actually-a-trading-strategy/",
-   "summary": "When it comes to trading, there's this tendency among traders to feel that if they're not doing something, then they're missing out on something. But especially during the Christmas and New Year holidays, doing nothing…",
-   "published": "2026-12-24T06:58:16.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1hx0t70",
-   "title": "Why didn’t Micron move with the trend?",
-   "link": "https://investinglive.com/education/why-didn-t-micron-move-with-the-trend/",
-   "summary": "After weeks of losses, the US market has rebounded with the Nasdaq surging 5.5%, the S&P 500 rising 3.3%, and the Dow Jones gaining 1.2%. The recovery has also put S&P 500 and Dow Jones futures in focus as investors…",
-   "published": "2026-12-24T06:45:38.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1ay3xlr",
-   "title": "Gold chart of the day: Buyers stir the pot but how much can we trust a bounce on Christmas Eve?",
-   "link": "https://investinglive.com/commodities/gold-chart-of-the-day-buyers-stir-the-pot-but-how-much-can-we-trust-a-bounce-on-christmas-eve/",
-   "summary": "Gold is catching a bit of a bid on Christmas Eve, trading back up to around $3,658. But given the time of year, I wouldn't read too much into the move honestly. That being said, there is at least some interesting…",
-   "published": "2026-12-24T06:44:59.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "p4oxpf",
-   "title": "FX option expiries for 24 December 10am New York cut",
-   "link": "https://investinglive.com/orders/fx-option-expiries-for-24-december-10am-new-york-cut/",
-   "summary": "There's virtually nothing on the expiries board for the next two days and rightfully so, given that it is Christmas Eve and Christmas Day. As such, trading sentiment and year-end positioning should have more influence…",
-   "published": "2026-12-24T05:10:37.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1knfkzl",
-   "title": "Three things every prop trader should review before starting a new trading year",
-   "link": "https://investinglive.com/education/three-things-every-prop-trader-should-review-before-starting-a-new-trading-year/",
-   "summary": "It is the end of the year and often times, that calls for some reflection. So before setting yourself another ambitious trading resolution for the 2027 year, perhaps it is worth looking back at some of your trading…",
-   "published": "2026-12-24T05:10:13.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "14civ0v",
    "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
    "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -260,33 +305,6 @@
    "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
    "published": "2026-12-23T19:00:13.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "pnqlvx",
-   "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-   "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
-   "published": "2026-12-23T18:08:28.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1ys0buo",
-   "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-   "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
-   "published": "2026-12-23T17:40:18.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "5hercu",
-   "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-   "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
-   "published": "2026-12-23T17:14:51.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
   },
@@ -413,15 +431,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
    "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
    "published": "2026-12-22T15:02:11.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "5vc9kk",
-   "title": "China and EU criticise US move to restrict AI chip exports",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-   "published": "2026-12-22T14:38:28.000Z",
    "source": "BBC Business",
    "category": "economy"
   },
@@ -630,42 +639,6 @@
    "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
    "published": "2026-12-17T20:30:00.000Z",
    "source": "Federal Reserve",
-   "category": "economy"
-  },
-  {
-   "id": "16tbssu",
-   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-   "published": "2026-12-17T19:40:59.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
-  },
-  {
-   "id": "11b84rz",
-   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-   "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "published": "2026-12-17T16:00:00.000Z",
-   "source": "Federal Reserve",
-   "category": "economy"
-  },
-  {
-   "id": "11bxju8",
-   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-   "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-   "published": "2026-12-17T16:00:00.000Z",
-   "source": "Federal Reserve",
-   "category": "economy"
-  },
-  {
-   "id": "1cx0csm",
-   "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
-   "link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
-   "summary": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
-   "published": "2026-12-17T15:00:00.000Z",
-   "source": "Bank of England",
    "category": "economy"
   }
  ]
