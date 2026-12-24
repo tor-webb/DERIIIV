@@ -83,6 +83,7 @@ async function readLiveTicks(
     let updates = 0;
     let opening = false;
     let finished = false;
+    let deferredStreamError: Error | null = null;
 
     const finish = (error?: Error) => {
       if (finished) return;
@@ -94,11 +95,17 @@ async function readLiveTicks(
       else resolve({ entry, exit, ticksSeen: updates + 1 });
     };
 
-    const timeout = setTimeout(() => finish(new Error("Timed out waiting for live market ticks.")), 90000);
+    const failOrDefer = (error: Error) => {
+      // Do not return from the handler while the stake-reservation RPC is in flight.
+      // If it succeeds after a stream failure, the caller must know the trade ID so it can refund it.
+      if (opening) deferredStreamError = error;
+      else finish(error);
+    };
+    const timeout = setTimeout(() => failOrDefer(new Error("Timed out waiting for live market ticks.")), 90000);
     socket.onopen = () => socket.send(JSON.stringify({ ticks: symbol, subscribe: 1 }));
-    socket.onerror = () => finish(new Error("Could not connect to the Deriv public tick stream."));
+    socket.onerror = () => failOrDefer(new Error("Could not connect to the Deriv public tick stream."));
     socket.onclose = () => {
-      if (!finished) finish(new Error("Deriv tick stream closed before the trade completed."));
+      if (!finished) failOrDefer(new Error("Deriv tick stream closed before the trade completed."));
     };
     socket.onmessage = event => {
       let message: any;
@@ -115,8 +122,14 @@ async function readLiveTicks(
         exit = quote;
         opening = true;
         void onEntry(quote).then(
-          () => { opening = false; },
-          error => finish(error instanceof Error ? error : new Error("Could not reserve the trade stake.")),
+          () => {
+            opening = false;
+            if (deferredStreamError) finish(deferredStreamError);
+          },
+          error => {
+            opening = false;
+            finish(error instanceof Error ? error : new Error("Could not reserve the trade stake."));
+          },
         );
         return;
       }
