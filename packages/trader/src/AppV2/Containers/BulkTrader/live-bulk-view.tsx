@@ -3,11 +3,13 @@ import React from 'react';
 import { observer, useStore } from '@deriv/stores';
 import { localize } from '@deriv-com/translations';
 
+import { getSession } from 'AppV2/Services/auth-service';
+
 import { Field, money, SelectField, toNumber } from '../StakeTools/stake-tools-ui';
 
 import { MAX_TICKS } from './bulk-api';
 import { MARKETS } from './bulk-markets';
-import { useBulkSim } from './bulk-sim-controller';
+import ControlledSimulationDisclosure from '../Auth/controlled-simulation-disclosure';
 import { MAX_DURATION_TICKS } from './bulk-utils';
 import DigitPicker from './digit-picker';
 import {
@@ -43,9 +45,9 @@ const tickDirection = (current: number | null, previous: number | null): 'up' | 
 
 const LiveBulkView = observer(() => {
     const { client } = useStore();
-    const sim = useBulkSim();
     const currency = client.currency || 'USD';
-    const can_trade = sim.active || (!!client.is_logged_in && !!client.is_virtual);
+    const can_trade = !!getSession();
+    const [disclosureAccepted, setDisclosureAccepted] = React.useState(false);
 
     const [symbol, setSymbol] = React.useState('R_100');
     const [mode, setMode] = React.useState<TLiveMode>('even_odd');
@@ -57,7 +59,7 @@ const LiveBulkView = observer(() => {
     const [message, setMessage] = React.useState<TMessage | null>(null);
     const [reload, setReload] = React.useState(0);
 
-    const { snapshot, place, stop, resume, reset } = useLiveTrader();
+    const { snapshot, place, stop, resume, reset } = useLiveTrader(disclosureAccepted);
     const ticks = useLiveDigits(symbol, Number(tick_window), reload);
 
     const config = getMode(mode);
@@ -158,6 +160,10 @@ const LiveBulkView = observer(() => {
     }, [config.default_barrier]);
 
     const buy = (side_index: 0 | 1) => {
+        if (!disclosureAccepted) {
+            setMessage({ kind: 'error', text: localize('Please read and accept the controlled-simulation disclosure before trading.') });
+            return;
+        }
         const side = config.sides[side_index];
         const result = place({
             symbol,
@@ -187,13 +193,11 @@ const LiveBulkView = observer(() => {
         <div className='live-bulk' data-testid='dt_live_bulk'>
             {!can_trade && (
                 <p className='live-bulk__banner' role='status' data-testid='dt_live_bulk_banner'>
-                    {client.is_logged_in
-                        ? localize(
-                              'Bulk trading places real contracts and works on demo accounts only. Switch to your demo account to trade.'
-                          )
-                        : localize('Log in with a demo account to place trades. You can still watch the digits below.')}
+                    {localize('Sign in to your Capital FX account to use your Options Wallet for simulated trades. You can still watch live market ticks below.')}
                 </p>
             )}
+
+            <ControlledSimulationDisclosure accepted={disclosureAccepted} onChange={setDisclosureAccepted} />
 
             <div className='live-bulk__layout'>
                 <section className='live-bulk__trade' aria-label={localize('Bulk Trader')}>
@@ -441,7 +445,7 @@ const LiveBulkView = observer(() => {
 
                     <p className='live-bulk__risk'>
                         {localize(
-                            'Risk: each trade is a real contract on your demo account. You can lose the whole stake on every one, and trading many at once multiplies the loss.'
+                            'Risk: this is a controlled simulation. Outcomes are influenced by your administrator-configured probability, not solely by market movements. The full stake may be lost on each simulated trade.'
                         )}
                     </p>
                 </section>
