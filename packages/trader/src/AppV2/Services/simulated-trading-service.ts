@@ -1,0 +1,58 @@
+import { getSession } from './auth-service';
+
+export const CONTROLLED_SIMULATION_DISCLOSURE_VERSION = 'controlled-sim-v1';
+
+export type TControlledTradeRequest = {
+    market_symbol: string;
+    contract_type: 'DIGITEVEN' | 'DIGITODD' | 'DIGITOVER' | 'DIGITUNDER' | 'DIGITMATCH' | 'DIGITDIFF';
+    stake: number;
+    duration_ticks: number;
+    barrier?: number | null;
+};
+
+export type TControlledTradeResult = {
+    trade_id: string;
+    result: 'won' | 'lost';
+    stake: number;
+    payout: number;
+    profit: number;
+    entry_price: number;
+    exit_price: number;
+    duration_ticks: number;
+    configured_win_ratio: number;
+    options_wallet_balance: number;
+    simulation_mode: 'controlled_probability';
+    disclosure_version: string;
+    notice: string;
+};
+
+export const placeControlledSimulatedTrade = async (
+    trade: TControlledTradeRequest,
+    disclosureAccepted: boolean
+): Promise<TControlledTradeResult> => {
+    if (!disclosureAccepted) {
+        throw new Error('Please acknowledge the controlled-simulation disclosure before trading.');
+    }
+    const session = getSession();
+    if (!session?.access_token) throw new Error('Sign in to your Capital FX account before trading.');
+
+    const response = await fetch('https://lnvrjrvnurwcxgnjfcbt.supabase.co/functions/v1/controlled-sim-trade', {
+        method: 'POST',
+        headers: {
+            apikey: 'sb_publishable_ZYbYXNJA8bkrGjHBmrK7ag_j5vDR-ND',
+            Authorization: `Bearer ${session.access_token}`,
+            'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+            ...trade,
+            external_reference: `cfx_${crypto.randomUUID().replace(/-/g, '')}`,
+            disclosure_accepted: true,
+            disclosure_version: CONTROLLED_SIMULATION_DISCLOSURE_VERSION,
+        }),
+    });
+    const raw = await response.text();
+    let data: any = null;
+    try { data = raw ? JSON.parse(raw) : null; } catch { data = null; }
+    if (!response.ok) throw new Error(data?.error || data?.message || 'The simulated trade could not be completed.');
+    return data as TControlledTradeResult;
+};
