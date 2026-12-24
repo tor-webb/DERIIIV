@@ -241,7 +241,7 @@ export class LiveBulkTrader {
         executor.start();
     }
 
-    private onBought(id: number, info: { contract_id: number; buy_price: number; payout: number }) {
+    private onBought(id: number, info: { contract_id: number; buy_price: number; payout: number; is_simulated?: boolean }) {
         const row = this.find(id);
         if (!row) return;
         // a purchase that is confirmed after the row was given up on is still a real contract
@@ -250,6 +250,7 @@ export class LiveBulkTrader {
         this.update(id, {
             status: 'open',
             contract_id: info.contract_id,
+            is_simulated: info.is_simulated,
             buy_price: info.buy_price,
             payout: info.payout || undefined,
         });
