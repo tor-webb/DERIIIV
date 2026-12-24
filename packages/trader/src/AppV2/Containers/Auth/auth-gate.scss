@@ -20,7 +20,7 @@
     p, small { color: #a7abb4; line-height: 1.55; }
     form { display: grid; gap: 16px; margin-top: 24px; }
     label { display: grid; gap: 7px; color: #d7d9df; font-size: 13px; }
-    input { width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid #343a46; border-radius: 8px; background: #0d1016; color: white; }
+    input { width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid #343a46; border-radius: 8px; background: #0d1016; color: #fff; }
     input:focus { outline: 1px solid #d5ad64; border-color: #d5ad64; }
     form button { min-height: 46px; border: 0; border-radius: 8px; background: #d5ad64; color: #17130c; font-weight: 800; cursor: pointer; }
     form button:disabled { opacity: 0.6; cursor: wait; }
@@ -46,13 +46,13 @@
     &__brand { color: #d5ad64; font-weight: 900; letter-spacing: 0.12em; }
     &__admin { padding: 3px 7px; border-radius: 4px; background: rgba(213, 173, 100, 0.15); color: #e4c17e; font-weight: 800; }
     strong { margin-left: 6px; color: #fff; }
-    button { border: 1px solid #555b66; border-radius: 6px; padding: 6px 10px; background: transparent; color: white; cursor: pointer; }
+    button { border: 1px solid #555b66; border-radius: 6px; padding: 6px 10px; background: transparent; color: #fff; cursor: pointer; }
 }
 
 .capital-wallet-actions { display: flex; justify-content: flex-end; gap: 12px; align-items: flex-start; padding: 10px 18px; background: #121722; border-bottom: 1px solid #303744; color: #e5e7eb; }
 .capital-wallet-actions form { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; margin: 0; }
 .capital-wallet-actions label { display: grid; gap: 4px; color: #b9bec8; font-size: 11px; }
-.capital-wallet-actions input, .capital-wallet-actions select { min-height: 34px; padding: 6px 8px; border: 1px solid #424958; border-radius: 5px; background: #0b0f15; color: white; }
+.capital-wallet-actions input, .capital-wallet-actions select { min-height: 34px; padding: 6px 8px; border: 1px solid #424958; border-radius: 5px; background: #0b0f15; color: #fff; }
 .capital-wallet-actions button { min-height: 34px; padding: 6px 12px; border: 0; border-radius: 5px; background: #d5ad64; color: #17130c; font-weight: 700; }
 .capital-wallet-actions p { margin: 5px 0; color: #a9e3b7; font-size: 11px; }
 .capital-wallet-actions__pair { display: flex; gap: 8px; }
