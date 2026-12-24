@@ -2,7 +2,6 @@ import React from 'react';
 
 import {
     createWalletRequest,
-    loadAccount,
     TAuthSession,
     transferBetweenWallets,
 } from 'AppV2/Services/auth-service';
