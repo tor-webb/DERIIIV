@@ -16,9 +16,9 @@ import { getMode, MAX_OPEN_CONTRACTS, round2, TLiveMode, TLiveTransaction, valid
  *   - nothing is bought if the quote or the purchase confirmation does not arrive in time,
  *   - a contract that stops reporting is asked about again, then reported as possibly still open.
  *
- * On top of that this class refuses to run on a real-money account, spaces the purchases out so the server's request
- * limit is not hit, caps how many contracts can be open at once, and has a stop that cancels anything not yet bought.
- * It is the same demo-only rule the Voltrex and Markets auto-traders follow.
+ * The Capital FX adapter supplies a Supabase-controlled simulated executor: it uses Deriv public ticks as market data,
+ * but never sends a Deriv buy request. The class spaces requests out, caps concurrent placements, and can stop rows
+ * that have not started. The `is_virtual` option is retained for compatibility and represents platform authorization.
  */
 
 export type TLiveOrder = {
@@ -125,7 +125,7 @@ export class LiveBulkTrader {
         };
         if (this.disposed) return { ok: false, reason: localize('The trader was closed.') };
         if (!this.options.is_virtual) {
-            return refuse(localize('Bulk trading works on demo accounts only. Switch to your demo account.'));
+            return refuse(localize('Bulk trading requires an active Capital FX account session.'));
         }
         if (this.halted) return refuse(localize('Trading is stopped. Press Resume to place trades again.'));
 
