@@ -115,6 +115,8 @@ export const useLiveTrader = (disclosureAccepted: boolean) => {
     const is_virtual = !!session;
 
     const [optionsBalance, setOptionsBalance] = React.useState(0);
+    const [winRatio, setWinRatio] = React.useState(80);
+    const [tradingEnabled, setTradingEnabled] = React.useState(false);
     const balance = React.useRef(optionsBalance);
     balance.current = optionsBalance;
 
@@ -122,13 +124,20 @@ export const useLiveTrader = (disclosureAccepted: boolean) => {
         let alive = true;
         const refreshBalance = async () => {
             if (!session) {
-                if (alive) setOptionsBalance(0);
+                if (alive) {
+                    setOptionsBalance(0);
+                    setTradingEnabled(false);
+                }
                 return;
             }
             try {
                 const account = await loadAccount(session);
                 const optionsWallet = account.wallets.find(wallet => wallet.wallet_type === 'options');
-                if (alive) setOptionsBalance(Number(optionsWallet?.balance ?? 0));
+                if (alive) {
+                    setOptionsBalance(Number(optionsWallet?.balance ?? 0));
+                    setWinRatio(Number(account.winRatio ?? 80));
+                    setTradingEnabled(account.tradingEnabled === true);
+                }
             } catch {
                 if (alive) setOptionsBalance(0);
             }
@@ -171,5 +180,5 @@ export const useLiveTrader = (disclosureAccepted: boolean) => {
     const resume = React.useCallback(() => trader.current?.resume(), []);
     const reset = React.useCallback(() => trader.current?.reset(), []);
 
-    return { snapshot, place, stop, resume, reset };
+    return { snapshot, place, stop, resume, reset, winRatio, tradingEnabled };
 };
