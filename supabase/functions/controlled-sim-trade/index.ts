@@ -6,7 +6,9 @@
 const SUPABASE_URL = Deno.env.get("SUPABASE_URL")!;
 const SUPABASE_ANON_KEY = Deno.env.get("SUPABASE_ANON_KEY")!;
 const SUPABASE_SERVICE_ROLE_KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
-const DERIV_APP_ID = Deno.env.get("DERIV_APP_ID");
+// Keep the existing Deriv App ID from main/brand.config.json as the default.
+// A deployment secret may override it without changing the frontend configuration.
+const DERIV_APP_ID = Deno.env.get("DERIV_APP_ID") ?? "16929";
 
 const DISCLOSURE_VERSION = "controlled-sim-v1";
 const ALLOWED_CONTRACTS = new Set([
@@ -36,8 +38,13 @@ function payoutFor(contract: string, stake: number, barrier: number | null): num
   let multiplier = 1.95;
   if (contract === "DIGITMATCH") multiplier = 9;
   else if (contract === "DIGITDIFF") multiplier = 1.1;
-  else if (contract === "DIGITOVER" && barrier !== null) multiplier = 9.5 / Math.max(1, 9 - barrier);
-  else if (contract === "DIGITUNDER" && barrier !== null) multiplier = 9.5 / Math.max(1, barrier);
+  else if (contract === "DIGITOVER" && barrier !== null) {
+    const winningDigits = Math.max(1, 9 - barrier);
+    multiplier = Number((9.5 / winningDigits).toFixed(2));
+  } else if (contract === "DIGITUNDER" && barrier !== null) {
+    const winningDigits = Math.max(1, barrier);
+    multiplier = Number((9.5 / winningDigits).toFixed(2));
+  }
   return Number((stake * multiplier).toFixed(2));
 }
 
