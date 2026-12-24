@@ -12,7 +12,7 @@ export type TControlledTradeRequest = {
 
 export type TControlledTradeResult = {
     trade_id: string;
-    result: 'won' | 'lost';
+    result: 'won' | 'lost' | 'cancelled';
     stake: number;
     payout: number;
     profit: number;
