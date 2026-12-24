@@ -73,7 +73,8 @@ const AppShell = observer(() => {
             <InstallApp />
             <NewsNotifier />
             <PriceAlertNotifier />
-        </div>\n        </AuthGate>
+        </div>
+        </AuthGate>
     );
 });
 
