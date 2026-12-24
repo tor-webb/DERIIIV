@@ -126,7 +126,9 @@ async function readLiveTicks(
       let message: any;
       try { message = JSON.parse(String(event.data)); } catch { return; }
       if (message.error) {
-        finish(new Error(message.error.message ?? "Deriv rejected the market subscription."));
+        // The reservation RPC may still be in flight. Defer failure until it
+        // returns so a successful debit can be refunded by the outer handler.
+        failOrDefer(new Error(message.error.message ?? "Deriv rejected the market subscription."));
         return;
       }
       const quote = Number(message.tick?.quote);
