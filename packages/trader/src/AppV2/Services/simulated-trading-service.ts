@@ -4,7 +4,7 @@ export const CONTROLLED_SIMULATION_DISCLOSURE_VERSION = 'controlled-sim-v1';
 
 export type TControlledTradeRequest = {
     market_symbol: string;
-    contract_type: 'DIGITEVEN' | 'DIGITODD' | 'DIGITOVER' | 'DIGITUNDER' | 'DIGITMATCH' | 'DIGITDIFF';
+    contract_type: 'CALL' | 'PUT' | 'DIGITEVEN' | 'DIGITODD' | 'DIGITOVER' | 'DIGITUNDER' | 'DIGITMATCH' | 'DIGITDIFF';
     stake: number;
     duration_ticks: number;
     barrier?: number | null;
