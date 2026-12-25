@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:33:54.820Z",
+ "updated": "2026-12-25T07:21:08.485Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,33 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "1la066y",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-12-25T06:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "v0cgi1",
+   "title": "6 of the biggest crypto security questions this year",
+   "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
+   "published": "2026-12-25T01:49:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1mhrgzp",
+   "title": "Bitcoin trades on Christmas Day while US markets are shut, and $9bn of options expire",
+   "link": "https://investinglive.com/cryptocurrency/bitcoin-trades-on-christmas-day-while-us-markets-are-shut-and-9bn-of-options-expire/",
+   "summary": "Bitcoin was trading around $48,500 heading into Christmas Day here. US share markets are closed on Christmas Day, so Coinbase (COIN), Strategy (MSTR), listed miners and spot crypto ETFs cannot respond until Monday 28…",
+   "published": "2026-12-25T00:10:51.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
   {
    "id": "1fkyxln",
    "title": "Tokyo core inflation tops 3% in December but falls just short of forecast",
@@ -174,15 +201,6 @@
    "category": "forex"
   },
   {
-   "id": "1la066y",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-24T13:25:01.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "j1io6g",
    "title": "Russia’s largest bank Sberbank rolls out crypto trading",
    "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -215,15 +233,6 @@
    "link": "https://investinglive.com/education/should-prop-traders-carry-positions-into-the-new-year/",
    "summary": "With the Christmas and New Year holidays disrupting trading hours, should prop traders carry their open positions into 2027? First things first, whether you're allowed to hold positions overnight, over weekends or…",
    "published": "2026-12-24T10:40:13.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "18lpfxe",
-   "title": "ECB policymaker Stournaras signals a pause in February, markets eye a mid-year rate hike",
-   "link": "https://investinglive.com/central-banks/ecb-policymaker-stournaras-signals-a-pause-in-february-markets-eye-a-mid-year-rate-hike/",
-   "summary": "ECB likely to pause rate hikes at its next policy meeting No need for a more forceful response to rising inflation A smooth policy adjustment is needed to avoid hurting the real economy High uncertainty means the ECB…",
-   "published": "2026-12-24T09:58:30.000Z",
    "source": "investingLive",
    "category": "forex"
   },
@@ -296,15 +305,6 @@
    "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
    "published": "2026-12-24T00:20:48.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "gqmflp",
-   "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-   "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
-   "published": "2026-12-23T19:00:13.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
   },
