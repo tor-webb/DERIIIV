@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:26:51.611Z",
+ "updated": "2026-12-25T00:33:54.820Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -12,6 +12,33 @@
  },
  "items": [
   {
+   "id": "1fkyxln",
+   "title": "Tokyo core inflation tops 3% in December but falls just short of forecast",
+   "link": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
+   "summary": "The figures leave the case for further BOJ rate hikes intact without adding urgency. A tenth-of-a-point miss on core gives the yen little fresh support, while the in-line reading without energy offers little reason to…",
+   "published": "2026-12-24T23:34:44.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1qylape",
+   "title": "Hedge funds slash AI bets: chip exposure has halved from its 2026 peak",
+   "link": "https://investinglive.com/stocks/hedge-funds-slash-ai-bets-chip-exposure-has-halved-from-its-2026-peak/",
+   "summary": "Lighter positioning means fewer hedge funds are left to sell AI-linked shares in a hurry, which could make future falls less violent. It also leaves room for them to buy back in, so good news on AI spending or earnings…",
+   "published": "2026-12-24T22:21:16.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1g6a0a0",
+   "title": "Japan is open on 25 December 2026, Tokyo CPI data is due",
+   "link": "https://investinglive.com/central-banks/japan-is-open-on-25-december-2026-tokyo-cpi-data-is-due/",
+   "summary": "Japan is open today. I won't be around because its Christmas Day! But, I will drop in to let you know the inflation numbers from Tokyo. I'll also let you know about option expiries in another market that is open ...…",
+   "published": "2026-12-24T21:24:58.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
    "id": "rm9kde",
    "title": "US stocks close early on Christmas Eve but not without a few gifts for the bulls",
    "link": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/",
@@ -22,7 +49,7 @@
   },
   {
    "id": "i40vif",
-   "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "title": "Demand for cash jumps in Canada after cyber-attack warning",
    "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
    "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
    "published": "2026-12-24T19:16:27.000Z",
@@ -192,15 +219,6 @@
    "category": "forex"
   },
   {
-   "id": "v003io",
-   "title": "What 2026 Taught CFD Brokers About Execution Quality",
-   "link": "https://investinglive.com/education/what-2026-taught-cfd-brokers-about-execution-quality/",
-   "summary": "Two CFD liquidity providers quote the same bid and offer. One can fill a broker’s entire hedge at the offer, while the other can fill only half there. The hedge cost now depends on where the desk buys the rest. For…",
-   "published": "2026-12-24T10:32:32.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "18lpfxe",
    "title": "ECB policymaker Stournaras signals a pause in February, markets eye a mid-year rate hike",
    "link": "https://investinglive.com/central-banks/ecb-policymaker-stournaras-signals-a-pause-in-february-markets-eye-a-mid-year-rate-hike/",
@@ -217,24 +235,6 @@
    "published": "2026-12-24T09:08:08.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
-  },
-  {
-   "id": "dv4idt",
-   "title": "Heads up: Which markets are closed over the Christmas holidays?",
-   "link": "https://investinglive.com/news/heads-up-which-markets-are-closed-over-the-christmas-holidays/",
-   "summary": "If markets have been feeling a little deserted this week, things are about to get even quieter over the coming days. Here's a quick rundown of the major stock market closures over the Christmas period: 24 December…",
-   "published": "2026-12-24T07:14:23.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "yy7kdj",
-   "title": "Oil price forecast for Christmas Eve: WTI sellers push harder but gain just one cent",
-   "link": "https://investinglive.com/commodities/oil-price-forecast-for-christmas-eve-wti-sellers-push-harder-but-gain-just-one-cent/",
-   "summary": "One cent. That’s all WTI crude oil lost from open to close in the 30 minutes ending at 1:30 a.m. ET, even as sellers pressed harder. I’m still moderately bearish, but that one cent makes me reluctant to chase the…",
-   "published": "2026-12-24T07:14:09.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "zt2z1g",
@@ -630,15 +630,6 @@
    "summary": "",
    "published": "2026-12-18T09:00:00.000Z",
    "source": "ECB",
-   "category": "economy"
-  },
-  {
-   "id": "11b7i8s",
-   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the…",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-   "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-   "published": "2026-12-17T20:30:00.000Z",
-   "source": "Federal Reserve",
    "category": "economy"
   }
  ]
