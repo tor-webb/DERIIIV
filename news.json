@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:21:08.485Z",
+ "updated": "2026-12-25T14:59:16.777Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -16,7 +16,34 @@
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-25T06:00:00.000Z",
+   "published": "2026-12-25T13:33:38.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1bqoqj9",
+   "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+   "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
+   "published": "2026-12-25T13:31:41.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "sizn26",
+   "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+   "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
+   "published": "2026-12-25T09:42:25.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1r308ew",
+   "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+   "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
+   "published": "2026-12-25T08:44:07.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
   },
@@ -280,33 +307,6 @@
    "published": "2026-12-24T03:20:17.000Z",
    "source": "BBC Business",
    "category": "economy"
-  },
-  {
-   "id": "mf9o1r",
-   "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
-   "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Tether froze more than $3.7 billion in illicit assets this year.",
-   "published": "2026-12-24T02:53:07.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "q1sgs5",
-   "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-   "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
-   "published": "2026-12-24T01:28:26.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "fweba",
-   "title": "5 unsettling ways AI could change privacy forever",
-   "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
-   "published": "2026-12-24T00:20:48.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "1rs64op",
@@ -604,33 +604,6 @@
    "published": "2026-12-18T17:11:02.000Z",
    "source": "CNBC Finance",
    "category": "markets"
-  },
-  {
-   "id": "9onc8b",
-   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-   "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-   "summary": "",
-   "published": "2026-12-18T14:00:00.000Z",
-   "source": "ECB",
-   "category": "economy"
-  },
-  {
-   "id": "1v3p7n9",
-   "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
-   "link": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
-   "summary": "The Prudential Regulation Authority (PRA), Financial Conduct Authority (FCA) and the Society of Lloyd’s (Lloyd’s) have agreed to take forward a new approach for senior management function appointments at Lloyd’s…",
-   "published": "2026-12-18T10:00:00.000Z",
-   "source": "Bank of England",
-   "category": "economy"
-  },
-  {
-   "id": "3zvxc0",
-   "title": "ECB wage tracker at 2.7% in 2027",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-   "summary": "",
-   "published": "2026-12-18T09:00:00.000Z",
-   "source": "ECB",
-   "category": "economy"
   }
  ]
 }
