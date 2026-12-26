@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:27:45.017Z",
+ "updated": "2026-12-26T13:37:01.332Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,33 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "1feasog",
+   "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+   "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+   "published": "2026-12-26T12:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "ru4h1x",
+   "title": "Western public opinion towards AI defined by distrust, survey finds",
+   "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+   "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the…",
+   "published": "2026-12-26T08:08:11.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
+   "id": "psvhst",
+   "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+   "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+   "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we…",
+   "published": "2026-12-26T08:00:16.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
   {
    "id": "a9kucm",
    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
@@ -273,15 +300,6 @@
    "category": "forex"
   },
   {
-   "id": "j1io6g",
-   "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-   "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
-   "published": "2026-12-24T12:24:16.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "1n7xn51",
    "title": "How high can Nasdaq go? Why 28,500 and 29,910 are on my radar",
    "link": "https://investinglive.com/technical-analysis/how-high-can-nasdaq-go-why-28-500-and-29-910-are-on-my-radar/",
@@ -507,15 +525,6 @@
    "category": "economy"
   },
   {
-   "id": "1ly4nzw",
-   "title": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-   "link": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
-   "summary": "Marvel blockbuster overtakes Spider-Man: Brand New Day in first few days as Dune: Part Three helps drive the biggest weekend in North American box office history Early box office results suggest that hotly anticipated…",
-   "published": "2026-12-21T11:28:45.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
    "id": "90kvvu",
    "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
    "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
@@ -557,15 +566,6 @@
    "link": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
    "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop…",
    "published": "2026-12-20T14:00:07.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "oy1ksc",
-   "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
-   "link": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
-   "summary": "Predictions and forecasts are made by humans and companies looking to get a few clicks or advance their agendas A few weeks ago, a retired professor in Philadelphia was ticketed for interfering with a delivery robot on…",
-   "published": "2026-12-19T12:00:38.000Z",
    "source": "The Guardian Business",
    "category": "economy"
   }
