@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:28:46.688Z",
+ "updated": "2026-12-26T00:26:55.219Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,15 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "a9kucm",
+   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+   "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+   "published": "2026-12-25T21:50:46.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
   {
    "id": "1a2ih0z",
    "title": "Bitcoin went mainstream, but can it stay revolutionary?",
@@ -37,6 +46,15 @@
    "published": "2026-12-25T14:40:32.000Z",
    "source": "investingLive",
    "category": "forex"
+  },
+  {
+   "id": "187pn4f",
+   "title": "China warns of global economic chaos over US chip law",
+   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "published": "2026-12-25T14:01:20.000Z",
+   "source": "BBC Business",
+   "category": "economy"
   },
   {
    "id": "1la066y",
@@ -264,15 +282,6 @@
    "category": "crypto"
   },
   {
-   "id": "12iy8yi",
-   "title": "US Treasury finalizes rules for state oversight of stablecoins",
-   "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
-   "published": "2026-12-24T10:56:22.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "1n7xn51",
    "title": "How high can Nasdaq go? Why 28,500 and 29,910 are on my radar",
    "link": "https://investinglive.com/technical-analysis/how-high-can-nasdaq-go-why-28-500-and-29-910-are-on-my-radar/",
@@ -404,15 +413,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
    "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
    "published": "2026-12-23T03:03:02.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "1g0iyaw",
-   "title": "Why TV prices are beating inflation",
-   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-   "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
-   "published": "2026-12-23T00:01:37.000Z",
    "source": "BBC Business",
    "category": "economy"
   },
@@ -575,15 +575,6 @@
    "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
    "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
    "published": "2026-12-19T04:28:46.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
-  },
-  {
-   "id": "1p4wofz",
-   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-   "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-   "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-   "published": "2026-12-18T22:43:03.000Z",
    "source": "CNBC Finance",
    "category": "markets"
   }
