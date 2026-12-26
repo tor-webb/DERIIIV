@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:26:55.219Z",
+ "updated": "2026-12-26T06:27:45.017Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -568,15 +568,6 @@
    "published": "2026-12-19T12:00:38.000Z",
    "source": "The Guardian Business",
    "category": "economy"
-  },
-  {
-   "id": "rk50cg",
-   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-   "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-   "published": "2026-12-19T04:28:46.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
   }
  ]
 }
