@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:37:01.332Z",
+ "updated": "2026-12-26T18:36:59.045Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -12,6 +12,33 @@
  },
  "items": [
   {
+   "id": "1o5urid",
+   "title": "Boxing Day sales footfall down 11% year on year",
+   "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+   "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+   "published": "2026-12-26T18:08:04.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "15y02hz",
+   "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+   "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+   "published": "2026-12-26T18:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1qc3jsw",
+   "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+   "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+   "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at…",
+   "published": "2026-12-26T13:00:23.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
    "id": "1feasog",
    "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
    "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -19,6 +46,15 @@
    "published": "2026-12-26T12:00:00.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
+  },
+  {
+   "id": "1xr5ova",
+   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+   "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+   "published": "2026-12-26T09:50:53.000Z",
+   "source": "BBC Business",
+   "category": "economy"
   },
   {
    "id": "ru4h1x",
@@ -246,15 +282,6 @@
    "category": "markets"
   },
   {
-   "id": "1e18xrj",
-   "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-   "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-   "published": "2026-12-24T16:26:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "4xe4cu",
    "title": "Trump 1.0 vs. Biden vs. Trump 2.0 — How do GDP growth and inflation stack up?",
    "link": "https://investinglive.com/news/trump-1-0-vs-biden-vs-trump-2-0-how-do-gdp-growth-and-inflation-stack-up/",
@@ -390,15 +417,6 @@
    "category": "economy"
   },
   {
-   "id": "1ra2fbx",
-   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-   "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-   "published": "2026-12-23T12:36:17.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "11kjx3f",
    "title": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
    "link": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
@@ -426,15 +444,6 @@
    "category": "economy"
   },
   {
-   "id": "kkvicy",
-   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-   "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-   "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-   "published": "2026-12-23T03:03:02.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "12xbvqw",
    "title": "Christmas tree indicator points to cautious consumer spending",
    "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
@@ -458,15 +467,6 @@
    "link": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
    "summary": "Often regarded as safe haven against inflation and political turmoil, the metal is down almost 17% since 1 January Gold is poised to suffer its worst year since 2013 after a bruising 12 months for the precious metal.…",
    "published": "2026-12-22T12:00:04.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "1t7rmkm",
-   "title": "Rachel Maddow on fan Q&As, a bad back and optimism for 2027: ‘I remain fundamentally bored by Trump’",
-   "link": "https://www.theguardian.com/media/2026/dec/22/rachel-maddow-ms-now-blue-wave-interview",
-   "summary": "Veteran broadcaster said Trump’s lame duck period will be a critical time for the country and for her work on MS Now Is Rachel Maddow feeling optimistic about the future of the country after November’s “blue wave”…",
-   "published": "2026-12-22T11:00:02.000Z",
    "source": "The Guardian Business",
    "category": "economy"
   },
