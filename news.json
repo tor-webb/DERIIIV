@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:12:43.568Z",
+ "updated": "2026-12-27T09:10:21.527Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,15 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "1gle39b",
+   "title": "Bitcoin price prediction for 2027 | Six forecasts compared",
+   "link": "https://investinglive.com/cryptocurrency/bitcoin-price-prediction-for-2027-six-forecasts-compared/",
+   "summary": "Remember guessing how many gumballs were in a jar? Once someone shouts out a number, it’s hard to get it out of your head. So before I tell you where I think Bitcoin will finish 2027, write down three prices of your…",
+   "published": "2026-12-27T07:31:03.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
   {
    "id": "1o5urid",
    "title": "Boxing Day sales footfall down 11% year on year",
@@ -323,15 +332,6 @@
    "link": "https://investinglive.com/technical-analysis/na-morning-kickstart-stocks-rise-and-the-usd-slips-as-traders-head-into-christmas/",
    "summary": "The US dollar is starting the North American session on Christmas Eve mostly lower, while US stock futures are pointing to a higher opening as traders enter the traditional Santa Claus rally period. There are two…",
    "published": "2026-12-24T13:34:09.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1n7xn51",
-   "title": "How high can Nasdaq go? Why 28,500 and 29,910 are on my radar",
-   "link": "https://investinglive.com/technical-analysis/how-high-can-nasdaq-go-why-28-500-and-29-910-are-on-my-radar/",
-   "summary": "Nasdaq-100 futures held on to roughly 77% of Wednesday’s 613.5-point rebound during their first overnight pullback. By Thursday morning, buyers had recovered the rest and pushed prices above Wednesday’s high. March…",
-   "published": "2026-12-24T10:55:30.000Z",
    "source": "investingLive",
    "category": "forex"
   },
