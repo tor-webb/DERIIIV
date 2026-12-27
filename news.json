@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:10:21.527Z",
+ "updated": "2026-12-27T16:27:25.633Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,42 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "1p7k7i6",
+   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+   "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+   "published": "2026-12-27T14:00:47.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "9hn9a7",
+   "title": "The West is building walls. Build your plan B first",
+   "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
+   "published": "2026-12-27T14:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "15oh93c",
+   "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+   "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
+   "published": "2026-12-27T12:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "12770x6",
+   "title": "Gold price forecast 2027: A 32% rally would still leave gold below its record",
+   "link": "https://investinglive.com/commodities/gold-price-forecast-2027-a-32-rally-would-still-leave-gold-below-its-record/",
+   "summary": "Where do you think spot gold (XAU/USD) will close on the last trading day of 2027? Save your guess with today’s date. If you have a figure in mind for the year’s high, put it on a separate line. The number to beat is…",
+   "published": "2026-12-27T10:31:06.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
   {
    "id": "1gle39b",
    "title": "Bitcoin price prediction for 2027 | Six forecasts compared",
@@ -237,15 +273,6 @@
    "category": "forex"
   },
   {
-   "id": "1ktcixy",
-   "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-   "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
-   "published": "2026-12-24T18:00:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "b43df7",
    "title": "Trump says he will sign sweeping chip export controls. US stocks move lower",
    "link": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/",
@@ -253,15 +280,6 @@
    "published": "2026-12-24T17:58:00.000Z",
    "source": "investingLive",
    "category": "forex"
-  },
-  {
-   "id": "osqsp",
-   "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-   "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
-   "published": "2026-12-24T17:31:54.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "19bnlj",
@@ -325,15 +343,6 @@
    "published": "2026-12-24T13:34:28.000Z",
    "source": "BBC Business",
    "category": "economy"
-  },
-  {
-   "id": "1bgs4yv",
-   "title": "NA Morning Kickstart: Stocks rise and the USD slips as traders head into Christmas",
-   "link": "https://investinglive.com/technical-analysis/na-morning-kickstart-stocks-rise-and-the-usd-slips-as-traders-head-into-christmas/",
-   "summary": "The US dollar is starting the North American session on Christmas Eve mostly lower, while US stock futures are pointing to a higher opening as traders enter the traditional Santa Claus rally period. There are two…",
-   "published": "2026-12-24T13:34:09.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "zt2z1g",
@@ -432,15 +441,6 @@
    "summary": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit In 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a…",
    "published": "2026-12-23T11:00:31.000Z",
    "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "x1j16e",
-   "title": "Why new US chip controls will be all but impossible to enforce",
-   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-   "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-   "published": "2026-12-23T09:57:01.000Z",
-   "source": "BBC Business",
    "category": "economy"
   },
   {
@@ -558,15 +558,6 @@
    "summary": "",
    "published": "2026-12-21T00:00:00.000Z",
    "source": "ECB",
-   "category": "economy"
-  },
-  {
-   "id": "1smb1ms",
-   "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-   "link": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-   "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop…",
-   "published": "2026-12-20T14:00:07.000Z",
-   "source": "The Guardian Business",
    "category": "economy"
   }
  ]
