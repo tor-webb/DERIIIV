@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:27:25.633Z",
+ "updated": "2026-12-27T20:53:32.582Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -16,7 +16,25 @@
    "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
    "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
    "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-   "published": "2026-12-27T14:00:47.000Z",
+   "published": "2026-12-27T19:16:26.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1rp6xo1",
+   "title": "The $10B question: Where is crypto safe after 2026?",
+   "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
+   "published": "2026-12-27T18:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1mj9t9e",
+   "title": "Historic Paris BHV department store closes after 170 years",
+   "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+   "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+   "published": "2026-12-27T16:09:39.000Z",
    "source": "BBC Business",
    "category": "economy"
   },
@@ -46,6 +64,15 @@
    "published": "2026-12-27T10:31:06.000Z",
    "source": "investingLive",
    "category": "forex"
+  },
+  {
+   "id": "xww6zr",
+   "title": "Record rush to court before no-fault evictions ended",
+   "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+   "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+   "published": "2026-12-27T08:03:38.000Z",
+   "source": "BBC Business",
+   "category": "economy"
   },
   {
    "id": "1gle39b",
@@ -201,15 +228,6 @@
    "category": "crypto"
   },
   {
-   "id": "v0cgi1",
-   "title": "6 of the biggest crypto security questions this year",
-   "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
-   "published": "2026-12-25T01:49:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "1mhrgzp",
    "title": "Bitcoin trades on Christmas Day while US markets are shut, and $9bn of options expire",
    "link": "https://investinglive.com/cryptocurrency/bitcoin-trades-on-christmas-day-while-us-markets-are-shut-and-9bn-of-options-expire/",
@@ -336,15 +354,6 @@
    "category": "economy"
   },
   {
-   "id": "knlih",
-   "title": "Giant airship company goes into administration",
-   "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-   "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
-   "published": "2026-12-24T13:34:28.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "zt2z1g",
    "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
    "link": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
@@ -451,15 +460,6 @@
    "published": "2026-12-22T15:27:35.000Z",
    "source": "CNBC Finance",
    "category": "markets"
-  },
-  {
-   "id": "4tp39a",
-   "title": "Festive 1p supermarket veg sale causes farmer fury",
-   "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-   "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-   "published": "2026-12-22T15:02:11.000Z",
-   "source": "BBC Business",
-   "category": "economy"
   },
   {
    "id": "1ppona7",
