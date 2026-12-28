@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:53:32.582Z",
+ "updated": "2026-12-28T00:31:51.361Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,51 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "r9zhof",
+   "title": "Japan factory output rises just 0.2% in November, missing forecasts as retail sales lag",
+   "link": "https://investinglive.com/news/japan-factory-output-rises-just-0-2-in-november-missing-forecasts-as-retail-sales-lag/",
+   "summary": "Market impact: The double miss is a mild negative for the yen, as it slightly weakens the case for a quick follow-up rate rise, though the BOJ's Summary of Opinions was due at the same time and is likely to carry more…",
+   "published": "2026-12-27T23:54:32.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "qyd6dj",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+   "published": "2026-12-27T22:57:46.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1py6gmv",
+   "title": "No veto from Trump: China chip curbs set to become law despite his farm warning",
+   "link": "https://investinglive.com/stocks/no-veto-from-trump-china-chip-curbs-set-to-become-law-despite-his-farm-warning/",
+   "summary": "Market impact: Soybeans now join chip stocks as a direct test of the story, with corn, wheat and hog futures also exposed to doubts about Chinese demand. The chip restrictions were already expected to become law, so…",
+   "published": "2026-12-27T21:58:28.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "fcjx5n",
+   "title": "Beijing's \"No rare earth's for you!\" option hangs over Trump's AI chip decision",
+   "link": "https://investinglive.com/commodities/beijing-s-no-rare-earth-s-for-you-option-hangs-over-trump-s-ai-chip-decision/",
+   "summary": "Market impact: Chip stocks in Tokyo, Seoul and Taiwan are the first Asian test, with chipmaking equipment firms arguably more exposed than Nvidia because they face pressure from both governments. Rare earth producers…",
+   "published": "2026-12-27T21:20:45.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "me81ll",
+   "title": "BOJ Summary of Opinions preview: 7-2 vote puts the pace of 2027 rate hikes in focus",
+   "link": "https://investinglive.com/central-banks/boj-summary-of-opinions-preview-7-2-vote-puts-the-pace-of-2027-rate-hikes-in-focus/",
+   "summary": "Market impact: The yen is the most direct market to watch, with USD/JPY ending last week near 162, close to its weakest since July's intervention. Comments pressing for a faster pace could support the yen and push…",
+   "published": "2026-12-27T21:08:13.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
   {
    "id": "1p7k7i6",
    "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
@@ -183,15 +228,6 @@
    "category": "forex"
   },
   {
-   "id": "187pn4f",
-   "title": "China warns of global economic chaos over US chip law",
-   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-   "published": "2026-12-25T14:01:20.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "1la066y",
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -282,33 +318,6 @@
    "category": "economy"
   },
   {
-   "id": "13ad4kl",
-   "title": "US stocks close higher as the Santa Claus rally gets off to a positive start",
-   "link": "https://investinglive.com/stocks/us-stocks-close-higher-as-the-santa-claus-rally-gets-off-to-a-positive-start/",
-   "summary": "The Santa Claus rally is off and running. The major US stock indices closed solidly higher in the holiday-shortened Christmas Eve trading session, building on yesterday's gains. The Dow industrial average led the way…",
-   "published": "2026-12-24T18:10:05.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "b43df7",
-   "title": "Trump says he will sign sweeping chip export controls. US stocks move lower",
-   "link": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/",
-   "summary": "US President Donald Trump told NBC News that he intends to sign the sweeping new export controls legislation that passed unanimously through Congress earlier this week. The president said: “I think it’s a bill that can…",
-   "published": "2026-12-24T17:58:00.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "19bnlj",
-   "title": "Santa Claus rally gets off to a running start, but key technical hurdles remain",
-   "link": "https://investinglive.com/stocks/santa-claus-rally-gets-off-to-a-running-start-but-key-technical-hurdles-remain/",
-   "summary": "Santa Claus is off and running in the US stock market today. The three major indices in focus are higher by around 0.70% to 0.80% as the market kicks off the traditional Santa Claus rally period — the last five trading…",
-   "published": "2026-12-24T16:44:50.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "x641iz",
    "title": "Sale of Meta smart glasses banned in Netherlands",
    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
@@ -325,15 +334,6 @@
    "published": "2026-12-24T16:34:28.000Z",
    "source": "CNBC Finance",
    "category": "markets"
-  },
-  {
-   "id": "4xe4cu",
-   "title": "Trump 1.0 vs. Biden vs. Trump 2.0 — How do GDP growth and inflation stack up?",
-   "link": "https://investinglive.com/news/trump-1-0-vs-biden-vs-trump-2-0-how-do-gdp-growth-and-inflation-stack-up/",
-   "summary": "The US economy grew at a 4.3% annualized pace in the third quarter. Recall, the US (and some other countries), take the quarter on quarter GDP and annualize it. So 4.3% is really something like 1.07% for the quarter.…",
-   "published": "2026-12-24T15:35:28.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "1r2muz7",
@@ -539,24 +539,6 @@
    "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
    "summary": "",
    "published": "2026-12-21T11:00:00.000Z",
-   "source": "ECB",
-   "category": "economy"
-  },
-  {
-   "id": "1lcwvv7",
-   "title": "US Senate passes export-control bill amid Nvidia concerns",
-   "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-   "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack…",
-   "published": "2026-12-21T00:19:42.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "18jfpjk",
-   "title": "Philip R. Lane: The December 2026 monetary policy decision",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
-   "summary": "",
-   "published": "2026-12-21T00:00:00.000Z",
    "source": "ECB",
    "category": "economy"
   }
