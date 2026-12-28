@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:41:07.822Z",
+ "updated": "2026-12-28T18:29:01.386Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -12,38 +12,110 @@
  },
  "items": [
   {
-   "id": "qyd6dj",
-   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-   "published": "2026-12-28T07:07:03.000Z",
-   "source": "BBC Business",
-   "category": "economy"
+   "id": "y8uyl2",
+   "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+   "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+   "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+   "published": "2026-12-28T17:31:11.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
   },
   {
-   "id": "nic5bl",
-   "title": "FX chart of the day: The euro is heading for its worst year in more than a decade",
-   "link": "https://investinglive.com/forex/fx-chart-of-the-day-the-euro-is-heading-for-its-worst-year-in-more-than-a-decade/",
-   "summary": "What a difference a year can make. From trading above 1.2000 in January to hovering just under 1.0700 now, the euro is on course to record its worst annual performance against the dollar since 2015 with losses of…",
-   "published": "2026-12-28T06:37:32.000Z",
+   "id": "myp3z6",
+   "title": "Bitcoin falls below the 100-hour MA, but buyers hold the 200-hour MA",
+   "link": "https://investinglive.com/cryptocurrency/bitcoin-falls-below-the-100-hour-ma-but-buyers-hold-the-200-hour-ma/",
+   "summary": "Bitcoin is trading back between its 100- and 200-hour moving averages (blue and green lines on the chart below) after the rally last week fell short of the key swing area between $49,537 and $51,086 (see red numbered…",
+   "published": "2026-12-28T17:05:13.000Z",
    "source": "investingLive",
    "category": "forex"
   },
   {
-   "id": "1uzjlij",
-   "title": "S&P 500 futures analysis: Sellers have the edge after the Christmas weekend, but here’s where I’d look to buy the dip",
-   "link": "https://investinglive.com/news/s-p-500-futures-analysis-sellers-have-the-edge-after-the-christmas-weekend-but-here-s-where-i-d-look-to-buy-the-dip/",
-   "summary": "S&P 500 futures fell 39 points overnight. Why I’m still waiting to buy the dip Sellers have the upper hand after Christmas, but the next opportunity for day and prop traders could come from a failed attempt to push…",
-   "published": "2026-12-28T06:22:25.000Z",
+   "id": "9v1d05",
+   "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+   "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.",
+   "published": "2026-12-28T16:43:29.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "ug21xt",
+   "title": "Nasdaq composite tests key swing area after falling short of the 200-day MA",
+   "link": "https://investinglive.com/technical-analysis/nasdaq-tests-key-swing-area-after-falling-short-of-the-200-day-ma/",
+   "summary": "The Nasdaq Composite is back on the defensive after Friday's rally fell short of the 200-day moving average. The index reached a high of 25,258 on Friday, but the buyers could not extend the move to the 200-day MA,…",
+   "published": "2026-12-28T16:03:27.000Z",
    "source": "investingLive",
    "category": "forex"
   },
   {
-   "id": "18m9edr",
-   "title": "UK Rates Could Near 5% in 2027. What Would It Mean for CFD Traders?",
-   "link": "https://investinglive.com/education/uk-rates-could-near-5-in-2027-what-would-it-mean-for-cfd-traders/",
-   "summary": "Bank Rate hit 4% at the November 2026 meeting, and the forward curve that came out alongside the decision has it at roughly 4.9% by the end of 2027. Energy prices are behind most of the inflation pressure driving that…",
-   "published": "2026-12-28T06:09:40.000Z",
+   "id": "1me7c49",
+   "title": "Dallas Fed December manufacturing business index -1.9 vs +6.8 prior",
+   "link": "https://investinglive.com/news/dallas-fed-december-manufacturing-business-index-1-9-vs-6-8-prior/",
+   "summary": "Prior was +6.8 General business activity -1.9 vs +5.0 expected Prior was +6.8 Production 20.2 vs 4.4 prior New orders 5.1 vs -1.0 prior Shipments 16.2 vs 11.7 prior Employment 8.0 vs 11.6 prior Hours worked 10.9 vs…",
+   "published": "2026-12-28T15:37:16.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "jpy62s",
+   "title": "Trump: Strikes were a complete success on Cuba",
+   "link": "https://investinglive.com/news/trump-strikes-were-a-complete-success-on-cuba/",
+   "summary": "Trump speaking on the Cuba strike: Strikes were a complete success Cuba was a direct threat to the homeland Operation destroyed all targeted buildings Military objective has been accomplished Don't think more action…",
+   "published": "2026-12-28T15:05:48.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "zz6dpa",
+   "title": "Trump says there \"could be more\" strikes against Cuba",
+   "link": "https://investinglive.com/news/trump-says-there-could-be-more-strikes-against-cuba/",
+   "summary": "The FIFA Peace Prize winner says he could attack Cuba again. So far, the US has characterized the strikes as a one-off and a report even says that Cuba's leadership was warned in advance. S&P 500 futures are down 0.5%…",
+   "published": "2026-12-28T14:35:41.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "t84y9r",
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+   "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+   "published": "2026-12-28T14:33:25.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "1qg4qyz",
+   "title": "EURUSD tests the floor. Can buyers hold 1.06626?",
+   "link": "https://investinglive.com/technical-analysis/eurusd-tests-the-floor-can-buyers-hold-1-06626/",
+   "summary": "The EURUSD continues to trade with a negative technical bias, but there is a floor that is giving the buyers something to lean against. The price has been moving lower since the November 25 consolidation high near…",
+   "published": "2026-12-28T14:21:56.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1frq8mj",
+   "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+   "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
+   "published": "2026-12-28T14:17:03.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "14f6y5n",
+   "title": "Vietnam grants first crypto exchange license to SCEX",
+   "link": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license.",
+   "published": "2026-12-28T13:48:41.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "481v8",
+   "title": "US advanced good trade balance -162.7B vs -147.2B estimate",
+   "link": "https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/",
+   "summary": "The US advanced goods trade balance balloons to -162.7B vs estimate of -147.20B. Advance goods trade deficit: $162.7 billion vs $149.7 billion last month. Goods exports: $210.9 billion, down $6.6 billion or 3.0%. Goods…",
+   "published": "2026-12-28T13:32:10.000Z",
    "source": "investingLive",
    "category": "forex"
   },
@@ -52,27 +124,144 @@
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-28T06:00:00.000Z",
+   "published": "2026-12-28T13:30:05.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
   },
   {
-   "id": "1do22sn",
-   "title": "FX option expiries for 28 December 10am New York cut",
-   "link": "https://investinglive.com/orders/fx-option-expiries-for-28-december-10am-new-york-cut/",
-   "summary": "There aren't any major expiries to take note of on the day, with there being little to no interest among market players in the final trading week for the year. The only notable expiry over the next two days being in…",
-   "published": "2026-12-28T05:07:32.000Z",
+   "id": "n4cc15",
+   "title": "Morning Kickstart: US dollar rises and stocks slide as US strikes Cuba",
+   "link": "https://investinglive.com/technical-analysis/morning-kickstart-us-dollar-rises-and-stocks-slide-as-us-strikes-cuba/",
+   "summary": "The US dollar is higher against all the major currencies as the final trading week of 2026 gets underway. US stock futures are pointing to a lower open as traders return from the Christmas break to a fresh geopolitical…",
+   "published": "2026-12-28T13:28:45.000Z",
    "source": "investingLive",
    "category": "forex"
   },
   {
-   "id": "1eb0p0",
-   "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
-   "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
-   "published": "2026-12-28T04:50:19.000Z",
+   "id": "1cj10ua",
+   "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
+   "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Crypto exchanges could assess how projects protect private keys and whether they are implementing plans to adopt post-quantum cryptography.",
+   "published": "2026-12-28T13:02:24.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
+  },
+  {
+   "id": "17o4rzw",
+   "title": "How a Demo Trading Account Helps Explain Order Execution",
+   "link": "https://investinglive.com/education/how-a-demo-trading-account-helps-explain-order-execution/",
+   "summary": "A demo trading account can help explain why a share’s last-traded price is not necessarily the price at which an order executes. Comparing bid and ask quotes, order types and transaction records in a simulated…",
+   "published": "2026-12-28T12:51:51.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "ftx87l",
+   "title": "Cubo Markets Closes 2026 With a Brand-New Licence From the Mauritius FSC",
+   "link": "https://investinglive.com/education/cubo-markets-closes-2026-with-a-brand-new-licence-from-the-mauritius-fsc/",
+   "summary": "Cubo Markets ends the year with news from Mauritius. On 21 December 2026 the Financial Services Commission (FSC) licensed Cubo Markets (MU) Ltd as an investment dealer, in the category Full Service Dealer, excluding…",
+   "published": "2026-12-28T12:27:13.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1n61sdq",
+   "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
+   "link": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "eCash urged users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday to move their funds to newly created wallets.",
+   "published": "2026-12-28T12:16:09.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "gojyl4",
+   "title": "Can crypto self-custody survive the next decade?",
+   "link": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "After a turbulent year for crypto self-custody, experts see a need for stronger hardware wallet security and less reliance on traditional recovery phrases.",
+   "published": "2026-12-28T12:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1as5y48",
+   "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
+   "link": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "HMRC expects standard tokenized fund transfers to qualify for existing tax relief, provided ownership changes are reflected in official registers.",
+   "published": "2026-12-28T11:56:31.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1jvutr8",
+   "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+   "link": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025.",
+   "published": "2026-12-28T11:39:47.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1tns4ul",
+   "title": "USD/JPY continues to test Tokyo's patience in thin holiday trading",
+   "link": "https://investinglive.com/forex/usd-jpy-continues-to-test-tokyo-s-patience-in-thin-holiday-trading/",
+   "summary": "USD/JPY is continuing to push higher again today, with the currency pair climbing above the 162.00 level to trade around 162.70 - its highest level in five months. That puts it on course for a sixth straight week of…",
+   "published": "2026-12-28T11:29:26.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "971um8",
+   "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+   "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
+   "published": "2026-12-28T10:36:35.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1ipnxhc",
+   "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+   "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.",
+   "published": "2026-12-28T10:02:14.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "8r9iyt",
+   "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+   "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+   "published": "2026-12-28T09:25:52.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "q4zbtj",
+   "title": "Central Bank Decisions in December 2026: Insights from Fortrade",
+   "link": "https://investinglive.com/central-bank-decisions-december-2026-insights-fortrade/",
+   "summary": "Three of the world's major central banks announce their final decisions of 2026 this month. The Federal Reserve decides on December 9, and the European Central Bank and the Bank of England both announce on December 17.…",
+   "published": "2026-12-28T08:38:43.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "16887l7",
+   "title": "China warns of crypto mining malware targeting AI developers",
+   "link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor.",
+   "published": "2026-12-28T08:33:45.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "qyd6dj",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+   "published": "2026-12-28T08:29:23.000Z",
+   "source": "BBC Business",
+   "category": "economy"
   },
   {
    "id": "18cn9d6",
@@ -84,87 +273,6 @@
    "category": "economy"
   },
   {
-   "id": "3kp872",
-   "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-   "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
-   "published": "2026-12-28T03:28:24.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "t84y9r",
-   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-   "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-   "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
-   "published": "2026-12-28T02:29:02.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
-  },
-  {
-   "id": "1pt38un",
-   "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-   "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
-   "published": "2026-12-28T01:41:23.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "8r9iyt",
-   "title": "You don't need a receipt - your rights to return Christmas presents",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-   "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-   "published": "2026-12-28T00:45:30.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "4tywea",
-   "title": "BOJ opinions: weak yen bolstered case for December hike, but one view allows for rate cuts",
-   "link": "https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/",
-   "summary": "Market impact: The Summary gives both sides of the yen trade something to use. Alarm about currency weakness suggests a further slide in the yen could bring forward the next hike, but the lack of urgency gives buyers…",
-   "published": "2026-12-28T00:02:15.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "r9zhof",
-   "title": "Japan factory output rises just 0.2% in November, missing forecasts as retail sales lag",
-   "link": "https://investinglive.com/news/japan-factory-output-rises-just-0-2-in-november-missing-forecasts-as-retail-sales-lag/",
-   "summary": "Market impact: The double miss is a mild negative for the yen, as it slightly weakens the case for a quick follow-up rate rise, though the BOJ's Summary of Opinions was due at the same time and is likely to carry more…",
-   "published": "2026-12-27T23:54:32.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1py6gmv",
-   "title": "No veto from Trump: China chip curbs set to become law despite his farm warning",
-   "link": "https://investinglive.com/stocks/no-veto-from-trump-china-chip-curbs-set-to-become-law-despite-his-farm-warning/",
-   "summary": "Market impact: Soybeans now join chip stocks as a direct test of the story, with corn, wheat and hog futures also exposed to doubts about Chinese demand. The chip restrictions were already expected to become law, so…",
-   "published": "2026-12-27T21:58:28.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "fcjx5n",
-   "title": "Beijing's \"No rare earth's for you!\" option hangs over Trump's AI chip decision",
-   "link": "https://investinglive.com/commodities/beijing-s-no-rare-earth-s-for-you-option-hangs-over-trump-s-ai-chip-decision/",
-   "summary": "Market impact: Chip stocks in Tokyo, Seoul and Taiwan are the first Asian test, with chipmaking equipment firms arguably more exposed than Nvidia because they face pressure from both governments. Rare earth producers…",
-   "published": "2026-12-27T21:20:45.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "me81ll",
-   "title": "BOJ Summary of Opinions preview: 7-2 vote puts the pace of 2027 rate hikes in focus",
-   "link": "https://investinglive.com/central-banks/boj-summary-of-opinions-preview-7-2-vote-puts-the-pace-of-2027-rate-hikes-in-focus/",
-   "summary": "Market impact: The yen is the most direct market to watch, with USD/JPY ending last week near 162, close to its weakest since July's intervention. Comments pressing for a faster pace could support the yen and push…",
-   "published": "2026-12-27T21:08:13.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "1p7k7i6",
    "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
    "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
@@ -172,15 +280,6 @@
    "published": "2026-12-27T19:16:26.000Z",
    "source": "BBC Business",
    "category": "economy"
-  },
-  {
-   "id": "1rp6xo1",
-   "title": "The $10B question: Where is crypto safe after 2026?",
-   "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
-   "published": "2026-12-27T18:00:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "1mj9t9e",
@@ -192,33 +291,6 @@
    "category": "economy"
   },
   {
-   "id": "9hn9a7",
-   "title": "The West is building walls. Build your plan B first",
-   "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
-   "published": "2026-12-27T14:00:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "15oh93c",
-   "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-   "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
-   "published": "2026-12-27T12:00:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "12770x6",
-   "title": "Gold price forecast 2027: A 32% rally would still leave gold below its record",
-   "link": "https://investinglive.com/commodities/gold-price-forecast-2027-a-32-rally-would-still-leave-gold-below-its-record/",
-   "summary": "Where do you think spot gold (XAU/USD) will close on the last trading day of 2027? Save your guess with today’s date. If you have a figure in mind for the year’s high, put it on a separate line. The number to beat is…",
-   "published": "2026-12-27T10:31:06.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "xww6zr",
    "title": "Record rush to court before no-fault evictions ended",
    "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
@@ -226,15 +298,6 @@
    "published": "2026-12-27T08:03:38.000Z",
    "source": "BBC Business",
    "category": "economy"
-  },
-  {
-   "id": "1gle39b",
-   "title": "Bitcoin price prediction for 2027 | Six forecasts compared",
-   "link": "https://investinglive.com/cryptocurrency/bitcoin-price-prediction-for-2027-six-forecasts-compared/",
-   "summary": "Remember guessing how many gumballs were in a jar? Once someone shouts out a number, it’s hard to get it out of your head. So before I tell you where I think Bitcoin will finish 2027, write down three prices of your…",
-   "published": "2026-12-27T07:31:03.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "1o5urid",
@@ -246,31 +309,13 @@
    "category": "economy"
   },
   {
-   "id": "15y02hz",
-   "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-   "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
-   "published": "2026-12-26T18:00:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "1qc3jsw",
-   "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+   "title": "AI is everywhere. Why aren’t more businesses embracing it? | Eduardo Porter",
    "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
    "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at…",
    "published": "2026-12-26T13:00:23.000Z",
    "source": "The Guardian Business",
    "category": "economy"
-  },
-  {
-   "id": "1feasog",
-   "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-   "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
-   "published": "2026-12-26T12:00:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "1xr5ova",
@@ -298,42 +343,6 @@
    "published": "2026-12-26T08:00:16.000Z",
    "source": "The Guardian Business",
    "category": "economy"
-  },
-  {
-   "id": "a9kucm",
-   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-   "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
-   "published": "2026-12-25T21:50:46.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1a2ih0z",
-   "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-   "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
-   "published": "2026-12-25T18:00:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "gls92y",
-   "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-   "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
-   "published": "2026-12-25T16:04:58.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "11tff91",
-   "title": "Where will the S&P 500 end 2027? We put the wisdom of the crowd to the test",
-   "link": "https://investinglive.com/stocks/where-will-the-s-p-500-end-2027-we-put-the-wisdom-of-the-crowd-to-the-test/",
-   "summary": "S&P 500 forecasts for 2027 average 8,263. How wise is the crowd? The median year-end target among 34 investment teams is 8,300. That’s 70 points above the highest level I expect the index to reach all year. Remember…",
-   "published": "2026-12-25T14:40:32.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "i40vif",
@@ -397,15 +406,6 @@
    "published": "2026-12-24T03:20:17.000Z",
    "source": "BBC Business",
    "category": "economy"
-  },
-  {
-   "id": "1rs64op",
-   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
-   "published": "2026-12-23T15:55:45.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
   },
   {
    "id": "1atv9th",
@@ -513,33 +513,6 @@
    "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement…",
    "published": "2026-12-21T21:00:00.000Z",
    "source": "Federal Reserve",
-   "category": "economy"
-  },
-  {
-   "id": "c1jrlw",
-   "title": "Minutes of the Money Market Committee meeting – December 2026",
-   "link": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
-   "summary": "The Money Markets Committee is a forum for market participants and authorities to discuss the UK unsecured deposits and funding market and securities lending and repo markets.",
-   "published": "2026-12-21T12:38:39.000Z",
-   "source": "Bank of England",
-   "category": "economy"
-  },
-  {
-   "id": "90kvvu",
-   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-   "summary": "",
-   "published": "2026-12-21T11:00:00.000Z",
-   "source": "ECB",
-   "category": "economy"
-  },
-  {
-   "id": "159b1w1",
-   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
-   "summary": "",
-   "published": "2026-12-21T11:00:00.000Z",
-   "source": "ECB",
    "category": "economy"
   }
  ]
