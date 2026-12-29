@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:03:03.682Z",
+ "updated": "2026-12-29T09:50:45.288Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -12,20 +12,137 @@
  },
  "items": [
   {
-   "id": "6tgv13",
-   "title": "Goldman sees one more Fed hike, then a November cut, defying bond market bets for 2027",
-   "link": "https://investinglive.com/central-banks/goldman-sees-one-more-fed-hike-then-a-november-cut-defying-bond-market-bets-for-2027/",
-   "summary": "Market impact: If Goldman is right, the clearest effect would be at the short end of the bond market, where it expects the 2-year Treasury yield to fall from around 4.86%. Fewer hikes than priced would probably weigh…",
-   "published": "2026-12-29T00:39:04.000Z",
+   "id": "1nj11hr",
+   "title": "Lido plans January governance vote for post-quantum staking transition",
+   "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Lido’s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards.",
+   "published": "2026-12-29T09:42:18.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "tc2b7x",
+   "title": "FX chart of the day: USD/JPY remains the one to watch as intervention risks linger",
+   "link": "https://investinglive.com/forex/fx-chart-of-the-day-usd-jpy-remains-the-one-to-watch-as-intervention-risks-linger/",
+   "summary": "With markets winding down for the year, there isn't much appetite to chase moves in major currencies given the lack of liquidity. But if there's one currency pair worth keeping an eye on, I would still argue that it is…",
+   "published": "2026-12-29T08:54:11.000Z",
    "source": "investingLive",
    "category": "forex"
   },
   {
-   "id": "1st4e1t",
-   "title": "PBOC is expected to set the USD/CNY reference rate at 6.6821 – Reuters estimate",
-   "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6821-reuters-estimate/",
-   "summary": "The People’s Bank of China is due to set the daily USD/CNY reference rate at around 0115 GMT (2115 US Eastern time), a fixing that remains one of the most closely watched signals in Asian foreign exchange markets.…",
-   "published": "2026-12-29T00:26:36.000Z",
+   "id": "1qsf26i",
+   "title": "European stock market open: Mild gains as year-end trading winds down",
+   "link": "https://investinglive.com/stocks/european-stock-market-open-mild-gains-as-year-end-trading-winds-down/",
+   "summary": "Eurostoxx +0.3% Germany DAX +0.3% France CAC 40 +0.2% UK FTSE +0.3% Spain IBEX +0.2% Italy FTSE MIB +0.5% It's a modestly positive start for European stocks, with US futures also nudging higher. S&P 500 futures are up…",
+   "published": "2026-12-29T08:45:59.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "11pehcr",
+   "title": "Prop trading fees: Why 10 micro Nasdaq futures contracts can cost 3.7 times as much as one E-mini",
+   "link": "https://investinglive.com/education/prop-trading-fees-why-10-micro-nasdaq-futures-contracts-can-cost-3-7-times-as-much-as-one-e-mini/",
+   "summary": "Prop trading: Should you open two small positions or one larger trade? The fees may surprise you Two 0.01-lot positions can offer more flexibility than a single 0.02-lot position without increasing forex commissions.…",
+   "published": "2026-12-29T08:32:50.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1fpjsdw",
+   "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+   "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
+   "published": "2026-12-29T08:29:09.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "177vgcg",
+   "title": "Why predicting the economy and predicting the stock market are two different things",
+   "link": "https://investinglive.com/education/why-predicting-the-economy-and-predicting-the-stock-market-are-two-different-things/",
+   "summary": "You: The US economy is going to boom and grow strongly next year.Somebody: Surely, that means the stock market is going to go up, right? Right? I'm sure most of us have been in such a situation before when talking…",
+   "published": "2026-12-29T06:50:11.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "g0b6om",
+   "title": "Prop trading explained. What happens when your margin level drops from 200% to 100%?",
+   "link": "https://investinglive.com/education/prop-trading-explained-what-happens-when-your-margin-level-drops-from-200-to-100/",
+   "summary": "What happens when a prop trader’s margin level hits 100%? Nine profitable Nasdaq trades leave $1,202.96 in free margin. A hypothetical 50-point reversal shows how a trader could breach a challenge limit long before…",
+   "published": "2026-12-29T06:40:50.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1blgh5h",
+   "title": "How to find your niche as a prop trader",
+   "link": "https://investinglive.com/education/how-to-find-your-niche-as-a-prop-trader/",
+   "summary": "When starting a prop trading challenge, it's extremely easy to get caught up in finding the best market or trading strategy to hit your profit target. But in trying to get to the finish line, I would argue that a…",
+   "published": "2026-12-29T06:20:11.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1k0ezen",
+   "title": "Flexible Trading Accounts: How AFC LIVE Gives Traders More Control Over Costs and Leverage",
+   "link": "https://investinglive.com/education/flexible-trading-accounts-how-afc-live-gives-traders-more-control-over-costs-and-leverage/",
+   "summary": "No two traders approach financial markets in the same way. An active forex trader, an investor seeking exposure to gold and a trader using automated strategies may all access the same global markets, but their trading…",
+   "published": "2026-12-29T06:09:13.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "2jmo1u",
+   "title": "Some Nasdaq traders may see a sleepy market and short but this analysis and opinion says Long",
+   "link": "https://investinglive.com/technical-analysis/some-nasdaq-traders-may-see-a-sleepy-market-and-short-but-this-analysis-and-opinion-says-long/",
+   "summary": "Nasdaq futures look sleepy. I’d rather buy a dip than go short My Nasdaq futures analysis for prop traders and day traders also points to a level worth watching for a bigger rally. A hold above 28,283 could put 28,355…",
+   "published": "2026-12-29T05:33:53.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "rwguir",
+   "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+   "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
+   "published": "2026-12-29T04:57:30.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1rl1y66",
+   "title": "investingLive Asia-Pacific market news: Asia stocks shrug off Cuba strikes",
+   "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/",
+   "summary": "Summary: March Brent rose about 1.2% to around $89 and WTI 1.3% to near $81 as tanker attacks kept Hormuz in focus Trump claimed the US has \"total control\" of the strait, while Iran again ruled out talks unless its…",
+   "published": "2026-12-29T04:33:10.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "4f3tgd",
+   "title": "Standard Chartered sees gold averaging $4,500 in early 2027, but headwinds remain",
+   "link": "https://investinglive.com/commodities/standard-chartered-sees-gold-averaging-4-500-in-early-2027-but-headwinds-remain/",
+   "summary": "Market impact: Gold may stay sensitive to US inflation data, Treasury yields and the dollar, with a January Fed hike the first major hurdle. Much of that move is already expected, so guidance on what follows could…",
+   "published": "2026-12-29T03:25:45.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "5welc7",
+   "title": "One ETH whale may be cutting losses as another swaps Bitcoin for more",
+   "link": "https://investinglive.com/cryptocurrency/one-eth-whale-may-be-cutting-losses-as-another-swaps-bitcoin-for-more/",
+   "summary": "Market impact: Neither trade is large enough to set the direction of ETH, which was trading around $1,570 on Tuesday. The Bitcoin swaps are more relevant to the ETH/BTC ratio, because they add demand for one coin while…",
+   "published": "2026-12-29T03:14:11.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "flumk6",
+   "title": "A mystery buyer put $4.2 million into gold tokens in three days",
+   "link": "https://investinglive.com/commodities/a-mystery-buyer-put-4-2-million-into-gold-tokens-in-three-days/",
+   "summary": "Market impact:A purchase of this size is too small to move gold, and it says little about the direction of BTC or ETH. Rates are the bigger driver: traders put the chance of a January Fed increase at roughly 85%, a…",
+   "published": "2026-12-29T02:22:04.000Z",
    "source": "investingLive",
    "category": "forex"
   },
@@ -39,33 +156,6 @@
    "category": "crypto"
   },
   {
-   "id": "19u0tgm",
-   "title": "Goldman sees no US recession if AI spending slumps, but stocks are the weak link",
-   "link": "https://investinglive.com/stocks/goldman-sees-no-us-recession-if-ai-spending-slumps-but-stocks-are-the-weak-link/",
-   "summary": "Market impact: A disorderly AI selloff would probably lift expectations for Fed cuts, supporting short-dated Treasuries and weighing on the dollar, although demand for safety could blur the currency move. Technology…",
-   "published": "2026-12-28T23:33:33.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1y8m0ac",
-   "title": "Two tankers struck near Oman in Strait of Hormuz, testing oil market's calm",
-   "link": "https://investinglive.com/commodities/two-tankers-struck-near-oman-in-strait-of-hormuz-testing-oil-market-s-calm/",
-   "summary": "Market impact: The first effect may show up in shipping rather than crude, through higher war-risk insurance, dearer freight and more cautious shipowners. That would raise the cost of moving Gulf oil even if no supply…",
-   "published": "2026-12-28T23:13:01.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "si77o6",
-   "title": "Five companies are driving 55% of America's investment surge. History has seen the like",
-   "link": "https://investinglive.com/stock-market-update/five-companies-are-driving-55-of-america-s-investment-surge-history-has-seen-the-like/",
-   "summary": "Market impact: Reliance on so few spenders makes capital expenditure guidance from the largest technology companies a market-wide signal, not just a stock-specific one. A cut by even one or two could ripple through…",
-   "published": "2026-12-28T22:23:54.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "1la066y",
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -75,24 +165,6 @@
    "category": "crypto"
   },
   {
-   "id": "1ain2ht",
-   "title": "China vows chip-law retaliation, but January 10 is the first real rare earth test",
-   "link": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/",
-   "summary": "Market impact: South Korean chipmakers have been the clearest pressure point in Asia, with SK Hynix down almost 4% and Samsung Electronics nearly 3% lower on Monday, while the Shanghai Composite slipped just 0.1%. The…",
-   "published": "2026-12-28T21:51:58.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "dbx69y",
-   "title": "investingLive Americas FX news wrap 28 Dec: US stocks fall as chip concerns temper Santa Claus rally",
-   "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/",
-   "summary": "Bitcoin falls below the 100-hour MA, but buyers hold the 200-hour MA Dallas Fed December manufacturing business index -1.9 vs +6.8 prior Trump: Strikes were a complete success on Cuba Trump says there \"could be more\"…",
-   "published": "2026-12-28T21:29:19.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "57drzu",
    "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
    "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -100,15 +172,6 @@
    "published": "2026-12-28T21:14:45.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
-  },
-  {
-   "id": "1ea08lb",
-   "title": "Economic and event calendar in Asia Tuesday, December 29, 2026: all eyes on the warmonger",
-   "link": "https://investinglive.com/commodities/economic-and-event-calendar-in-asia-tuesday-december-29-2026-all-eyes-on-the-warmonger/",
-   "summary": "Markets treated the US strike on Cuba as a reason to buy dollars and sell cruise lines, not as a threat to oil supply. Kickstart: US dollar rises and stocks slide as US strikes Cuba The data agenda in Asia today is…",
-   "published": "2026-12-28T21:01:32.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "1wftro4",
@@ -147,15 +210,6 @@
    "category": "markets"
   },
   {
-   "id": "myp3z6",
-   "title": "Bitcoin falls below the 100-hour MA, but buyers hold the 200-hour MA",
-   "link": "https://investinglive.com/cryptocurrency/bitcoin-falls-below-the-100-hour-ma-but-buyers-hold-the-200-hour-ma/",
-   "summary": "Bitcoin is trading back between its 100- and 200-hour moving averages (blue and green lines on the chart below) after the rally last week fell short of the key swing area between $49,537 and $51,086 (see red numbered…",
-   "published": "2026-12-28T17:05:13.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "9v1d05",
    "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
    "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -163,33 +217,6 @@
    "published": "2026-12-28T16:43:29.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
-  },
-  {
-   "id": "ug21xt",
-   "title": "Nasdaq composite tests key swing area after falling short of the 200-day MA",
-   "link": "https://investinglive.com/technical-analysis/nasdaq-tests-key-swing-area-after-falling-short-of-the-200-day-ma/",
-   "summary": "The Nasdaq Composite is back on the defensive after Friday's rally fell short of the 200-day moving average. The index reached a high of 25,258 on Friday, but the buyers could not extend the move to the 200-day MA,…",
-   "published": "2026-12-28T16:03:27.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1me7c49",
-   "title": "Dallas Fed December manufacturing business index -1.9 vs +6.8 prior",
-   "link": "https://investinglive.com/news/dallas-fed-december-manufacturing-business-index-1-9-vs-6-8-prior/",
-   "summary": "Prior was +6.8 General business activity -1.9 vs +5.0 expected Prior was +6.8 Production 20.2 vs 4.4 prior New orders 5.1 vs -1.0 prior Shipments 16.2 vs 11.7 prior Employment 8.0 vs 11.6 prior Hours worked 10.9 vs…",
-   "published": "2026-12-28T15:37:16.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "jpy62s",
-   "title": "Trump: Strikes were a complete success on Cuba",
-   "link": "https://investinglive.com/news/trump-strikes-were-a-complete-success-on-cuba/",
-   "summary": "Trump speaking on the Cuba strike: Strikes were a complete success Cuba was a direct threat to the homeland Operation destroyed all targeted buildings Military objective has been accomplished Don't think more action…",
-   "published": "2026-12-28T15:05:48.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "t84y9r",
@@ -215,33 +242,6 @@
    "link": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license.",
    "published": "2026-12-28T13:48:41.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1cj10ua",
-   "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
-   "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Crypto exchanges could assess how projects protect private keys and whether they are implementing plans to adopt post-quantum cryptography.",
-   "published": "2026-12-28T13:02:24.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1n61sdq",
-   "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
-   "link": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "eCash urged users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday to move their funds to newly created wallets.",
-   "published": "2026-12-28T12:16:09.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "gojyl4",
-   "title": "Can crypto self-custody survive the next decade?",
-   "link": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "After a turbulent year for crypto self-custody, experts see a need for stronger hardware wallet security and less reliance on traditional recovery phrases.",
-   "published": "2026-12-28T12:00:00.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
   },
@@ -478,24 +478,6 @@
    "published": "2026-12-22T12:00:04.000Z",
    "source": "The Guardian Business",
    "category": "economy"
-  },
-  {
-   "id": "1tvjcrq",
-   "title": "Bank of England statement: Persia International Bank Plc",
-   "link": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
-   "summary": "Statement from the Bank of England",
-   "published": "2026-12-22T09:10:00.000Z",
-   "source": "Bank of England",
-   "category": "economy"
-  },
-  {
-   "id": "k0p5qa",
-   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-   "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-   "published": "2026-12-22T05:53:00.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
   }
  ]
 }
