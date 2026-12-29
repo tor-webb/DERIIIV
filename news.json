@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:50:45.288Z",
+ "updated": "2026-12-29T17:40:59.447Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,168 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "vr0heq",
+   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+   "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
+   "published": "2026-12-29T16:52:31.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "s71vj6",
+   "title": "Nvidia technical analysis: Converging 5-minute MAs give buyers a level to lean against",
+   "link": "https://investinglive.com/education/nvidia-technical-analysis-converging-5-minute-mas-give-buyers-a-level-to-lean-against/",
+   "summary": "Nvidia shares moved higher at the open today and extended above a topside trend line on the 5-minute chart. The price reached $143.15, but the momentum on the break faded fast (within the first 5 minute bar). The price…",
+   "published": "2026-12-29T16:45:32.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "r7oxuy",
+   "title": "Discount retailer Poundstretcher on brink of administration",
+   "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+   "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+   "published": "2026-12-29T16:18:28.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "188ziez",
+   "title": "EURUSD consolidates between the 200-hour MA and the floor at 1.0662. Which way will it break?",
+   "link": "https://investinglive.com/education/eurusd-consolidates-between-the-200-hour-ma-and-the-floor-at-1-0662-which-way-will-it-break/",
+   "summary": "The EURUSD is consolidating near the lows of its recent trading range as the year winds down. The trend since the November high has been decidedly to the downside, but over the last few weeks, the sellers have run into…",
+   "published": "2026-12-29T15:34:27.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "qehf02",
+   "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+   "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features.",
+   "published": "2026-12-29T15:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "s4slfq",
+   "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+   "link": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+   "summary": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
+   "published": "2026-12-29T14:51:07.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "13l9cvh",
+   "title": "US indices open little changed",
+   "link": "https://investinglive.com/stocks/us-indices-open-little-changed/",
+   "summary": "The major US stock indices are opening little changed after yesterday's declines put a dent in the Santa Claus rally. There is some buying in select AI-related shares, but there is little conviction in either direction…",
+   "published": "2026-12-29T14:47:02.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "sdwj08",
+   "title": "Case Schiller home price index +0.2% vs 0.1% estimate. YoY 2.4% vs 2.6% last month.",
+   "link": "https://investinglive.com/news/case-schiller-home-price-index-0-2-vs-0-1-estimate-yoy-2-4-vs-2-6-last-month/",
+   "summary": "National Home Price Index YoY: +1.9%. Prior +2.1%. 10-City Composite YoY: +3.4%. Prior +3.5%. 20-City Composite YoY: +2.4% vs 2.6% last month. National Home Price Index MoM (seasonally adjusted): +0.1%. 10-City…",
+   "published": "2026-12-29T14:27:30.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "146tiij",
+   "title": "Goldman Sachs: AI is adding half a point to US core inflation but it won't last",
+   "link": "https://investinglive.com/stocks/goldman-sachs-ai-is-adding-half-a-point-to-us-core-inflation-but-it-won-t-last/",
+   "summary": "The AI boom is showing up in consumer prices but it will fade by this time next year and that's another reason to be optimistic abotu Fed rate cuts. Goldman Sachs estimates it's currently adding about 0.5 percentage…",
+   "published": "2026-12-29T14:18:05.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "18844x3",
+   "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+   "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
+   "published": "2026-12-29T13:46:45.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "49j7kc",
+   "title": "Kickstarting the NA session: Yields move higher as the markets face a growing wall of worry",
+   "link": "https://investinglive.com/news/kickstarting-the-na-session-yields-move-higher-as-the-markets-face-a-growing-wall-of-worry/",
+   "summary": "As North American traders enter the final three trading days of 2026 (the holiday markets will continue to influence trading) , the markets continue to climb a wall of worry. US stocks are mixed in premarket trading,…",
+   "published": "2026-12-29T13:32:12.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1la066y",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-12-29T13:28:28.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "okvdoi",
+   "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+   "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading.",
+   "published": "2026-12-29T12:51:46.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1qj0388",
+   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+   "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
+   "published": "2026-12-29T12:11:54.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "covy6j",
+   "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+   "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
+   "published": "2026-12-29T11:00:20.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "yqcdrd",
+   "title": "Crypto’s biggest market winners and losers of 2026",
+   "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.",
+   "published": "2026-12-29T11:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "rovijo",
+   "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+   "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%.",
+   "published": "2026-12-29T10:35:56.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1e2umx1",
+   "title": "Minutes of the Standards Advisory Panel - November 2026",
+   "link": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+   "summary": "The latest meeting of the Standards Advisory Panel (SAP)",
+   "published": "2026-12-29T09:52:26.000Z",
+   "source": "Bank of England",
+   "category": "economy"
+  },
   {
    "id": "1nj11hr",
    "title": "Lido plans January governance vote for post-quantum staking transition",
@@ -57,29 +219,11 @@
    "category": "crypto"
   },
   {
-   "id": "177vgcg",
-   "title": "Why predicting the economy and predicting the stock market are two different things",
-   "link": "https://investinglive.com/education/why-predicting-the-economy-and-predicting-the-stock-market-are-two-different-things/",
-   "summary": "You: The US economy is going to boom and grow strongly next year.Somebody: Surely, that means the stock market is going to go up, right? Right? I'm sure most of us have been in such a situation before when talking…",
-   "published": "2026-12-29T06:50:11.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "g0b6om",
    "title": "Prop trading explained. What happens when your margin level drops from 200% to 100%?",
    "link": "https://investinglive.com/education/prop-trading-explained-what-happens-when-your-margin-level-drops-from-200-to-100/",
    "summary": "What happens when a prop trader’s margin level hits 100%? Nine profitable Nasdaq trades leave $1,202.96 in free margin. A hypothetical 50-point reversal shows how a trader could breach a challenge limit long before…",
    "published": "2026-12-29T06:40:50.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1blgh5h",
-   "title": "How to find your niche as a prop trader",
-   "link": "https://investinglive.com/education/how-to-find-your-niche-as-a-prop-trader/",
-   "summary": "When starting a prop trading challenge, it's extremely easy to get caught up in finding the best market or trading strategy to hit your profit target. But in trying to get to the finish line, I would argue that a…",
-   "published": "2026-12-29T06:20:11.000Z",
    "source": "investingLive",
    "category": "forex"
   },
@@ -111,96 +255,6 @@
    "category": "crypto"
   },
   {
-   "id": "1rl1y66",
-   "title": "investingLive Asia-Pacific market news: Asia stocks shrug off Cuba strikes",
-   "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/",
-   "summary": "Summary: March Brent rose about 1.2% to around $89 and WTI 1.3% to near $81 as tanker attacks kept Hormuz in focus Trump claimed the US has \"total control\" of the strait, while Iran again ruled out talks unless its…",
-   "published": "2026-12-29T04:33:10.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "4f3tgd",
-   "title": "Standard Chartered sees gold averaging $4,500 in early 2027, but headwinds remain",
-   "link": "https://investinglive.com/commodities/standard-chartered-sees-gold-averaging-4-500-in-early-2027-but-headwinds-remain/",
-   "summary": "Market impact: Gold may stay sensitive to US inflation data, Treasury yields and the dollar, with a January Fed hike the first major hurdle. Much of that move is already expected, so guidance on what follows could…",
-   "published": "2026-12-29T03:25:45.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "5welc7",
-   "title": "One ETH whale may be cutting losses as another swaps Bitcoin for more",
-   "link": "https://investinglive.com/cryptocurrency/one-eth-whale-may-be-cutting-losses-as-another-swaps-bitcoin-for-more/",
-   "summary": "Market impact: Neither trade is large enough to set the direction of ETH, which was trading around $1,570 on Tuesday. The Bitcoin swaps are more relevant to the ETH/BTC ratio, because they add demand for one coin while…",
-   "published": "2026-12-29T03:14:11.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "flumk6",
-   "title": "A mystery buyer put $4.2 million into gold tokens in three days",
-   "link": "https://investinglive.com/commodities/a-mystery-buyer-put-4-2-million-into-gold-tokens-in-three-days/",
-   "summary": "Market impact:A purchase of this size is too small to move gold, and it says little about the direction of BTC or ETH. Rates are the bigger driver: traders put the chance of a January Fed increase at roughly 85%, a…",
-   "published": "2026-12-29T02:22:04.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1665ybo",
-   "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-   "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
-   "published": "2026-12-29T00:20:45.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1la066y",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-28T21:59:07.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "57drzu",
-   "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-   "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers.",
-   "published": "2026-12-28T21:14:45.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1wftro4",
-   "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-   "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
-   "published": "2026-12-28T20:56:12.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "22iz34",
-   "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-   "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
-   "published": "2026-12-28T19:40:06.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "i93806",
-   "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-   "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
-   "published": "2026-12-28T19:17:10.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "y8uyl2",
    "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
    "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
@@ -210,15 +264,6 @@
    "category": "markets"
   },
   {
-   "id": "9v1d05",
-   "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-   "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.",
-   "published": "2026-12-28T16:43:29.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "t84y9r",
    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
    "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
@@ -226,24 +271,6 @@
    "published": "2026-12-28T14:33:25.000Z",
    "source": "CNBC Finance",
    "category": "markets"
-  },
-  {
-   "id": "1frq8mj",
-   "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-   "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
-   "published": "2026-12-28T14:17:03.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "14f6y5n",
-   "title": "Vietnam grants first crypto exchange license to SCEX",
-   "link": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license.",
-   "published": "2026-12-28T13:48:41.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "8r9iyt",
@@ -399,15 +426,6 @@
    "category": "economy"
   },
   {
-   "id": "awkmyf",
-   "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-   "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-   "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-   "published": "2026-12-24T03:20:17.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "1atv9th",
    "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
    "link": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
@@ -458,24 +476,6 @@
    "link": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
    "summary": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit In 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a…",
    "published": "2026-12-23T11:00:31.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "12xbvqw",
-   "title": "Christmas tree indicator points to cautious consumer spending",
-   "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
-   "published": "2026-12-22T15:27:35.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
-  },
-  {
-   "id": "1ppona7",
-   "title": "Gold poised for worst year since 2013 and first annual fall in four years",
-   "link": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
-   "summary": "Often regarded as safe haven against inflation and political turmoil, the metal is down almost 17% since 1 January Gold is poised to suffer its worst year since 2013 after a bruising 12 months for the precious metal.…",
-   "published": "2026-12-22T12:00:04.000Z",
    "source": "The Guardian Business",
    "category": "economy"
   }
