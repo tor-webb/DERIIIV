@@ -16,8 +16,6 @@ import Assistant from '../Assistant';
 import PriceAlertNotifier from '../Markets/price-alert-notifier';
 import NewsNotifier from '../News/news-notifier';
 
-import AuthGate from '../Auth/auth-gate';
-
 import './app-shell.scss';
 
 // Pages that get the phone tab bar (the Trade page is matched exactly, below, because '/' prefixes every path).
@@ -54,7 +52,6 @@ const AppShell = observer(() => {
         (location.pathname === routes.index || MOBILE_NAV_ROUTES.some(route => location.pathname.startsWith(route)));
 
     return (
-        <AuthGate>
         <div
             className={classNames('app-shell', {
                 'app-shell--has-top-nav': !isMobile,
@@ -75,7 +72,6 @@ const AppShell = observer(() => {
             <NewsNotifier />
             <PriceAlertNotifier />
         </div>
-        </AuthGate>
     );
 });
 

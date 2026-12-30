@@ -216,7 +216,6 @@ export type TLiveTransaction = {
     /** Local number, so the list keeps its order. */
     id: number;
     contract_id?: number;
-    is_simulated?: boolean;
     contract_type: TContractType;
     /** Short text such as "Differs 5". */
     label: string;
