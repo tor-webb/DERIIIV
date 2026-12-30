@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:30:25.840Z",
+ "updated": "2026-12-30T18:58:59.171Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,195 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "fj0yzk",
+   "title": "Bittensor co-founder pledges to repay users after $39M hack",
+   "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations.",
+   "published": "2026-12-30T18:25:50.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1j4utd0",
+   "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+   "link": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+   "summary": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding The boss of Gucci is battling to contain a public relations disaster after describing his top customers…",
+   "published": "2026-12-30T17:57:32.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
+   "id": "1yco1ux",
+   "title": "European stocks rise as US stocks slide",
+   "link": "https://investinglive.com/news/european-stocks-rise-as-us-stocks-slide/",
+   "summary": "s London/European traders head for the exits, the major European stock indices are closing higher, with the German DAX leading the way. In contrast, the major US indices are lower, with the Russell 2000 leading the…",
+   "published": "2026-12-30T17:11:24.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1dacjt3",
+   "title": "Luxury group Kering’s CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
+   "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+   "summary": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’ Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video In London, the stock market is ending the year on…",
+   "published": "2026-12-30T17:00:09.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
+   "id": "u6wt9x",
+   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+   "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+   "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+   "published": "2026-12-30T16:27:31.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1nwiab2",
+   "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+   "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
+   "published": "2026-12-30T16:21:32.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "buss98",
+   "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+   "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.",
+   "published": "2026-12-30T15:59:01.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1cwczk3",
+   "title": "US crude oil inventories rise 4.960M vs -2.100M expected",
+   "link": "https://investinglive.com/commodities/us-crude-oil-inventories-rise-4-960m-vs-2-100m-expected/",
+   "summary": "Crude oil: +4.960M vs -2.100M expected. Prior +0.828M. Distillates: +4.383M vs +2.562M expected. Prior +1.661M. Gasoline: -0.463M vs +3.258M expected. Prior +0.877M. The private American Petroleum Institute (API) data…",
+   "published": "2026-12-30T15:39:15.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "y4gugn",
+   "title": "Kremlin: New round of Ukraine talks in Abu Dhabi as early as January",
+   "link": "https://investinglive.com/news/kremlin-new-round-of-ukraine-talks-in-abu-dhabi-as-early-as-january/",
+   "summary": "Trump and Putin spoke by phone today and the headlines are constructive. Trump said Russia has released 1,000 prisoners and that another 1,404 will be swapped tomorrow, 702 from each side. \"I get the strong feeling…",
+   "published": "2026-12-30T15:37:40.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1acppdm",
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+   "published": "2026-12-30T15:32:19.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "v2sy31",
+   "title": "USDCHF moves above key hourly moving averages. Stay above keeps the buyers in control.",
+   "link": "https://investinglive.com/technical-analysis/usdchf-moves-above-key-hourly-moving-averages-stay-above-keeps-the-buyers-in-control/",
+   "summary": "The USDCHF moved back above its 100- and 200-hour moving averages yesterday, and in trading today, the price has been able to stay above the area on the dips. That keeps the buyers more in control in the short term.…",
+   "published": "2026-12-30T15:18:25.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1mnan83",
+   "title": "USDJPY races lower on intervention fears, but bounces. The 100-hour MA is now the next battle zone.",
+   "link": "https://investinglive.com/technical-analysis/usdjpy-races-lower-on-intervention-fears-but-bounces-the-100-hour-ma-is-now-the-next-battle-zone/",
+   "summary": "The USDJPY took a tumble lower overnight, falling from 162.79 to 162.05 (74 pips) in a short time before bouncing back higher. The sharp move fueled speculation that Japanese authorities may have intervened to support…",
+   "published": "2026-12-30T14:47:57.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1st6qpa",
+   "title": "EURUSD breaks the floor. Sellers take control.",
+   "link": "https://investinglive.com/technical-analysis/eurusd-breaks-the-floor-sellers-take-control/",
+   "summary": "The EURUSD moved higher yesterday, but the rally stalled against the falling 200-hour MA (green line on the chart below). The buyers had their opportunity to take back some control. They could not get the job done. The…",
+   "published": "2026-12-30T14:11:29.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "10h4f75",
+   "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+   "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shielded pool with quantum-resistant alternatives.",
+   "published": "2026-12-30T13:48:57.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "16hud7m",
+   "title": "Morning Kickstart: US dollar mostly higher as markets await the Fed minutes",
+   "link": "https://investinglive.com/news/morning-kickstart-us-dollar-mostly-higher-as-markets-await-the-fed-minutes/",
+   "summary": "The US dollar is mostly higher to start the North American session, with the AUD the weakest of the major currencies and the JPY the strongest. US stock futures are implying a mixed opening, with the Nasdaq 100 leading…",
+   "published": "2026-12-30T13:22:31.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1la066y",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-12-30T13:20:30.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1ppo86z",
+   "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+   "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi.",
+   "published": "2026-12-30T13:07:52.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "fw9z8a",
+   "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+   "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
+   "published": "2026-12-30T13:03:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "7jse5f",
+   "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+   "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
+   "published": "2026-12-30T11:44:23.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1r1xm3o",
+   "title": "investingLive European session wrap: Markets in a quiet mood as the year winds down",
+   "link": "https://investinglive.com/news/investinglive-european-session-wrap-markets-in-a-quiet-mood-as-the-year-winds-down/",
+   "summary": "Headlines: Is the Santa Claus rally already running out of Christmas cheer? European stock market open: A quiet start as year-end trading winds down Gold chart of the day: The $3,500 mark is starting to look a little…",
+   "published": "2026-12-30T11:06:47.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1koqs73",
+   "title": "Forget the corporate ladder: gen Zers are building careers through content creation",
+   "link": "https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
+   "summary": "As entry-level jobs become harder to find, young people are using their online followings to attract clients and bypass the traditional career path When Anushka Tyagi, 21, took a gap year after high school, she never…",
+   "published": "2026-12-30T11:00:18.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
   {
    "id": "w8hec3",
    "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
@@ -93,114 +282,6 @@
    "category": "forex"
   },
   {
-   "id": "1lpar91",
-   "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
-   "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance.",
-   "published": "2026-12-30T07:44:17.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "m2abfd",
-   "title": "UK house prices slip into annual decline as housing market ends 2026 on a soft note",
-   "link": "https://investinglive.com/news/uk-house-prices-slip-into-annual-decline-as-housing-market-ends-2026-on-a-soft-note/",
-   "summary": "UK December Nationwide house prices -0.4% vs -0.2% m/m expected Prior -0.2% UK December Nationwide house prices -0.1% vs +0.2% y/y expected Prior 0.0% That's a miss on estimates as UK annual house price growth grinds…",
-   "published": "2026-12-30T07:00:58.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1v8koo1",
-   "title": "Gold's December seasonality looks set to fall flat, will January suffer the same fate?",
-   "link": "https://investinglive.com/commodities/gold-s-december-seasonality-looks-set-to-fall-flat-will-january-suffer-the-same-fate/",
-   "summary": "Well, well, well. It appears that Santa won't be delivering much joy to gold buyers this year. Over the past decade, December has developed a reputation for being one of the stronger months for gold. However, there…",
-   "published": "2026-12-30T06:15:43.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1la066y",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-30T06:00:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "16hilbz",
-   "title": "Is the Santa Claus rally already running out of Christmas cheer?",
-   "link": "https://investinglive.com/stocks/is-the-santa-claus-rally-already-running-out-of-christmas-cheer/",
-   "summary": "Santa did make an appearance on Wall Street on Christmas Eve. However, it seems that he might have left a few presents behind. For those unfamiliar, the concept of the Santa Claus rally refers to the tendency for US…",
-   "published": "2026-12-30T05:40:43.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1fsao1c",
-   "title": "Gold chart of the day: The $3,500 mark is starting to look a little too close for comfort",
-   "link": "https://investinglive.com/commodities/gold-chart-of-the-day-the-3-500-mark-is-starting-to-look-a-little-too-close-for-comfort/",
-   "summary": "It's not quite the end to the year that gold bugs would have hoped for. The precious metal continues to struggle in holiday-thin trading and is now hovering around $3,550, with a test of the $3,500 mark looking quite…",
-   "published": "2026-12-30T05:20:43.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "177l35s",
-   "title": "FX option expiries for 30 December 10am New York cut",
-   "link": "https://investinglive.com/orders/fx-option-expiries-for-30-december-10am-new-york-cut/",
-   "summary": "There aren't any major expiries to take note of on the day, although there is one that could be of relevance given the prevailing market conditions. That being for AUD/USD at the 0.6490 level, just 5 pips away from the…",
-   "published": "2026-12-30T04:50:43.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "31xbf",
-   "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-   "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
-   "published": "2026-12-30T03:58:16.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "17fjw6q",
-   "title": "investingLive Asia-Pacific market news: Chip shares sink Seoul",
-   "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/",
-   "summary": "Is Oracle's $15.7 billion chip loan another case of AI's circular financing? The US economy looks fine. That may not protect your shares Hedge funds are betting big against the euro. Don't assume a rebound is due…",
-   "published": "2026-12-30T03:57:37.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "v4ampp",
-   "title": "Is Oracle's $15.7 billion chip loan another case of AI's circular financing?",
-   "link": "https://investinglive.com/education/is-oracle-s-15-7-billion-chip-loan-another-case-of-ai-s-circular-financing/",
-   "summary": "Market impact: Supplier loans can keep AI spending going when other lenders become more cautious, which supports chip orders in the short term. They also tie the fortunes of chipmakers, data centre owners and AI…",
-   "published": "2026-12-30T02:55:29.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "di51cm",
-   "title": "The US economy looks fine. That may not protect your shares",
-   "link": "https://investinglive.com/stocks/the-us-economy-looks-fine-that-may-not-protect-your-shares/",
-   "summary": "Market impact: If this analysis is right, strong jobs or growth figures may offer shares less protection than investors expect. Company borrowing costs and demand for new AI-linked debt could give an earlier sign of…",
-   "published": "2026-12-30T02:08:26.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "7lc8i7",
-   "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
-   "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
-   "published": "2026-12-30T01:54:18.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "rgmbkx",
    "title": "India's biggest corporate feuds that went public in 2026",
    "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
@@ -219,40 +300,13 @@
    "category": "economy"
   },
   {
-   "id": "uh3wzg",
-   "title": "21Shares to shutter 9 US crypto ETFs in January",
-   "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
-   "published": "2026-12-29T23:02:40.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "13traa2",
-   "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-   "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
-   "published": "2026-12-29T22:12:43.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1015ldc",
-   "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-   "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue.",
-   "published": "2026-12-29T22:09:54.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1x8u51u",
-   "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-   "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
-   "published": "2026-12-29T21:59:45.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
+   "id": "1wb85rv",
+   "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+   "summary": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is probably violating the constitution by letting Wall Street firms pay $100,000 a month to…",
+   "published": "2026-12-29T21:59:52.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
   },
   {
    "id": "1nyprfj",
@@ -261,6 +315,15 @@
    "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
    "published": "2026-12-29T19:00:00.000Z",
    "source": "Federal Reserve",
+   "category": "economy"
+  },
+  {
+   "id": "i51shq",
+   "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+   "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "summary": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack.…",
+   "published": "2026-12-29T17:50:11.000Z",
+   "source": "The Guardian Business",
    "category": "economy"
   },
   {
@@ -280,6 +343,15 @@
    "published": "2026-12-29T14:51:07.000Z",
    "source": "CNBC Finance",
    "category": "markets"
+  },
+  {
+   "id": "hpy55c",
+   "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+   "link": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+   "summary": "Economic data from 2026 shows why the US economy has felt unstable for many during a rollercoaster year It was a rollercoaster year for the US economy: war in the Middle East, record-high gas prices, the two largest…",
+   "published": "2026-12-29T11:00:50.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
   },
   {
    "id": "1e2umx1",
@@ -354,15 +426,6 @@
    "category": "economy"
   },
   {
-   "id": "xww6zr",
-   "title": "Record rush to court before no-fault evictions ended",
-   "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
-   "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
-   "published": "2026-12-27T08:03:38.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "1o5urid",
    "title": "Boxing Day sales footfall down 11% year on year",
    "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
@@ -381,29 +444,11 @@
    "category": "economy"
   },
   {
-   "id": "1xr5ova",
-   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-   "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-   "published": "2026-12-26T09:50:53.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "ru4h1x",
    "title": "Western public opinion towards AI defined by distrust, survey finds",
    "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
    "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the…",
    "published": "2026-12-26T08:08:11.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "psvhst",
-   "title": "From AI crash to El Niño: five threats to the global economy in 2027",
-   "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-   "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we…",
-   "published": "2026-12-26T08:00:16.000Z",
    "source": "The Guardian Business",
    "category": "economy"
   },
@@ -432,51 +477,6 @@
    "summary": "",
    "published": "2026-12-24T07:00:00.000Z",
    "source": "ECB",
-   "category": "economy"
-  },
-  {
-   "id": "1atv9th",
-   "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-   "link": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-   "summary": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or…",
-   "published": "2026-12-23T14:38:20.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "1idvboe",
-   "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-   "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-   "summary": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and…",
-   "published": "2026-12-23T14:22:17.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "120cmsf",
-   "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
-   "link": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
-   "summary": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has…",
-   "published": "2026-12-23T14:00:00.000Z",
-   "source": "Bank of England",
-   "category": "economy"
-  },
-  {
-   "id": "13dm8qu",
-   "title": "Family values: Trump sons’ business dealings in Democrats’ sights in 2027",
-   "link": "https://www.theguardian.com/us-news/2026/dec/23/don-jr-eric-trump-investigations-democrats",
-   "summary": "Don Jr and Eric Trump have been warned that they face congressional investigations over their booming wealth Top Democrats readying new investigations in Congress have Donald Trump’s sons Don Jr and Eric in their…",
-   "published": "2026-12-23T13:00:32.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "11kjx3f",
-   "title": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
-   "link": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
-   "summary": "Income inequality is rising, but everyone is still shopping – some on luxuries, some on necessities. How long can it last? If there’s any place to escape the gloominess of today’s economy, it would be here: on Madison…",
-   "published": "2026-12-23T12:30:32.000Z",
-   "source": "The Guardian Business",
    "category": "economy"
   }
  ]
