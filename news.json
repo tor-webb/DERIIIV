@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:01:27.093Z",
+ "updated": "2026-12-30T03:36:43.176Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -12,6 +12,132 @@
  },
  "items": [
   {
+   "id": "1pw5hld",
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "published": "2026-12-30T03:24:29.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "v4ampp",
+   "title": "Is Oracle's $15.7 billion chip loan another case of AI's circular financing?",
+   "link": "https://investinglive.com/education/is-oracle-s-15-7-billion-chip-loan-another-case-of-ai-s-circular-financing/",
+   "summary": "Market impact: Supplier loans can keep AI spending going when other lenders become more cautious, which supports chip orders in the short term. They also tie the fortunes of chipmakers, data centre owners and AI…",
+   "published": "2026-12-30T02:55:29.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "di51cm",
+   "title": "The US economy looks fine. That may not protect your shares",
+   "link": "https://investinglive.com/stocks/the-us-economy-looks-fine-that-may-not-protect-your-shares/",
+   "summary": "Market impact: If this analysis is right, strong jobs or growth figures may offer shares less protection than investors expect. Company borrowing costs and demand for new AI-linked debt could give an earlier sign of…",
+   "published": "2026-12-30T02:08:26.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "7lc8i7",
+   "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+   "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
+   "published": "2026-12-30T01:54:18.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "rgmbkx",
+   "title": "India's biggest corporate feuds that went public in 2026",
+   "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+   "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+   "published": "2026-12-30T01:40:10.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "hwh5gn",
+   "title": "Hedge funds are betting big against the euro. Don't assume a rebound is due",
+   "link": "https://investinglive.com/education/hedge-funds-are-betting-big-against-the-euro-don-t-assume-a-rebound-is-due/",
+   "summary": "Market impact: A weaker euro helps European exporters when overseas sales are converted back home, but it raises the cost of oil and other goods priced in dollars. That could make the European Central Bank's inflation…",
+   "published": "2026-12-30T01:39:39.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "r0cabn",
+   "title": "China's 2027 subsidies favour EVs over fridges, phones and petrol cars",
+   "link": "https://investinglive.com/stocks/china-s-2027-subsidies-favour-evs-over-fridges-phones-and-petrol-cars/",
+   "summary": "Market impact: Electric car makers are the clearest potential winners, while appliance, smartphone and petrol car sellers face losing a source of demand. The end of support could also leave a gap in early 2027 if…",
+   "published": "2026-12-30T01:31:14.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1d8djcw",
+   "title": "PBOC sets USD/ CNY reference rate for today at 6.6998 (vs. estimate at 6.6802)",
+   "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-6998-vs-estimate-at-6-6802/",
+   "summary": "The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. Earlier: PBOC is expected to set the USD/CNY reference rate at 6.6802 – Reuters estimate PBOC injects 211.5 billion yuan of…",
+   "published": "2026-12-30T01:16:30.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "g2f6e0",
+   "title": "10 stocks make up a third of the US market. Do their profits justify it?",
+   "link": "https://investinglive.com/stocks/10-stocks-make-up-a-third-of-the-us-market-do-their-profits-justify-it/",
+   "summary": "Market impact: Heavy concentration means earnings and guidance from a few companies can move whole indexes, even when most other shares are steady. Passive funds add to that link, because money flowing in or out is…",
+   "published": "2026-12-30T00:53:42.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "l7an4",
+   "title": "PBOC is expected to set the USD/CNY reference rate at 6.6802 – Reuters estimate",
+   "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6802-reuters-estimate/",
+   "summary": "Chinese yuan heads for a gain of almost 5% in 2026, even against a strong dollar The Chinese yuan is ending 2026 with one of the more surprising gains in currency markets. It has risen almost 5% against the US dollar,…",
+   "published": "2026-12-30T00:35:29.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1efll78",
+   "title": "Why is March Brent cheaper than February? Oil's $2 price gap explained",
+   "link": "https://investinglive.com/education/why-is-march-brent-cheaper-than-february-oil-s-2-price-gap-explained/",
+   "summary": "Market impact: The switch may produce misleading headlines and chart signals, especially in thin holiday trade. Automated alerts and technical levels based on the front month are most at risk of a false signal. For the…",
+   "published": "2026-12-30T00:07:48.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "l3tzq",
+   "title": "Burry says the AI bubble has burst. So why isn't he shorting Nvidia?",
+   "link": "https://investinglive.com/stocks/burry-says-the-ai-bubble-has-burst-so-why-isn-t-he-shorting-nvidia/",
+   "summary": "Market impact: Nvidia is the obvious pressure point, but weaker AI spending would also reach memory makers such as Samsung Electronics and SK Hynix, along with Taiwan's chip sector. Companies that borrow heavily to…",
+   "published": "2026-12-29T23:39:18.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "uh3wzg",
+   "title": "21Shares to shutter 9 US crypto ETFs in January",
+   "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
+   "published": "2026-12-29T23:02:40.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1sdudsw",
+   "title": "Stock perps halted at Coinbase and Kalshi: what US traders need to know",
+   "link": "https://investinglive.com/education/stock-perps-halted-at-coinbase-and-kalshi-what-us-traders-need-to-know/",
+   "summary": "Market impact: Coinbase and Kalshi lose momentum in a new product line, though the hit to Coinbase's earnings is hard to judge, as it had offered the contracts for only two weeks. Established exchanges and options…",
+   "published": "2026-12-29T22:42:32.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
    "id": "1la066y",
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -19,6 +145,15 @@
    "published": "2026-12-29T22:19:46.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
+  },
+  {
+   "id": "1s30qus",
+   "title": "What happens to bitcoin if Satoshi's $53 billion stash finally moves?",
+   "link": "https://investinglive.com/education/what-happens-to-bitcoin-if-satoshi-s-53-billion-stash-finally-moves/",
+   "summary": "Market impact:Bitcoin would probably take the first hit from a credible Satoshi alert, with bitcoin-heavy companies such as Strategy (MSTR) and listed miners exposed to the same swing. Coinbase (COIN) could see heavier…",
+   "published": "2026-12-29T22:17:22.000Z",
+   "source": "investingLive",
+   "category": "forex"
   },
   {
    "id": "13traa2",
@@ -57,24 +192,6 @@
    "category": "forex"
   },
   {
-   "id": "o7wbkk",
-   "title": "Trump weighs return to major Iran combat, but oil slips below $90",
-   "link": "https://investinglive.com/commodities/trump-weighs-return-to-major-iran-combat-but-oil-slips-below-90/",
-   "summary": "Market impact: With so little fear in the price, oil looks more exposed to bad news than good. A confirmed return to combat could send Brent sharply higher, particularly in thin holiday trade, and lift shipping and…",
-   "published": "2026-12-29T21:45:29.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1onzxho",
-   "title": "Fed minutes preview: three things to watch as markets bet on a January rate hike",
-   "link": "https://investinglive.com/central-banks/fed-minutes-preview-three-things-to-watch-as-markets-bet-on-a-january-rate-hike/",
-   "summary": "Market impact: Bonds go into the release on the back foot, with the US 10-year yield above 5% after weak demand at this week's Treasury auctions. A more hawkish tone could push yields and the dollar higher and weigh on…",
-   "published": "2026-12-29T21:27:55.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "1owbky3",
    "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
    "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -84,24 +201,6 @@
    "category": "crypto"
   },
   {
-   "id": "m84riq",
-   "title": "investingLive Americas FX news wrap 29 Dec: It’s a Wrap: US stocks slip as the 10-year yield extends above 5%. Gold and Bitcoin tumble",
-   "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/",
-   "summary": "Oil falls for the fourth day as a confounding year winds down Gold breaks below another key floor as the dollar and yields move higher European stocks close mostly higher as US equities drift lower and yields rise Case…",
-   "published": "2026-12-29T21:11:06.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "j9wlrj",
-   "title": "GBPUSD moves lower and tests a key floor. A break below 1.27028 opens the door to the downside.",
-   "link": "https://investinglive.com/technical-analysis/gbpusd-moves-lower-and-tests-a-key-floor-a-break-below-1-27028-opens-the-door-to-the-downside/",
-   "summary": "The GBPUSD is moving lower today, with the price breaking back below its converged 100- and 200-hour moving averages near 1.2773 and heading toward a key swing area between 1.2713 and 1.27288. Looking at the hourly…",
-   "published": "2026-12-29T20:44:36.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "ne95m",
    "title": "Ethereum to pause attester slashing amid AI security concerns",
    "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -109,15 +208,6 @@
    "published": "2026-12-29T20:35:54.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
-  },
-  {
-   "id": "hpadla",
-   "title": "Oil falls for the fourth day as a confounding year winds down",
-   "link": "https://investinglive.com/commodities/oil-falls-for-the-fourth-day-as-a-confounding-year-winds-down/",
-   "summary": "WTI crude settled at $79.93 on Tuesday, down 96 cents. The decline came despite ongoing ship strikes in the Strait of Hormuz and nearby ship-to-ship transfer points. The war doesn't appear to be any closer to a…",
-   "published": "2026-12-29T19:46:56.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "fo4qrj",
@@ -138,15 +228,6 @@
    "category": "economy"
   },
   {
-   "id": "1te82zf",
-   "title": "Gold breaks below another key floor as the dollar and yields move higher",
-   "link": "https://investinglive.com/commodities/gold-breaks-below-another-key-floor-as-the-dollar-and-yields-move-higher/",
-   "summary": "Gold is under pressure today, with the fundamental winds blowing in the direction of the sellers. The US dollar is mostly higher, and US Treasury yields are also moving higher. Of note, the 10-year yield is putting…",
-   "published": "2026-12-29T18:18:38.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "1dsbuud",
    "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
    "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -154,15 +235,6 @@
    "published": "2026-12-29T17:41:49.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
-  },
-  {
-   "id": "vkgrvq",
-   "title": "European stocks close mostly higher as US equities drift lower and yields rise",
-   "link": "https://investinglive.com/stocks/european-stocks-close-mostly-higher-as-us-equities-drift-lower-and-yields-rise/",
-   "summary": "As London/European traders head for the exits, the major European stock indices are closing mostly higher, although the gains are relatively modest. Italy's FTSE MIB is leading the way, while France's CAC is bucking…",
-   "published": "2026-12-29T17:08:53.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "vr0heq",
@@ -174,15 +246,6 @@
    "category": "crypto"
   },
   {
-   "id": "s71vj6",
-   "title": "Nvidia technical analysis: Converging 5-minute MAs give buyers a level to lean against",
-   "link": "https://investinglive.com/education/nvidia-technical-analysis-converging-5-minute-mas-give-buyers-a-level-to-lean-against/",
-   "summary": "Nvidia shares moved higher at the open today and extended above a topside trend line on the 5-minute chart. The price reached $143.15, but the momentum on the break faded fast (within the first 5 minute bar). The price…",
-   "published": "2026-12-29T16:45:32.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "r7oxuy",
    "title": "Discount retailer Poundstretcher on brink of administration",
    "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
@@ -190,15 +253,6 @@
    "published": "2026-12-29T16:18:28.000Z",
    "source": "BBC Business",
    "category": "economy"
-  },
-  {
-   "id": "188ziez",
-   "title": "EURUSD consolidates between the 200-hour MA and the floor at 1.0662. Which way will it break?",
-   "link": "https://investinglive.com/education/eurusd-consolidates-between-the-200-hour-ma-and-the-floor-at-1-0662-which-way-will-it-break/",
-   "summary": "The EURUSD is consolidating near the lows of its recent trading range as the year winds down. The trend since the November high has been decidedly to the downside, but over the last few weeks, the sellers have run into…",
-   "published": "2026-12-29T15:34:27.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "qehf02",
@@ -217,42 +271,6 @@
    "published": "2026-12-29T14:51:07.000Z",
    "source": "CNBC Finance",
    "category": "markets"
-  },
-  {
-   "id": "13l9cvh",
-   "title": "US indices open little changed",
-   "link": "https://investinglive.com/stocks/us-indices-open-little-changed/",
-   "summary": "The major US stock indices are opening little changed after yesterday's declines put a dent in the Santa Claus rally. There is some buying in select AI-related shares, but there is little conviction in either direction…",
-   "published": "2026-12-29T14:47:02.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "sdwj08",
-   "title": "Case Schiller home price index +0.2% vs 0.1% estimate. YoY 2.4% vs 2.6% last month.",
-   "link": "https://investinglive.com/news/case-schiller-home-price-index-0-2-vs-0-1-estimate-yoy-2-4-vs-2-6-last-month/",
-   "summary": "National Home Price Index YoY: +1.9%. Prior +2.1%. 10-City Composite YoY: +3.4%. Prior +3.5%. 20-City Composite YoY: +2.4% vs 2.6% last month. National Home Price Index MoM (seasonally adjusted): +0.1%. 10-City…",
-   "published": "2026-12-29T14:27:30.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "18844x3",
-   "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-   "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
-   "published": "2026-12-29T13:46:45.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "okvdoi",
-   "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
-   "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading.",
-   "published": "2026-12-29T12:51:46.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "1e2umx1",
@@ -378,24 +396,6 @@
    "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we…",
    "published": "2026-12-26T08:00:16.000Z",
    "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "i40vif",
-   "title": "Demand for cash jumps in Canada after cyber-attack warning",
-   "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-   "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-   "published": "2026-12-24T19:16:27.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "x641iz",
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-   "published": "2026-12-24T16:40:54.000Z",
-   "source": "BBC Business",
    "category": "economy"
   },
   {
