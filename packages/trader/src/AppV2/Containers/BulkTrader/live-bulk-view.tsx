@@ -7,7 +7,6 @@ import { Field, money, SelectField, toNumber } from '../StakeTools/stake-tools-u
 
 import { MAX_TICKS } from './bulk-api';
 import { MARKETS } from './bulk-markets';
-import { useBulkSim } from './bulk-sim-controller';
 import { MAX_DURATION_TICKS } from './bulk-utils';
 import DigitPicker from './digit-picker';
 import {
@@ -43,9 +42,8 @@ const tickDirection = (current: number | null, previous: number | null): 'up' | 
 
 const LiveBulkView = observer(() => {
     const { client } = useStore();
-    const sim = useBulkSim();
     const currency = client.currency || 'USD';
-    const can_trade = sim.active || (!!client.is_logged_in && !!client.is_virtual);
+    const can_trade = !!client.is_logged_in && !!client.is_virtual;
 
     const [symbol, setSymbol] = React.useState('R_100');
     const [mode, setMode] = React.useState<TLiveMode>('even_odd');
