@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T00:23:45.524Z",
+ "updated": "2026-12-31T07:01:25.994Z",
  "sources": {
   "investingLive /feed": 12,
-  "Federal Reserve /feeds/press_all.xml": 12,
+  "Federal Reserve /feeds/press_all.xml": "error: HTTP 404",
   "ECB /rss/press.html": 12,
   "Bank of England /rss/news": 12,
   "Cointelegraph /rss": 12,
@@ -12,10 +12,154 @@
  },
  "items": [
   {
+   "id": "1la066y",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-12-31T06:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "vl5cxt",
+   "title": "FX option expiries for 31 December 10am New York cut",
+   "link": "https://investinglive.com/orders/fx-option-expiries-for-31-december-10am-new-york-cut/",
+   "summary": "There are no significant expiries to take note of on the day, with the full list seen below. Given the lack of anything on the board, trading sentiment will continue to be dictated by year-end flows and thinner…",
+   "published": "2026-12-31T05:51:20.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "16y952d",
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "published": "2026-12-31T05:26:06.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1gju6eh",
+   "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+   "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
+   "published": "2026-12-31T05:09:07.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1h9bvac",
+   "title": "investingLive Asia-Pacific market: US to put 15% tariff on refined copper from January 1",
+   "link": "https://investinglive.com/news/investinglive-asia-pacific-market-us-to-put-15-tariff-on-refined-copper-from-january-1/",
+   "summary": "Summary US to put a 15% tariff on refined copper from January 1, 2027, with 30% planned from January 1, 2028 Brent near $86.90 and WTI near $78.80, both up about 3% Saudi-led coalition says it destroyed a missile aimed…",
+   "published": "2026-12-31T02:53:48.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "10iuo75",
+   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+   "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+   "published": "2026-12-31T02:14:05.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "19z2ct7",
+   "title": "Oil rises more than 2% as Riyadh alert puts Saudi supply risk back in focus",
+   "link": "https://investinglive.com/commodities/oil-rises-more-than-2-as-riyadh-alert-puts-saudi-supply-risk-back-in-focus/",
+   "summary": "Market impact The risk of disruption to Saudi supplies is back in the oil price, recovering much of Wednesday's inventory-led fall. Confirmed damage around Yanbu would matter far more than further alerts in Riyadh.…",
+   "published": "2026-12-31T02:13:51.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "19x0f66",
+   "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+   "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+   "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+   "published": "2026-12-31T01:52:39.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "5feqgx",
+   "title": "China's factories shrink for a third month, but high-tech makers are still growing",
+   "link": "https://investinglive.com/news/china-s-factories-shrink-for-a-third-month-but-high-tech-makers-are-still-growing/",
+   "summary": "Market impact The headline number matched forecasts, so there is little surprise to move markets. The better non-manufacturing and composite readings are mildly supportive for the yuan and the Australian dollar,…",
+   "published": "2026-12-31T01:47:28.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "u0wtlf",
+   "title": "China PMI: Manufacturing 49.5 (expected 49.5) Services 50.0 (prior 49.7)",
+   "link": "https://investinglive.com/news/china-pmi-manufacturing-49-5-expected-49-5-services-50-0-prior-49-7/",
+   "summary": "I'll have more to come on this separately Manufacturing PMI: 49.5 expected 49.5, prior 49.4 Non-manufacturing PMI: 50.0 prior 49.7 Composite PMI: 50.4 prior 50.0 Preview/background here: Event calendar in Asia…",
+   "published": "2026-12-31T01:32:21.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1hbsfd",
+   "title": "PBOC sets USD/ CNY reference rate for today at 6.6988 (vs. estimate at 6.6659)",
+   "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-6988-vs-estimate-at-6-6659/",
+   "summary": "The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. More here . PBOC injects 993.5 billion yuan of overnight reverse repurchase operations, rate 1.25% 211.5 billion yuan of…",
+   "published": "2026-12-31T01:17:27.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1q4roze",
+   "title": "Bitcoin tests $50,000 as developers drop a divisive rule from their quantum plan",
+   "link": "https://investinglive.com/cryptocurrency/bitcoin-tests-50-000-as-developers-drop-a-divisive-rule-from-their-quantum-plan/",
+   "summary": "A narrower split between developers removes one source of uncertainty for bitcoin, but short covering makes the late jump a weak guide to conviction. Holding above $50,000, a level that has repeatedly capped rebounds…",
+   "published": "2026-12-31T00:54:31.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1pv0py1",
+   "title": "How do oil traders make money if they don't bet on price? Three ways to profit",
+   "link": "https://investinglive.com/education/how-do-oil-traders-make-money-if-they-don-t-bet-on-price-three-ways-to-profit/",
+   "summary": "Market impact: The next chapter for these firms may be harder. If Gulf shipping returns to normal and 2027 brings the expected surplus, regional price gaps could narrow and leave less to earn from moving oil. A surplus…",
+   "published": "2026-12-31T00:09:01.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "e30eoa",
+   "title": "PBOC is expected to set the USD/CNY reference rate at 6.6659 – Reuters estimate",
+   "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6659-reuters-estimate/",
+   "summary": "The People’s Bank of China is due to set the daily USD/CNY reference rate at around 0115 GMT (2115 US Eastern time), a fixing that remains one of the most closely watched signals in Asian foreign exchange markets.…",
+   "published": "2026-12-31T00:08:41.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "5gjea6",
+   "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+   "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+   "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+   "published": "2026-12-31T00:07:05.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "16e3125",
+   "title": "US companies plan 4% price rises in 2027. Why the Fed fears it’s becoming a habit",
+   "link": "https://investinglive.com/central-banks/us-companies-plan-4-price-rises-in-2027-why-the-fed-fears-it-s-becoming-a-habit/",
+   "summary": "Market impact: This gives traders a different set of clues to follow. If the Fed is watching how companies behave, January's earnings season could matter for interest rates as well as shares. Firms that show they can…",
+   "published": "2026-12-31T00:01:23.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
    "id": "1m1x3ss",
-   "title": "US agencies name cryptographic algorithms at risk from AI advances",
+   "title": "NSA names cryptographic algorithms at risk from AI advances",
    "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Five agencies urged faster migration away from vulnerable cryptography after mathematical discoveries by AI labs.",
+   "summary": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.",
    "published": "2026-12-30T23:26:58.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
@@ -48,33 +192,6 @@
    "category": "forex"
   },
   {
-   "id": "30dz90",
-   "title": "Tankers are being hit in the Gulf. So why is oil falling?",
-   "link": "https://investinglive.com/commodities/tankers-are-being-hit-in-the-gulf-so-why-is-oil-falling/",
-   "summary": "Market impact: Oil's calm depends on a few critical places staying open, so the danger is concentrated even if prices don't show it. Traders may get an earlier warning from export volumes, freight rates and insurance…",
-   "published": "2026-12-30T22:22:45.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1la066y",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-30T22:19:54.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1xyvz17",
-   "title": "Only 17 companies have ranked among America's top three spenders since 1950",
-   "link": "https://investinglive.com/stock-market-update/only-17-companies-have-ranked-among-america-s-top-three-spenders-since-1950/",
-   "summary": "Market impact: For investors, the list is a reminder that leadership in spending tends to follow the big infrastructure needs of each era. Today that puts chipmakers, power suppliers and data centre builders in line…",
-   "published": "2026-12-30T22:12:25.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "1dtm58n",
    "title": "Trump signs law banning war, death bets on US prediction markets: Report",
    "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -93,24 +210,6 @@
    "category": "crypto"
   },
   {
-   "id": "13bbsfb",
-   "title": "Trump weighs resuming major Iran strikes in days as security team meets",
-   "link": "https://investinglive.com/commodities/trump-weighs-resuming-major-iran-strikes-in-days-as-security-team-meets/",
-   "summary": "Market impact: Oil is the market most exposed to the outcome, and the risks look uneven. Crude had already fallen before any result emerged, so a decision to strike could prompt a fast rebound, made worse by thin…",
-   "published": "2026-12-30T21:26:09.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "cx8dc8",
-   "title": "investingLive Americas FX news wrap 30 Dec: It's a Wrap: Hawkish Fed minutes add to stock market woes",
-   "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/",
-   "summary": "Oil falls 3%, with Brent near $87, as US crude stocks jump by 5 million barrels Google’s Gemini AI code was stolen. Wall Street still doesn’t know how bad it is Fed minutes: Almost all participants see further rate…",
-   "published": "2026-12-30T21:21:47.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "h4zq45",
    "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
    "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
@@ -118,33 +217,6 @@
    "published": "2026-12-30T21:20:02.000Z",
    "source": "The Guardian Business",
    "category": "economy"
-  },
-  {
-   "id": "1jsqcd3",
-   "title": "Oil falls 3%, with Brent near $87, as US crude stocks jump by 5 million barrels",
-   "link": "https://investinglive.com/commodities/oil-falls-3-with-brent-near-87-as-us-crude-stocks-jump-by-5-million-barrels/",
-   "summary": "Market impact: Crude's muted response to conflict headlines suggests traders want evidence of lost barrels before paying up for risk. That leaves the market vulnerable to a sharp rebound if supply is actually hit,…",
-   "published": "2026-12-30T21:14:08.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1jdyngb",
-   "title": "Event calendar in Asia Thursday, Dec. 31, 2026: China PMIs after impactful FOMC minutes",
-   "link": "https://investinglive.com/central-banks/event-calendar-in-asia-thursday-dec-31-2026-china-pmis-after-impactful-fomc-minutes/",
-   "summary": "The minutes of the Federal Reserve's December 8-9 meeting, released on Wednesday, landed on the hawkish side. All participants backed the 25 basis point rate hike, and almost all saw further increases as likely to be…",
-   "published": "2026-12-30T20:54:04.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "19b3o6u",
-   "title": "AUDUSD Technicals: AUDUSD sellers take back control",
-   "link": "https://investinglive.com/technical-analysis/audusd-technicals-audusd-sellers-take-back-control/",
-   "summary": "The AUDUSD is moving lower today, with the technicals tilting more in favor of the sellers. Looking at the hourly chart above, the rebound off the December 16 low saw the price move back above the 100- and 200-hour…",
-   "published": "2026-12-30T20:04:52.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "57hwga",
@@ -174,15 +246,6 @@
    "category": "markets"
   },
   {
-   "id": "1fq94ol",
-   "title": "Google’s Gemini AI code was stolen. Wall Street still doesn’t know how bad it is",
-   "link": "https://investinglive.com/news/google-s-gemini-ai-code-was-stolen-wall-street-still-doesn-t-know-how-bad-it-is/",
-   "summary": "Google’s Gemini AI code was stolen. The market still doesn’t know how bad it is. Alphabet faces a new source of uncertainty following a Christmas cyberattack. Whether hackers obtained software code or the underlying AI…",
-   "published": "2026-12-30T19:39:29.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "cauxlm",
    "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
    "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -199,33 +262,6 @@
    "published": "2026-12-30T19:09:45.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
-  },
-  {
-   "id": "6l40v",
-   "title": "Fed minutes: Almost all participants see further rate hikes as appropriate",
-   "link": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/",
-   "summary": "The minutes from the Federal Reserve's December 8–9 FOMC meeting have been released: Almost all participants judged further rate hikes would likely be appropriate under their baseline outlooks. All participants…",
-   "published": "2026-12-30T19:05:30.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "ap5v7n",
-   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-   "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-   "published": "2026-12-30T19:00:00.000Z",
-   "source": "Federal Reserve",
-   "category": "economy"
-  },
-  {
-   "id": "xxgec8",
-   "title": "FOMC meeting minutes ahead. Stocks under pressure and near the lows for the day.",
-   "link": "https://investinglive.com/central-banks/fomc-meeting-minutes-ahead-stocks-under-pressure-and-near-the-lows-for-the-day/",
-   "summary": "Traders will be looking for more clues on the pace of Fed rate hikes in 2027. The minutes from the December 8–9 FOMC meeting will be released at the top of the hour (2 PM ET). Recall, the Fed raised rates by 25 basis…",
-   "published": "2026-12-30T18:55:04.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "fj0yzk",
@@ -282,24 +318,6 @@
    "category": "economy"
   },
   {
-   "id": "10h4f75",
-   "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
-   "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shielded pool with quantum-resistant alternatives.",
-   "published": "2026-12-30T13:48:57.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1ppo86z",
-   "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
-   "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi.",
-   "published": "2026-12-30T13:07:52.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "1koqs73",
    "title": "Forget the corporate ladder: gen Zers are building careers through content creation",
    "link": "https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
@@ -342,15 +360,6 @@
    "summary": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is probably violating the constitution by letting Wall Street firms pay $100,000 a month to…",
    "published": "2026-12-29T21:59:52.000Z",
    "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "1nyprfj",
-   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
-   "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-   "published": "2026-12-29T19:00:00.000Z",
-   "source": "Federal Reserve",
    "category": "economy"
   },
   {
@@ -444,33 +453,6 @@
    "category": "economy"
   },
   {
-   "id": "1p7k7i6",
-   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-   "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-   "published": "2026-12-27T19:16:26.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "1mj9t9e",
-   "title": "Historic Paris BHV department store closes after 170 years",
-   "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-   "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-   "published": "2026-12-27T16:09:39.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "1o5urid",
-   "title": "Boxing Day sales footfall down 11% year on year",
-   "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-   "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-   "published": "2026-12-26T18:08:04.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "1qc3jsw",
    "title": "AI is everywhere. Why aren’t more businesses embracing it? | Eduardo Porter",
    "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
@@ -496,24 +478,6 @@
    "published": "2026-12-24T16:34:28.000Z",
    "source": "CNBC Finance",
    "category": "markets"
-  },
-  {
-   "id": "zt2z1g",
-   "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
-   "link": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
-   "summary": "Eight big companies expected to make more than double last year’s total after huge rises in oil and gas prices Western oil companies are expected to amass profits of more than $200bn (£155bn) this year as a result of…",
-   "published": "2026-12-24T07:00:55.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "1yxmjpg",
-   "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-   "summary": "",
-   "published": "2026-12-24T07:00:00.000Z",
-   "source": "ECB",
-   "category": "economy"
   }
  ]
 }
