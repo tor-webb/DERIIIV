@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:35:07.972Z",
+ "updated": "2026-12-31T21:41:50.410Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,69 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "dls8z2",
+   "title": "US yields surge in 2026 as the Fed/Markets gets it wrong",
+   "link": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
+   "summary": "The US bond market is not going quietly into the New Year. Yields are sharply higher across the curve, with the 2-year yield knocking on the door of 5.00% and the 10-year yield now extending above 5.20%. The 5-year…",
+   "published": "2026-12-31T19:10:53.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1e05e27",
+   "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+   "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
+   "published": "2026-12-31T18:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1rhbxjn",
+   "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+   "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
+   "published": "2026-12-31T17:32:01.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "jzkct0",
+   "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+   "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+   "summary": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security…",
+   "published": "2026-12-31T17:05:15.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
+   "id": "4ic5t3",
+   "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+   "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
+   "published": "2026-12-31T16:59:29.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1xi8q76",
+   "title": "EURUSD extends the break lower. Sellers target levels from 2024 and 2025",
+   "link": "https://investinglive.com/technical-analysis/eurusd-extends-the-break-lower-sellers-target-levels-from-2024-and-2025/",
+   "summary": "The EURUSD continues to trend lower on the last trading day of 2026, with the price reaching a new low of 1.05538. Recall, the pair spent nine trading days consolidating, with most of the price action between 1.0662…",
+   "published": "2026-12-31T16:41:10.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1e6hc3l",
+   "title": "What Trump's copper tariffs mean for the market, and why he's doing it",
+   "link": "https://investinglive.com/commodities/what-trump-s-copper-tariffs-mean-for-the-market-and-why-he-s-doing-it/",
+   "summary": "Just as the copper market rolled over, it got a lifeline. Today President Trump signed a 15% tariff on refined copper imports that kicks in tomorrow and rises to 30% at the start of 2028. COMEX copper jumped as much as…",
+   "published": "2026-12-31T16:07:47.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
   {
    "id": "28sfg3",
    "title": "Why has the US banned Chinese cars?",
@@ -114,7 +177,7 @@
    "id": "2yo2pe",
    "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
    "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-   "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Business live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as…",
+   "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the…",
    "published": "2026-12-31T10:27:05.000Z",
    "source": "The Guardian Business",
    "category": "economy"
@@ -210,15 +273,6 @@
    "category": "forex"
   },
   {
-   "id": "vl5cxt",
-   "title": "FX option expiries for 31 December 10am New York cut",
-   "link": "https://investinglive.com/orders/fx-option-expiries-for-31-december-10am-new-york-cut/",
-   "summary": "There are no significant expiries to take note of on the day, with the full list seen below. Given the lack of anything on the board, trading sentiment will continue to be dictated by year-end flows and thinner…",
-   "published": "2026-12-31T05:51:20.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "1gju6eh",
    "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
    "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -228,15 +282,6 @@
    "category": "crypto"
   },
   {
-   "id": "1h9bvac",
-   "title": "investingLive Asia-Pacific market: US to put 15% tariff on refined copper from January 1",
-   "link": "https://investinglive.com/news/investinglive-asia-pacific-market-us-to-put-15-tariff-on-refined-copper-from-january-1/",
-   "summary": "Summary US to put a 15% tariff on refined copper from January 1, 2027, with 30% planned from January 1, 2028 Brent near $86.90 and WTI near $78.80, both up about 3% Saudi-led coalition says it destroyed a missile aimed…",
-   "published": "2026-12-31T02:53:48.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "10iuo75",
    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
    "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -244,15 +289,6 @@
    "published": "2026-12-31T02:14:05.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
-  },
-  {
-   "id": "19z2ct7",
-   "title": "Oil rises more than 2% as Riyadh alert puts Saudi supply risk back in focus",
-   "link": "https://investinglive.com/commodities/oil-rises-more-than-2-as-riyadh-alert-puts-saudi-supply-risk-back-in-focus/",
-   "summary": "Market impact The risk of disruption to Saudi supplies is back in the oil price, recovering much of Wednesday's inventory-led fall. Confirmed damage around Yanbu would matter far more than further alerts in Riyadh.…",
-   "published": "2026-12-31T02:13:51.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "19x0f66",
@@ -300,15 +336,6 @@
    "category": "crypto"
   },
   {
-   "id": "cvyru6",
-   "title": "Fed officials float larger rate hikes as inflation progress stalls",
-   "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
-   "published": "2026-12-30T21:46:13.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "h4zq45",
    "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
    "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
@@ -316,15 +343,6 @@
    "published": "2026-12-30T21:20:02.000Z",
    "source": "The Guardian Business",
    "category": "economy"
-  },
-  {
-   "id": "57hwga",
-   "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-   "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security.",
-   "published": "2026-12-30T20:04:25.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "tm2wbk",
@@ -343,15 +361,6 @@
    "published": "2026-12-30T19:43:41.000Z",
    "source": "CNBC Finance",
    "category": "markets"
-  },
-  {
-   "id": "cauxlm",
-   "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-   "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers.",
-   "published": "2026-12-30T19:38:27.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "ap5v7n",
@@ -514,15 +523,6 @@
    "published": "2026-12-26T08:08:11.000Z",
    "source": "The Guardian Business",
    "category": "economy"
-  },
-  {
-   "id": "1l1k2ys",
-   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-   "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-   "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
-   "published": "2026-12-24T16:34:28.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
   }
  ]
 }
