@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:41:50.410Z",
+ "updated": "2027-01-01T02:23:14.281Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,24 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "og67mo",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%,…",
+   "published": "2026-12-31T23:20:27.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
+   "id": "1ac8nqd",
+   "title": "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
+   "link": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/",
+   "summary": "2026: A year of changing market expectations If there was one development that defined the financial markets in 2026, it was the reversal in interest rate expectations. The year started with expectations for additional…",
+   "published": "2026-12-31T22:02:17.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
   {
    "id": "dls8z2",
    "title": "US yields surge in 2026 as the Fed/Markets gets it wrong",
@@ -264,15 +282,6 @@
    "category": "forex"
   },
   {
-   "id": "1midji8",
-   "title": "Heads up: German markets are closed today for New Year's Eve",
-   "link": "https://investinglive.com/news/heads-up-german-markets-are-closed-today-for-new-year-s-eve/",
-   "summary": "Well, just a quick heads up for those tuning in to European trading today. German markets are already done and dusted for 2026, with the Xetra, Frankfurt Stock Exchange, and Eurex all closed for New Year's Eve. Trading…",
-   "published": "2026-12-31T06:20:09.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "1gju6eh",
    "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
    "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -512,15 +521,6 @@
    "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
    "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at…",
    "published": "2026-12-26T13:00:23.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "ru4h1x",
-   "title": "Western public opinion towards AI defined by distrust, survey finds",
-   "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-   "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the…",
-   "published": "2026-12-26T08:08:11.000Z",
    "source": "The Guardian Business",
    "category": "economy"
   }
