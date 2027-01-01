@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:04:49.623Z",
+ "updated": "2027-01-01T23:56:28.072Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,15 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "15kmex",
+   "title": "Trump expected to authorize more strikes on Iran - report",
+   "link": "https://investinglive.com/news/trump-expected-to-authorize-more-strikes-on-iran-report/",
+   "summary": "The New York Post writes that Trump has made up his mind to punish Iran and \"is expected to authorize aggressive new airstrikes\" according to three sources cited. The report does note that he has changed his mind…",
+   "published": "2027-01-01T22:36:56.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
   {
    "id": "r6s4qm",
    "title": "Where crypto’s biggest predictions went wrong in 2026",
@@ -244,15 +253,6 @@
    "published": "2026-12-31T12:40:29.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
-  },
-  {
-   "id": "hg536l",
-   "title": "investingLive European session wrap: Oil surges as Middle East tensions flare up again",
-   "link": "https://investinglive.com/news/investinglive-european-session-wrap-oil-surges-as-middle-east-tensions-flare-up-again/",
-   "summary": "Headlines: Oil prices surge as Iran warns against fresh US military strikes Iran claims that seven oil tankers hit naval mines in the Strait of Hormuz Oil rises more than 2% as Riyadh alert puts Saudi supply risk back…",
-   "published": "2026-12-31T12:33:08.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "lf0v11",
