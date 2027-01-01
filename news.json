@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:23:14.281Z",
+ "updated": "2027-01-01T09:59:52.727Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,33 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "z3lbzs",
+   "title": "Energy bills rise for millions as higher prices kick in",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+   "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+   "published": "2027-01-01T09:24:42.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "ngatsl",
+   "title": "S&P 500 futures are up just under 6% for the year and enter 2027 after a 2.35% decline. Will support hold?",
+   "link": "https://investinglive.com/stocks/s-p-500-futures-are-up-just-under-6-for-the-year-and-enter-2027-after-a-2-35-decline-will-support-hold/",
+   "summary": "What I find particularly interesting about the recent decline in S&P 500 futures (ES) is where buyers are stepping back in. Following a three-day decline of 2.35%, ES reached a low of 7,272 before recovering 34 points…",
+   "published": "2027-01-01T08:52:14.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "3f3cam",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "published": "2027-01-01T04:10:27.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
   {
    "id": "og67mo",
    "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
@@ -273,15 +300,6 @@
    "category": "economy"
   },
   {
-   "id": "yowjac",
-   "title": "Iran claims that seven oil tankers hit naval mines in the Strait of Hormuz",
-   "link": "https://investinglive.com/commodities/iran-claims-that-seven-oil-tankers-hit-naval-mines-in-the-strait-of-hormuz/",
-   "summary": "Iranian state media is reporting that seven oil tankers have struck naval mines and caught fire after entering what Tehran describes as a restricted zone east of the Strait of Hormuz. The Iranian military claims that…",
-   "published": "2026-12-31T06:41:31.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "1gju6eh",
    "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
    "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -426,15 +444,6 @@
    "category": "economy"
   },
   {
-   "id": "nyx69",
-   "title": "The end of the world? Why some experts are worried - and others aren't",
-   "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-   "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-   "published": "2026-12-30T01:03:49.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "1wb85rv",
    "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
    "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
@@ -459,15 +468,6 @@
    "summary": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack.…",
    "published": "2026-12-29T17:50:11.000Z",
    "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "r7oxuy",
-   "title": "Discount retailer Poundstretcher on brink of administration",
-   "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-   "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-   "published": "2026-12-29T16:18:28.000Z",
-   "source": "BBC Business",
    "category": "economy"
   },
   {
