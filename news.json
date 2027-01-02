@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:58:00.138Z",
+ "updated": "2027-01-02T11:59:13.747Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,24 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "b2tacb",
+   "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+   "link": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Security firm said Coinbase’s Christmas Day hack was December’s biggest case at about $80 million, though the company put the loss higher.",
+   "published": "2027-01-02T08:51:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "152rss6",
+   "title": "China proposes AI law requiring companies to keep systems under control",
+   "link": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The proposed framework combines safety duties with support for AI development.",
+   "published": "2027-01-02T07:31:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
   {
    "id": "1qldo85",
    "title": "US and Israel launch fresh strikes on Iran, reportedly target Supreme Leader Khamenei",
@@ -255,15 +273,6 @@
    "category": "crypto"
   },
   {
-   "id": "lf0v11",
-   "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-   "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
-   "published": "2026-12-31T12:30:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "9uq52x",
    "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
    "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
@@ -298,15 +307,6 @@
    "published": "2026-12-31T10:27:05.000Z",
    "source": "The Guardian Business",
    "category": "economy"
-  },
-  {
-   "id": "rfbw38",
-   "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-   "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
-   "published": "2026-12-31T10:25:50.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "16o4h88",
