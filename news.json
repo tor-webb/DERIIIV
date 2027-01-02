@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:56:28.072Z",
+ "updated": "2027-01-02T04:58:00.138Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,15 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "1qldo85",
+   "title": "US and Israel launch fresh strikes on Iran, reportedly target Supreme Leader Khamenei",
+   "link": "https://investinglive.com/news/us-and-israel-launch-fresh-strikes-on-iran-reportedly-target-supreme-leader-khamenei/",
+   "summary": "So much for nothing imminent. Less than 24 hours after Trump said there was nothing imminent on Iran, the US and Israel have resumed large-scale strikes on the country. The most-notable development so far is that those…",
+   "published": "2027-01-02T00:17:06.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
   {
    "id": "15kmex",
    "title": "Trump expected to authorize more strikes on Iran - report",
@@ -233,15 +242,6 @@
    "link": "https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/",
    "summary": "Initial jobless claims: 188K, up 6K. Prior revised to 182K from 181K. Four-week moving average of initial claims: 186,250 vs 184,500 last week. Continuing claims: 1.637 million. Prior revised to 1.638 million from…",
    "published": "2026-12-31T13:30:28.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "bmw7c6",
-   "title": "Morning Kickstart: Stocks under pressure as 2026 winds down. Copper and Bitcoin surge.",
-   "link": "https://investinglive.com/technical-analysis/morning-kickstart-stocks-under-pressure-as-2026-winds-down-copper-and-bitcoin-surge/",
-   "summary": "The major US stock indices are looking at another lower opening after falling for the third consecutive day yesterday. The more hawkish FOMC meeting minutes did little to help the prospects for a Santa Claus rally.…",
-   "published": "2026-12-31T13:11:34.000Z",
    "source": "investingLive",
    "category": "forex"
   },
