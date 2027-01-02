@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:59:13.747Z",
+ "updated": "2027-01-02T18:07:30.062Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,51 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "10xwf2g",
+   "title": "AI meets crypto in 2027: Beyond the hype, where is the demand?",
+   "link": "https://cointelegraph.com/magazine/ai-crypto-2027-what-works-beyond-hype?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Trading and stablecoin payments are emerging as practical uses for AI and crypto, but wider adoption will depend on demand, security and accountability.",
+   "published": "2027-01-02T18:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1tx3nai",
+   "title": "Middle East conflict likely to renew pressure on energy prices",
+   "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+   "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.",
+   "published": "2027-01-02T17:40:10.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1la066y",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2027-01-02T13:53:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "lquvs0",
+   "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
+   "link": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Washington’s attorney general said the ruling shows that Kalshi must take Washington’s laws seriously.",
+   "published": "2027-01-02T13:38:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "yfxyj2",
+   "title": "Opening a coffee shop, in this economy? Some US small businesses say they’re ‘not in a bad place at all’",
+   "link": "https://www.theguardian.com/business/2027/jan/02/coffee-shops-small-businesses-us-economy",
+   "summary": "Entrepreneurs are taking their chances, spending on rent, machines and ingredients, and it’s paying off It’s been a hard few years for US small businesses. High inflation , ongoing tariffs , rising rent and competition…",
+   "published": "2027-01-02T12:00:49.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
   {
    "id": "b2tacb",
    "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
@@ -28,6 +73,15 @@
    "published": "2027-01-02T07:31:00.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
+  },
+  {
+   "id": "1fz9y8g",
+   "title": "How Pepsi lost its fizz in the soda wars",
+   "link": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+   "summary": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+   "published": "2027-01-02T01:07:52.000Z",
+   "source": "BBC Business",
+   "category": "economy"
   },
   {
    "id": "1qldo85",
@@ -93,15 +147,6 @@
    "category": "crypto"
   },
   {
-   "id": "1la066y",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2027-01-01T13:31:03.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "mtz266",
    "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
    "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,6 +190,15 @@
    "published": "2027-01-01T08:52:14.000Z",
    "source": "investingLive",
    "category": "forex"
+  },
+  {
+   "id": "1wsh8ex",
+   "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+   "link": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+   "summary": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft…",
+   "published": "2027-01-01T05:00:10.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
   },
   {
    "id": "3f3cam",
@@ -210,15 +264,6 @@
    "category": "economy"
   },
   {
-   "id": "4ic5t3",
-   "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-   "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
-   "published": "2026-12-31T16:59:29.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "1xi8q76",
    "title": "EURUSD extends the break lower. Sellers target levels from 2024 and 2025",
    "link": "https://investinglive.com/technical-analysis/eurusd-extends-the-break-lower-sellers-target-levels-from-2024-and-2025/",
@@ -264,30 +309,12 @@
    "category": "forex"
   },
   {
-   "id": "1gf8jcn",
-   "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
-   "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
-   "published": "2026-12-31T12:40:29.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "9uq52x",
    "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
    "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
    "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
    "published": "2026-12-31T12:06:55.000Z",
    "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "1inw53z",
-   "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
-   "link": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
-   "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape The…",
-   "published": "2026-12-31T12:00:50.000Z",
-   "source": "The Guardian Business",
    "category": "economy"
   },
   {
@@ -315,15 +342,6 @@
    "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
    "published": "2026-12-31T09:21:59.000Z",
    "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "1bitcmu",
-   "title": "‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing market",
-   "link": "https://www.theguardian.com/business/2026/dec/31/buyers-uk-housing-market-interest-rates",
-   "summary": "Higher interest rates triggered by the Iran war have had a huge impact on the finances and dreams of sellers “It has been a nightmare,” says Jane. The 50-year-old project manager had to relocate to Somerset for work…",
-   "published": "2026-12-31T09:00:46.000Z",
-   "source": "The Guardian Business",
    "category": "economy"
   },
   {
@@ -417,15 +435,6 @@
    "category": "economy"
   },
   {
-   "id": "u6wt9x",
-   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-   "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-   "published": "2026-12-30T16:27:31.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "1acppdm",
    "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
    "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
@@ -441,15 +450,6 @@
    "summary": "As entry-level jobs become harder to find, young people are using their online followings to attract clients and bypass the traditional career path When Anushka Tyagi, 21, took a gap year after high school, she never…",
    "published": "2026-12-30T11:00:18.000Z",
    "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "1pw5hld",
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
-   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-   "published": "2026-12-30T10:47:35.000Z",
-   "source": "BBC Business",
    "category": "economy"
   },
   {
